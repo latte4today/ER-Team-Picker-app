@@ -1,4 +1,7 @@
 export const ko = {
+  "season.diamondOnly": "현재 패치 정규 랭크 · 다이아몬드 이상 집계",
+  "season.mithrilRank": "현재 패치 정규 랭크 · 미스릴 이상 집계",
+  "season.mithrilPending": "미스릴 이상 정규 랭크 집계를 기다리는 중입니다.",
   "season.referenceNotice": "정규 시즌 데이터를 모으는 동안 프리시즌 자료를 참고용으로 표시합니다.",
   "season.referenceTeams": "프리시즌 참고 조합",
   "season.referenceTeamBasis": "프리시즌에 많이 사용한 실험체를 역할별로 구성한 예시입니다.",

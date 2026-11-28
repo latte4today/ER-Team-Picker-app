@@ -5,7 +5,7 @@ import {mountDraftAssist} from './draftAssist.js';
 import { metaMovementRows, movementBar } from "./metaMovement.js";
 import { hasFullRankedBaseline } from "./characterAvailability.js";
 import { metaTrends as bundledMetaTrends } from "./metaTrends.js";
-import {preseasonReference, recentCoreRows, recentMetaVersion, recentRankingEvidence, recentStrengthCorrection, PRESEASON_META_POLICY} from './recentMeta.js';
+import {preseasonReference, recentCohort, recentCoreRows, recentMetaVersion, recentRankingEvidence, recentStrengthCorrection, PRESEASON_META_POLICY} from './recentMeta.js';
 import {renderRecentEvidence, renderRecentDashboard} from './recentMetaView.js';
 import { characterVariants, roleNames, roles } from "./data.js";
 import {
@@ -3100,7 +3100,9 @@ function renderHomeDashboard() {
   const compositionBasis = preseason ? 'season.practiceBasis' : examples.length ? 'season.referenceTeamBasis' : 'rank.overallBasis';
   const rankBasis = showReferenceRanks ? t('season.referenceRankBasis', {
     date: new Date(reference.updatedAt).toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' }),
-  }) : t(preseason ? 'season.normalBasis' : 'rank.characterBasis', { label: rankRoleLabel, count: rankRows.length });
+  }) : (!preseason && rankRows.length && !isCurrentSeason(officialStatsSource))
+    ? t(recentCohort(tierSelect.value).key === 'mithril_plus' ? 'season.mithrilRank' : 'season.diamondOnly')
+    : t(preseason ? 'season.normalBasis' : 'rank.characterBasis', { label: rankRoleLabel, count: rankRows.length });
 
   recommendations.innerHTML = `
     ${!isCurrentSeason(officialStatsSource) || preseason ? `<p class="season-status" role="status">${t(preseason ? 'season.preseason' : showReferenceRanks || examples.length ? 'season.referenceNotice' : 'season.warming')}</p>` : ''}

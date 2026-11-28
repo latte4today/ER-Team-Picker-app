@@ -85,6 +85,7 @@ export function renderRecentDashboard(tier,resolve,t) {
   const short=preseason&&preseasonHasPulse(tier);
   const cohort=recentCohort(tier);
   const earlyRanked = !preseason && cohort.freshness > 0 && cohort.days === 3;
+  const diamondOnly = !preseason && recentCohort('all').freshness > 0 && !recentCohort('mithril_plus').freshness;
   const cards=(kind,scopeTier=tier)=>recentMovers(scopeTier,kind).map(({variantId,movement},i)=>{
     const c=resolve(variantId);if(!c)return '';
     return `<li class="meta-mover-row"><span class="meta-rank">${i+1}</span><img src="${esc(c.image)}" alt="" width="32" height="32" loading="lazy">
@@ -98,6 +99,8 @@ export function renderRecentDashboard(tier,resolve,t) {
       <img src="${esc(c.image)}" alt="" width="32" height="32" loading="lazy"><div><b>${esc(t(`char.${c.id}`))}</b><small>${esc(t(`weapon.${c.weapon}`))}</small></div>
       <strong class="meta-mover-delta">TOP 3 ${(row.top3/row.games*100).toFixed(1)}%</strong></li>`;}).join(''):'';
   return `<section class="recent-meta-section"><div class="meta-section-heading"><h3>${esc(t('recent.dashboard'))}</h3><small>${esc(t(preseason?'recent.preseasonWindow':earlyRanked?'season.openingWindow':'recent.window'))}</small></div>
+
+    ${diamondOnly ? `<p class="recent-meta-note">${esc(t(cohort.key==='mithril_plus'?'season.mithrilPending':'season.diamondOnly'))}</p>` : ''}
     ${earlyRanked ? `<p class="recent-meta-note">${esc(t('season.openingCollected'))}</p>` :
     cohort.freshness&&(!preseason||short)?`<div class="recent-meta-columns"><section><h4>${esc(t('recent.usage'))}</h4><ul tabindex="0">${cards('usage')}</ul></section><section><h4>${esc(t('recent.performance'))}</h4><ul tabindex="0">${cards('performance')}</ul></section>${preseason?(strong?`<section><h4>${esc(t('recent.preseasonStrong'))}</h4><ul tabindex="0">${strong}</ul></section>`:''):cohort.key!=='mithril_plus'&&recentCohort('mithril_plus').freshness?`<section><h4>${esc(t('recent.upperUsage'))}</h4><ul tabindex="0">${cards('usage','mithril_plus')}</ul></section>`:''}</div>`:`<p class="recent-meta-note">${esc(t(preseason?'recent.preseasonPending':isRankedOpeningWeek()?'season.openingPending':'recent.unavailable'))}</p>`}
   </section>`;

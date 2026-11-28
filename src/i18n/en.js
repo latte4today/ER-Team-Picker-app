@@ -1,4 +1,7 @@
 export const en = {
+  "season.diamondOnly": "Current-patch Ranked · Diamond and above",
+  "season.mithrilRank": "Current-patch Ranked · Mithril and above",
+  "season.mithrilPending": "Mithril and above Ranked data is pending.",
   "season.referenceNotice": "Preseason reference data is available while Ranked data is collected.",
   "season.referenceTeams": "Preseason team examples",
   "season.referenceTeamBasis": "Role-balanced examples using frequently played preseason characters.",

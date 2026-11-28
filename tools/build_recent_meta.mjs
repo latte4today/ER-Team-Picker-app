@@ -80,7 +80,7 @@ if (!preseason) {
   if (!isRankedWindowInPhase({days, matchingMode:seed?.characterDetailStatSnapshot?.matchingMode,updatedAt},activeSeason)) days=3;
 }
 const cohorts={};
-for(const tier of preseason?['unrank']:['diamond_plus','mithril_plus']) {
+async function collectCohort(tier) {
   const windowQuery=days===7?'':`&dt=${days}`;
   const seed=await page(seedUrl(tier)+windowQuery);
   const chars=seed.dehydratedState.queries.find(q=>q.queryKey[0]==='GET_CHARACTERS_KEY').state.data.characters;
@@ -153,7 +153,17 @@ for(const tier of preseason?['unrank']:['diamond_plus','mithril_plus']) {
   } else if(preseason) console.warn(`Short window unavailable: ${Object.keys(shortRows).length}/${characterVariants.length} verified variants`);
   console.log(`${tier}: ${values.length} variants, patch ${patch}; aggregate observations ${n} (cohorts overlap)`);
 }
-if(!preseason&&cohorts.diamond_plus.patch!==cohorts.mithril_plus.patch)throw Error('Cross-cohort patch mismatch');
+if (preseason) {
+  await collectCohort('unrank');
+} else {
+  await collectCohort('diamond_plus');
+  try {
+    await collectCohort('mithril_plus');
+  } catch (error) {
+    delete cohorts.mithril_plus;
+    console.warn('Mithril+ cohort unavailable; publishing verified Diamond+ only:', error.message);
+  }
+}
 const catalog = await catalogPromise;
 const usedCodes = new Set(Object.values(cohorts).flatMap((c) =>
   Object.values(c.rows).flatMap((row) => row.builds.flatMap((build) => build.items))));

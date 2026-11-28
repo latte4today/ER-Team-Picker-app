@@ -6,6 +6,9 @@ name: Collect dak.gg Meta
 # public API and needs no secret, so this can just run on a schedule.
 
 on:
+  push:
+    branches: [main]
+    paths: ['tools/build_recent_meta.mjs']
   schedule:
     - cron: '30 4 * * *' # 04:30 UTC / 13:30 KST - outside the collect-seeds windows
     - cron: '30 0,8,12,16,20 * * *' # Refresh season and patch cohorts every four hours.
@@ -69,7 +72,7 @@ jobs:
           done
           [ "$pushed" -eq 1 ]
   collect:
-    if: (github.event_name != 'schedule' || github.event.schedule == '30 4 * * *') && inputs.recent_only != true
+    if: (github.event_name == 'workflow_dispatch' || github.event.schedule == '30 4 * * *') && inputs.recent_only != true
     runs-on: ubuntu-latest
     timeout-minutes: 60
 

@@ -92,8 +92,11 @@ try {
   assert.equal(isCurrentRecent(ranked,{...short,days:7}),false);
   assert.equal(canComparePreviousPatch({patch:regular.patch},short),false);
   const shortSnapshot={...ranked,generatedAt:new Date(Date.now()-1).toISOString(),
-    cohorts:{diamond_plus:short,mithril_plus:short}};
+    cohorts:{diamond_plus:short}};
   assert.ok(setRecentMeta(shortSnapshot));
+  assert.equal(recentRankingEvidence(id,'mithril_plus',start+3*day),null);
+  assert.equal(recentStrengthCorrection(id,'mithril_plus',-2,start+3*day),0);
+  assert.equal(setRecentMeta({...shortSnapshot,generatedAt:ranked.generatedAt,cohorts:{mithril_plus:short}}),false);
   assert.equal(recentRankingEvidence(id,'all',start+3*day).cohort.transfer,0.25);
   for(const key of ['diamond_plus','mithril_plus'])ranked.cohorts[key]=rankedRows;
   assert.ok(setRecentMeta(ranked));

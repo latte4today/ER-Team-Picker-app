@@ -117,7 +117,19 @@ if (original.phase==='preseason') {
 }
 const now=Date.parse(original.cohorts.diamond_plus.updatedAt)+3600000;
 assert.equal(Object.keys(original.cohorts.diamond_plus.rows).length,characterVariants.length);
-assert.equal(Object.keys(original.cohorts.mithril_plus.rows).length,characterVariants.length);
+if (original.cohorts.mithril_plus) {
+  assert.equal(Object.keys(original.cohorts.mithril_plus.rows).length,characterVariants.length);
+} else {
+  assert.equal(recentCohort('mithril_plus',now).freshness,0);
+  assert.equal(recentRankingEvidence(characterVariants[0].variantId,'mithril_plus',now),null);
+  assert.equal(recentStrengthCorrection(characterVariants[0].variantId,'mithril_plus',-2,now),0);
+  if (isCurrentRecent(original,original.cohorts.diamond_plus)) {
+    assert.ok(recentRankingEvidence(characterVariants[0].variantId,'all',now));
+    assert.ok(renderRecentDashboard('all',()=>null,t).includes(t('season.diamondOnly')));
+  }
+  console.log('Diamond+ only: verified Ranked rows are shown; the missing Mithril+ tier receives no correction.');
+  process.exit(0);
+}
 if (!isCurrentRecent(original,original.cohorts.diamond_plus)) {
   assert.equal(recentCohort('all').freshness,0,'cross-phase windows stay withheld');
   assert.ok(renderRecentDashboard('all',()=>null,t).includes(t(isRankedOpeningWeek()?'season.openingPending':'recent.unavailable')));

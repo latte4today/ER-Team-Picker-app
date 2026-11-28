@@ -40,8 +40,9 @@ export function validRecentMeta(data) {
           !Array.isArray(item.effects) || item.effects.length > 3 ||
           !item.effects.every((effect) => typeof effect === "string" && effect.length <= 32)))) return false;
   const preseason=data.phase==='preseason';
-  const keys=preseason?['unrank']:['diamond_plus','mithril_plus'];
-  if(Object.keys(data.cohorts??{}).length!==keys.length)return false;
+  const keys=Object.keys(data.cohorts??{});
+  if (preseason ? keys.length!==1 || keys[0]!=='unrank'
+    : !keys.includes('diamond_plus') || keys.some(key=>!['diamond_plus','mithril_plus'].includes(key))) return false;
   const cs=keys.map(k=>data.cohorts?.[k]);
   return cs.every(c=>c&&Number.isInteger(c.patch)&&(preseason?c.days===7&&c.matchingMode===2:[3,7].includes(c.days)&&(c.matchingMode??3)===3)&&Number.isFinite(Date.parse(c.updatedAt))&&Date.parse(c.updatedAt)<=Date.parse(data.generatedAt)+3600000&&Object.keys(c.rows??{}).length>=variantIds.length&&
     variantIds.every(id=>c.rows[id])&&
@@ -81,6 +82,7 @@ export function recentCohort(tier='all',now=Date.now()) {
   const preseason=snapshot.phase==='preseason';
   const transfer=preseason?0.30:({all:0.5,platinum_diamond:0.6,diamond:0.8,meteor_mithril:0.8,mithril_plus:1,demigod_eternity:0.7})[tier]??0;
   const key=preseason?'unrank':high?'mithril_plus':'diamond_plus',cohort=snapshot.cohorts[key];
+  if (!cohort) return { key, rows: {}, transfer: 0, freshness: 0 };
   const age=(now-Date.parse(cohort.updatedAt))/DAY;
   const freshness=!isCurrentRecent(snapshot,cohort)||age< -1||age>=RECENT_META_POLICY.maxAgeDays?0:Math.min(1,(RECENT_META_POLICY.maxAgeDays-age)/5);
   return {...cohort,key,transfer:cohort.days===3&&!preseason?transfer*0.5:transfer,freshness};
