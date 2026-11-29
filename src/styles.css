@@ -4546,6 +4546,12 @@ details[open] > summary .dashboard-expand-hint > span { transform: rotate(180deg
 .rec-head.rec-head-draft {
   grid-template-columns: 16px 22px minmax(0, 1fr) 40px 16px minmax(54px,max-content) 10px;
 }
+.draft-fit-score {
+  display: inline-grid;
+  justify-items: end;
+  gap: 2px;
+}
+
 .draft-fit-badge {
   padding: 3px 5px;
   border: 1px solid var(--line);

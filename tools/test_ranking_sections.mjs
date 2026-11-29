@@ -16,7 +16,7 @@ const state={hasFullRankedBaseline,metaMovementRows,movementBar,getLanguage:()=>
   compositionMembers:row=>[...row.teammates,row.candidate],characterById:()=>({}),
   renderCharacterFace:id=>`<span>${id}</span>`,compositionDetailText:row=>`${row.games} official games`,
   compositionReason:row=>{assert.equal(row.source,'official');return 'Cumulative';},
-  rankerCharacterRows:()=>[],preseasonReference:()=>null,recentCohort:()=>({key:'diamond_plus'}),t:key=>key,renderRankRoleFilters:()=>'',
+  rankerCharacterRows:()=>[],preseasonReference:()=>null,recentCohort:()=>({key:'diamond_plus'}),t:(key,args)=>key==='rank.displayScore'?`${key} ${args.score}`:key,renderRankRoleFilters:()=>'',
   combinedCompositionRows:()=>{throw new Error('User recommendation ranking must not replace either section');}};
 vm.createContext(state);
 vm.runInContext(source.slice(source.indexOf('function renderHomeDashboard('),source.indexOf('function fullTeamRecommendationKey(')),state);
@@ -45,7 +45,7 @@ assert.match(state.recommendations.innerHTML,/1000 official games/);
 console.log('Ranking sections: cumulative official teams, rising duos and character ranking coexist; no user-vote replacement or empty-trend disappearance.');
 
 state.officialCompositionRows=()=>Array.from({length:14},(_,i)=>({candidate:`c${i}:a`,teammates:[`a${i}:a`,`b${i}:b`],games:1000,source:'official'}));
-state.rankerCharacterRows=()=>Array.from({length:24},(_,i)=>({characterId:`char${i}:a`,tierLabel:'A',games:1000,top3Rate:.4}));
+state.rankerCharacterRows=()=>Array.from({length:24},(_,i)=>({characterId:`char${i}:a`,tierLabel:'A',score:71.5,games:1000,top3Rate:.4}));
 state.characterBrief=id=>({name:id,weapon:'bow'});
 state.renderHomeDashboard();
 assert.equal((state.recommendations.innerHTML.match(/data-dashboard-team=/g)??[]).length,14);
@@ -75,8 +75,11 @@ assert.match(state.recommendations.innerHTML,/season.referenceRankBasis/);
 assert.match(state.recommendations.innerHTML,/season.referenceTeams/);
 assert.match(state.recommendations.innerHTML,/data-dashboard-character="fallback:bow"/);
 assert.doesNotMatch(state.recommendations.innerHTML,/rank-tier-a/);
-state.rankerCharacterRows=()=>[{characterId:'ranked:bow',games:500,tierLabel:'A',top3Rate:.4}];
+state.rankerCharacterRows=()=>[{characterId:'ranked:bow',score:71.5,games:500,tierLabel:'A',top3Rate:.4}];
 state.dashboardRenderKey='';state.renderHomeDashboard();
 assert.match(state.recommendations.innerHTML,/data-dashboard-character="ranked:bow"/);
 assert.match(state.recommendations.innerHTML,/season.diamondOnly/);
 assert.doesNotMatch(state.recommendations.innerHTML,/data-dashboard-character="fallback:bow"/);
+
+assert.match(state.recommendations.innerHTML,/rank-tier-a/);
+assert.match(state.recommendations.innerHTML,/rank\.displayScore 71\.5/);

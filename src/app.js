@@ -143,18 +143,22 @@ function compositionQualityTone(score) {
   return "weak";
 }
 
-function qualityBadge(rawScore, { divisor = 1, compact = false } = {}) {
+function qualityBadge(rawScore, { divisor = 1, compact = false, draftFit = null } = {}) {
   const score = compositionQualityScore(rawScore, { divisor });
   const grade = compositionQualityGrade(score);
   const tone = compositionQualityTone(score);
   const raw = Number.isFinite(Number(rawScore)) ? Number(rawScore).toFixed(1) : "-";
   const compactClass = compact ? " compact" : "";
-  return `
-    <strong class="quality-score quality-${tone}${compactClass}" title="내부 점수 ${raw}">
+  const title = draftFit
+    ? t("draftFit.scoreTitle", { score, grade, role: t(`draftFit.${draftFit.primary ?? "limited"}`) })
+    : `내부 점수 ${raw}`;
+  const badge = `
+    <strong class="quality-score quality-${tone}${compactClass}" title="${title}">
       <span>${score}</span>
       <small>${grade}</small>
     </strong>
   `;
+  return draftFit ? `<span class="draft-fit-score">${draftFitBadge(draftFit)}${badge}</span>` : badge;
 }
 
 // Small "recommended core" chip (icon + name) for recommendation cards.
@@ -3087,7 +3091,7 @@ function renderHomeDashboard() {
               <strong>${[character.name, character.weapon].filter(Boolean).join(" · ")}</strong>
               <small>${showReferenceRanks
                 ? t("season.referenceRow", { count: row.games, top3, share: (row.pickShare * 100).toFixed(2) })
-                : t("rank.scoreDetail", { count: row.games, top3 })}</small>
+                : `${t("rank.displayScore", { score: row.score.toFixed(1) })} · ${t("rank.scoreDetail", { count: row.games, top3 })}`}</small>
               <span class="dashboard-expand-hint">${t('rank.characterDetails')} <span aria-hidden="true">⌄</span></span>
             </span>
           </summary><div class="dashboard-detail-body"></div>
@@ -3247,7 +3251,7 @@ function _renderFullTeamCards() {
       <article class="full-team-card">
         <div class="full-team-header">
           <span class="recommendation-rank">${t("fullTeam.rank", { index: index + 1 })}</span>
-          ${draftFitBadge(teammate2.draftFit) || qualityBadge(combinedScore, { divisor: 2, compact: true })}
+          ${qualityBadge(combinedScore, { divisor: 2, compact: true, draftFit: teammate2.draftFit })}
         </div>
         <div class="full-team-members">
           <div class="full-team-member">
@@ -3550,7 +3554,7 @@ function renderRecommendations() {
             ${playstyleChip(candidateRates.top3Rate, candidateRates.winRate) || '<span class="rec-style-slot"></span>'}
             ${result.draftFit ? "" : synergyFaces(result.character) || '<span class="rec-syn-row"></span>'}
             ${coreIcon || '<span class="rec-core-slot"></span>'}
-            ${draftFitBadge(result.draftFit) || qualityBadge(result.total, { compact: true })}
+            ${qualityBadge(result.total, { compact: true, draftFit: result.draftFit })}
             <span class="rec-caret" aria-hidden="true"></span>
           </button>
           <div class="rec-body" hidden>
@@ -3619,7 +3623,7 @@ function renderMatchFeedback() {
     .map(renderReasonTag)
     .join("");
   const compactText = compactReasonText(evaluation?.reasons ?? []);
-  const score = canRateMatch && evaluation ? (draftFitBadge(evaluation.draftFit) || qualityBadge(evaluation.total, { compact: true })) : "";
+  const score = canRateMatch && evaluation ? (qualityBadge(evaluation.total, { compact: true, draftFit: evaluation.draftFit })) : "";
   const currentFeedbackKey = canRateMatch ? feedbackWindowKey(feedbackTeamIds, chosenFeedbackId, tierSelect.value) : "";
   const hasSubmittedFeedback =
     canRateMatch &&
