@@ -32,7 +32,6 @@ export const en = {
   "draftFit.peel": "Protection",
   "draftFit.range": "Range",
   "draftFit.limited": "Limited fit",
-  "draftFit.scoreTitle": "Team fit {score} · Grade {grade} · {role}",
   "draftFit.hint": "The team-fit score and grade measure how well a pick fills team gaps.",
   "recent.preseasonWindow": "Last 3 days vs. earlier in the same patch · Early signals",
   "recent.preseasonStrong": "Strong recent performers",

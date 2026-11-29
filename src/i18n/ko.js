@@ -32,7 +32,6 @@ export const ko = {
   "draftFit.peel": "아군 보호",
   "draftFit.range": "사거리 보완",
   "draftFit.limited": "보완 제한",
-  "draftFit.scoreTitle": "조합 적합도 {score}점 · {grade}등급 · {role}",
   "draftFit.hint": "역할 보완을 기준으로 계산한 조합 적합도 점수와 등급입니다.",
   "recent.preseasonWindow": "최근 3일 · 같은 패치의 앞 구간 대비 · 잠정 신호",
   "recent.preseasonStrong": "최근 성적 상위",

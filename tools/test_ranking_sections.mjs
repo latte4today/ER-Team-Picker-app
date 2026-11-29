@@ -82,4 +82,8 @@ assert.match(state.recommendations.innerHTML,/season.diamondOnly/);
 assert.doesNotMatch(state.recommendations.innerHTML,/data-dashboard-character="fallback:bow"/);
 
 assert.match(state.recommendations.innerHTML,/rank-tier-a/);
-assert.match(state.recommendations.innerHTML,/rank\.displayScore 71\.5/);
+assert.doesNotMatch(state.recommendations.innerHTML,/rank\.displayScore/);
+assert.match(source,/function renderDashboardCharacterDetails[\s\S]*?t\("rank\.displayScore", \{ score: row\.score\.toFixed\(1\) \}\)/);
+assert.match(source,/<button class="rec-head" type="button" data-rec-toggle/);
+assert.match(source,/qualityBadge\(result\.score, \{ compact: true \}\)/);
+
