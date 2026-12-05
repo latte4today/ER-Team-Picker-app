@@ -42,6 +42,7 @@ import { coreIconPath, topCoreRowsForVariant, normalizeCoreName } from "./traitM
 import { officialPairSynergyLift } from "./pairSynergyLift.js";
 import { teamMetricProfile, teamMetricTags } from "./characterMetrics.js";
 import { renderSkillAnalysis, renderSkillCatalog, renderSkillComparison, renderTraitReference } from "./skillAnalysisView.js";
+import {rankedTeamBucket, rankedTeamTrends, rankedTeamVersion, rankedTrioEvidence, setRankedTeamSnapshot, topRankedTrios} from "./rankedTeams.js";
 import {
   helpsMeleeEngage,
   isCounterOnlyRanged,
@@ -2096,7 +2097,7 @@ function unionRecommendationKey() {
     rosters: players.map((player) => [...unionRosters[player]].sort()),
     tier: tierSelect.value,
     language: getLanguage(),
-    stats: [officialStatsVersion, recentMetaVersion()],
+    stats: [officialStatsVersion, recentMetaVersion(), rankedTeamVersion()],
     tournament: tournamentStatsVersion,
     feedback: dataSignature(remoteFeedback),
     relationships: dataSignature(currentRelationshipRows()),
@@ -2821,6 +2822,7 @@ function compositionDetailText(row) {
   const top3 = Number.isFinite(row.top3Rate) ? Math.round(row.top3Rate * 100) : null;
   const games = Math.max(0, Math.round(row.games ?? 0));
   const ratings = Math.max(0, Math.round(row.total ?? 0));
+  if (row.source === 'ranked-trio') return rankedEvidenceText(row);
 
   if (row.source === "mixed") {
     return t("rank.comboMixedDetail", {
@@ -2836,6 +2838,17 @@ function compositionDetailText(row) {
     count: games,
     top3: top3 ?? "-",
   });
+}
+
+function rankedEvidenceText(row) {
+  return t('rank.trioEvidence', {
+    count:row.games.toLocaleString(), top3:(row.top3Rate*100).toFixed(1),
+    win:(row.winRate*100).toFixed(1), placement:row.avgPlacement.toFixed(2),
+  });
+}
+
+function rankedEvidenceNote(row) {
+  return `<p class="detail-section-note">${rankedEvidenceText(row)}${row.games < 20 ? ` · ${t('rank.smallTrioSample')}` : ''}</p>`;
 }
 
 function renderCharacterFace(characterId) {
@@ -2904,9 +2917,11 @@ function renderDashboardCharacterDetails(id) {
   const cores = topCoresForVariant(character.variantId, tierSelect.value);
   const bucket = officialBucketForTier(tierSelect.value);
   const preseason = currentSeason().phase === "preseason";
-  const hasCurrentRankedTeams = !preseason && isCurrentSeason(officialStatsSource);
-  const observed = !hasCurrentRankedTeams ? [] : observedCharacterCompositions(officialCompositionStatsByTier?.[bucket] ?? [], character.variantId)
-    .filter(row => compositionMembers(row).every(characterById));
+  const archiveTeams = preseason ? [] : topRankedTrios(tierSelect.value,Date.now(),character.variantId).slice(0,6);
+  const hasCurrentRankedTeams = !preseason && (archiveTeams.length > 0 || isCurrentSeason(officialStatsSource));
+  const observed = archiveTeams.length ? archiveTeams : !hasCurrentRankedTeams ? [] :
+    observedCharacterCompositions(officialCompositionStatsByTier?.[bucket] ?? [], character.variantId)
+      .filter(row => compositionMembers(row).every(characterById));
   const teamEmptyKey = preseason ? "rank.preseasonObservedTeams" : !hasCurrentRankedTeams
     ? "rank.pendingObservedTeams" : "rank.noObservedTeams";
   const values = {
@@ -2931,7 +2946,7 @@ function renderDashboardCharacterDetails(id) {
       const members = compositionMembers(row);
       return `<details class="dashboard-observed-team" data-dashboard-team="${members.join('|')}" data-dashboard-inline="true"><summary>
         <div class="combo-members">${members.map(renderCharacterFace).join('')}</div>
-        <p>${compositionDetailText({ ...row, source: 'official' })}</p>
+        <p>${compositionDetailText(row.source === 'ranked-trio' ? row : {...row,source:'official'})}</p>
         <span class="dashboard-expand-hint">${t('detail.plan')} <span aria-hidden="true">⌄</span></span>
         </summary><div class="dashboard-detail-body"></div></details>`;
     }).join('') : `<p>${t(teamEmptyKey)}</p>`}`;
@@ -2996,11 +3011,13 @@ function renderDashboardTeamDetails(ids, { inline = false, coreOverrides = {} } 
   const evaluation = evaluateCandidate(ids.slice(0, 2), ids[2], tierSelect.value,
     remoteFeedback, currentRelationshipRows(), cores);
   const reasons = evaluation?.reasons ?? [];
+  const ranked = rankedTrioEvidence(ids,tierSelect.value);
   const plan = teamCombatPlan(displayCombatTeam(team, cores));
   const overview = `<div class="detail-plan-banner"><span>${t('concept.title')}</span>
     ${plan.primary ? `<h3>${t(`concept.${plan.primary}.label`)}</h3>` : ''}
     <p>${plan.primary ? t(`concept.${plan.primary}.plan`) : unionComboPlan(team)}</p></div>
     ${plan.supports.length ? `<div class="detail-support-strip">${plan.supports.map(key=>`<span>${t(`concept.support.${key}`)}</span>`).join('')}</div>` : ''}
+    ${ranked ? rankedEvidenceNote(ranked) : ''}
     <div class="detail-diagnosis"><strong>${t('feedback.diagnosis')}</strong>
     <div class="recommendation-tags">${compactReasonLabels(reasons).map(renderReasonTag).join('')}</div></div>
     <details class="detail-evidence"><summary>${t('recommend.details')}</summary>
@@ -3020,16 +3037,18 @@ function renderDashboardTeamDetails(ids, { inline = false, coreOverrides = {} } 
 
 function renderHomeDashboard() {
   const key = JSON.stringify([getLanguage(), tierSelect.value, officialStatsVersion,
-    activeRankRole, activeTrendSize, metaTrends.generatedAt, dataSignature(popularFeedback), tournamentStatsVersion, recentMetaVersion(),
+    activeRankRole, activeTrendSize, metaTrends.generatedAt, rankedTeamVersion(), dataSignature(popularFeedback), tournamentStatsVersion, recentMetaVersion(),
     dataSignature(remoteFeedback), dataSignature(currentRelationshipRows())]);
   if (key === dashboardRenderKey && recommendations.querySelector(".recommendation-hub")) return;
   dashboardRenderKey = key;
   const preseason = currentSeason().phase === 'preseason';
-  const trendBucket = officialBucketForTier(tierSelect.value);
-  const stale = preseason || !isCurrentSeason(metaTrends) || !metaTrends.end || !metaTrends.latestMatchAt || Date.now()-Date.parse(metaTrends.latestMatchAt)>4*86400000;
-  const eligibleTrendRows = stale || !isCurrentSeason(metaTrends) ? [] : (metaTrends.byTier?.[trendBucket]?.rows ?? [])
-    .filter(row=>row.members.length===activeTrendSize && row.members.every(characterById) && row.members.every(id=>hasFullRankedBaseline(id.split(':')[0],metaTrends.previousStart)));
-  const newCharacterNames = (stale?[]:metaTrends.excludedCharacters??[])
+  const currentTrends = rankedTeamTrends();
+  const trends = currentTrends ?? metaTrends;
+  const trendBucket = currentTrends ? rankedTeamBucket(tierSelect.value) : officialBucketForTier(tierSelect.value);
+  const stale = preseason || !isCurrentSeason(trends) || !trends.end || !trends.latestMatchAt || Date.now()-Date.parse(trends.latestMatchAt)>4*86400000;
+  const eligibleTrendRows = stale ? [] : (trends.byTier?.[trendBucket]?.rows ?? [])
+    .filter(row=>row.members.length===activeTrendSize && row.members.every(characterById) && row.members.every(id=>hasFullRankedBaseline(id.split(':')[0],trends.previousStart)));
+  const newCharacterNames = (stale?[]:trends.excludedCharacters??[])
     .filter(row=>row.reason==='new-character' && characterById(row.characterId))
     .map(row=>t(`char.${characterById(row.characterId).id}`));
   const trendRows = metaMovementRows(eligibleTrendRows,activeTrendSize,Infinity);
@@ -3049,7 +3068,8 @@ function renderHomeDashboard() {
     <span>${t('trend.results',{games:row.games,top3:(row.top3Rate*100).toFixed(0)})}</span></div>
     </summary><div class="dashboard-detail-body"></div></details>`;
   }).join('');
-  const overallRows = (preseason?[]:officialCompositionRows())
+  const archivedTrios = preseason ? [] : topRankedTrios(tierSelect.value);
+  const overallRows = (preseason?[]:archivedTrios.length ? archivedTrios : officialCompositionRows())
     .filter(row=>compositionMembers(row).length===3 && compositionMembers(row).every(characterById));
   const rankedItems = overallRows
     .map((row,index)=>{
@@ -3101,7 +3121,7 @@ function renderHomeDashboard() {
     })
     .join("");
   const rankRoleLabel = activeRankRole === "all" ? t("rank.allCharacters") : roleLabel(activeRankRole);
-  const compositionTitle = preseason ? 'season.practiceTeams' : examples.length ? 'season.referenceTeams' : 'rank.overallTop';
+  const compositionTitle = preseason ? 'season.practiceTeams' : examples.length ? 'season.referenceTeams' : archivedTrios.length ? 'rank.liveTrios' : 'rank.overallTop';
   const compositionBasis = preseason ? 'season.practiceBasis' : examples.length ? 'season.referenceTeamBasis' : 'rank.overallBasis';
   const rankBasis = showReferenceRanks ? t('season.referenceRankBasis', {
     date: new Date(reference.updatedAt).toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' }),
@@ -3117,12 +3137,12 @@ function renderHomeDashboard() {
         <div class="combo-split">
           <section class="overall-compositions">
             <h4>${t(compositionTitle)}</h4>
-            <p class="trend-period">${t(compositionBasis)}</p>
+            <p class="trend-period">${archivedTrios.length ? t('rank.liveTriosBasis', {date:new Date(archivedTrios[0].latestMatchAt).toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'})}) : t(compositionBasis)}</p>
             <div class="combo-grid overall-composition-grid dashboard-scroll" tabindex="0" role="region" aria-label="${t(compositionTitle)}">${overallItems||`<p class="empty-state">${t(isCurrentSeason(officialStatsSource)?'rank.noData':'season.warming')}</p>`}</div>
           </section>
           <section class="trend-section">
         <div class="section-title-row"><h4>${t('trend.title')}</h4></div>
-        ${preseason?'':`<div class="trend-period"><p>${stale?t('trend.stale'):t('trend.period',{from:metaTrends.recentStart?new Date(metaTrends.recentStart).toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'}).slice(5):'—',to:metaTrends.end?new Date(Date.parse(metaTrends.end)-86400000).toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'}).slice(5):'—'})}</p>${newCharacterNames.length?`<p class="trend-new-character">${t('trend.newCharacterHold',{names:newCharacterNames.join(', ')})}</p>`:''}</div>
+        ${preseason?'':`<div class="trend-period"><p>${stale?t('trend.stale'):t('trend.period',{from:trends.recentStart?new Date(trends.recentStart).toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'}).slice(5):'—',to:trends.end?new Date(Date.parse(trends.end)-86400000).toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'}).slice(5):'—'})}</p>${newCharacterNames.length?`<p class="trend-new-character">${t('trend.newCharacterHold',{names:newCharacterNames.join(', ')})}</p>`:''}</div>
         <div class="trend-filters" aria-label="${t('trend.title')}">${[1,2,3].map(size=>`<button type="button" data-trend-size="${size}" aria-pressed="${size===activeTrendSize}">${t(`trend.size${size}`)}</button>`).join('')}</div>`}
         <div class="trend-chart dashboard-scroll" tabindex="0" role="region" aria-label="${t('trend.title')}">
           <div class="combo-grid trend-grid">${trendItems||`<p class="empty-state">${t(preseason?'season.noCompare':stale?'trend.stale':'trend.empty')}</p>`}</div>
@@ -3151,7 +3171,7 @@ function fullTeamRecommendationKey(anchorId) {
     tier: tierSelect.value,
     playable: [...playableVariantIds].sort(),
     cores: selectedCoresMap(),
-    stats: [officialStatsVersion, recentMetaVersion()],
+    stats: [officialStatsVersion, recentMetaVersion(), rankedTeamVersion()],
     tournament: tournamentStatsVersion,
     feedback: dataSignature(remoteFeedback),
     relationships: dataSignature(currentRelationshipRows()),
@@ -3441,7 +3461,7 @@ function renderRecommendations() {
     remoteFeedback: dataSignature(remoteFeedback),
     popularFeedback: dataSignature(popularFeedback),
     relationshipRows: dataSignature(currentRelationshipRows()),
-    stats: [officialStatsVersion, recentMetaVersion()],
+    stats: [officialStatsVersion, recentMetaVersion(), rankedTeamVersion()],
     tournament: tournamentStatsVersion,
   });
   if (recommendationKey === setupRecommendationRenderKey && recommendations.childElementCount > 0) return;
@@ -3476,7 +3496,7 @@ function renderRecommendations() {
     remoteFeedback: dataSignature(remoteFeedback),
     popularFeedback: dataSignature(popularFeedback),
     relationshipRows: dataSignature(currentRelationshipRows()),
-    stats: [officialStatsVersion, recentMetaVersion()],
+    stats: [officialStatsVersion, recentMetaVersion(), rankedTeamVersion()],
     tournament: tournamentStatsVersion,
   });
   const results = recommendationInputKey === recommendationCacheKey && recommendationCacheResults
@@ -3565,6 +3585,7 @@ function renderRecommendations() {
             ${archetypeChip}
             ${draftFitBadge(result.draftFit)}
             ${scoreAxisChips(result.scoreAxes,result.draftFit)}
+            ${shown.rankedEvidence ? rankedEvidenceNote(shown.rankedEvidence) : ''}
             ${experienceLabel}
             ${renderRecentEvidence(result.character.variantId, tierSelect.value, core?.core, t)}
             <p class="recommendation-summary">${compactText}</p>
@@ -3603,7 +3624,7 @@ function renderMatchFeedback() {
     slotAssignments,
     slotCores,
     tier: tierSelect.value,
-    stats: [officialStatsVersion, recentMetaVersion()],
+    stats: [officialStatsVersion, recentMetaVersion(), rankedTeamVersion()],
     tournament: tournamentStatsVersion,
     submitted: submittedFeedbackKeys.size,
     feedbackBuckets: Object.keys(remoteFeedback ?? {}).length,
@@ -4784,6 +4805,26 @@ async function refreshMetaTrends() {
 refreshMetaTrends();
 window.setInterval(refreshMetaTrends, 4 * 60 * 60 * 1000);
 
+async function refreshRankedTeams() {
+  const paths = [
+    'https://raw.githubusercontent.com/latte4today/ER-Team-Picker-app/main/src/rankedTeamSnapshot.json',
+    './src/rankedTeamSnapshot.json',
+  ];
+  for (const path of paths) {
+    try {
+      const response = await fetch(path, {cache:'no-store',signal:AbortSignal.timeout(12000)});
+      if (!response.ok || !response.headers.get('content-type')?.match(/json|text\/plain/)) continue;
+      if (setRankedTeamSnapshot(await response.json())) {
+        clearRecommendationCache();
+        render();
+      }
+      return;
+    } catch { /* Try the deployment copy when the remote fetch fails. */ }
+  }
+}
+refreshRankedTeams();
+window.setInterval(refreshRankedTeams, 4 * 60 * 60 * 1000);
+
 // ── Remote stats auto-update ─────────────────────────────────────────────────
 // compact(소용량, 추천 결과 동일) 우선 → full → 둘 다 실패 시 번들 fallback.
 // compact는 composition 저표본을 트림한 버전(lean concordance 동일 검증 완료, 계약값 min-games 20).
@@ -4857,7 +4898,7 @@ mountDraftAssist({
     activeSlot = null;
     renderAfterSelection();
   },
-  recommendationVersion: () => JSON.stringify([tierSelect.value, getLanguage(), [...playableVariantIds], recentMetaVersion(), officialStatsVersion]),
+  recommendationVersion: () => JSON.stringify([tierSelect.value, getLanguage(), [...playableVariantIds], recentMetaVersion(), officialStatsVersion, rankedTeamVersion()]),
 });
 render();
 void enablePlayerHistoryIfAvailable();

@@ -1,4 +1,12 @@
 export const ko = {
+  "rank.smallTrioSample": "소표본",
+  "rank.trioEvidence": "실전 조합 {count}판 · TOP 3 {top3}% · 승률 {win}% · 평균 {placement}위",
+  "rank.liveTrios": "실전 랭크 상위 조합",
+  "rank.liveTriosBasis": "최근 14일 아카이브 표본 · 최근 경기 {date} · 15판 이상, 표본 보정 TOP 3 순",
+  "recent.usageDown": "픽 비중 하락",
+  "recent.performanceDown": "TOP 3 비율 하락",
+  "recent.noDeclines": "표본과 변화 기준을 충족하는 하락이 없습니다.",
+  "recent.observedBeforeAfter": "{before}% → {after}% · {games}판",
   "skill.control": "CC 지속",
   "skill.compare": "지표별 비교",
   "skill.selectMetric": "지표 선택",

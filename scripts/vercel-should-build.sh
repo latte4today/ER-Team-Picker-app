@@ -29,6 +29,7 @@ DATA_ONLY=(
   ':(exclude)src/dakggRealtimeStats.js'
   ':(exclude)src/recentMetaSnapshot.js'
   ':(exclude)src/recentMetaSnapshot.json'
+  ':(exclude)src/rankedTeamSnapshot.json'
   ':(exclude)src/seasonState.js'
   ':(exclude)src/seasonState.json'
   ':(exclude)src/tournamentMeta.js'

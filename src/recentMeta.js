@@ -140,7 +140,7 @@ function movement(r,kind) {
   const n=kind==='usage'?r.games/r.pickShare:r.games,oldN=kind==='usage'?p.games/p.pickShare:p.games;
   const pooled=(current*n+previous*oldN)/(n+oldN),se=Math.sqrt(pooled*(1-pooled)*(1/n+1/oldN));
   const delta=current-previous,z=se>0?delta/se:0;
-  return Number.isFinite(z)&&delta>=(kind==='usage'?0.0025:0.02)?{delta,z}:null;
+  return Number.isFinite(z)&&Math.abs(delta)>=(kind==='usage'?0.0025:0.02)?{delta,z}:null;
 }
 function currentPulse(cohort,now) {
   const p=cohort.key==='unrank'&&cohort.freshness?cohort.pulse:null;
@@ -179,10 +179,11 @@ export function recentRankingEvidence(variantId,tier,now=Date.now()) {
   return {...e,row:{...e.row,...short},winRate:short.wins/short.games,
     top3Rate:short.top3/short.games,avgPlacement:short.placement/short.games};
 }
-export function recentMovers(tier='all',kind='usage',now=Date.now()) {
+export function recentMovers(tier='all',kind='usage',now=Date.now(),direction=1) {
   const cohort=recentCohort(tier,now);
   if(!cohort.freshness)return [];
   if(cohort.key==='unrank'){
+    if(direction!==1)return [];
     const pulse=currentPulse(cohort,now);
     if(!pulse)return [];
     const minimum=kind==='usage'?0.00025:0.005;
@@ -192,5 +193,5 @@ export function recentMovers(tier='all',kind='usage',now=Date.now()) {
   }
   // Bonferroni-style z>=4 conservatively screens both families across 116 builds.
   return Object.entries(cohort.rows).filter(([,row])=>canComparePreviousPatch(row.previous,cohort)).map(([variantId,row])=>({variantId,row,cohort,movement:movement(row,kind)}))
-    .filter(r=>r.movement?.z>=4).sort((a,b)=>b.movement.delta-a.movement.delta).slice(0,META_RANK_LIMIT);
+    .filter(r=>r.movement?.z*direction>=4).sort((a,b)=>direction*(b.movement.delta-a.movement.delta)).slice(0,META_RANK_LIMIT);
 }

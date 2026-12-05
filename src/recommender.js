@@ -1,4 +1,5 @@
 import {draftCoverage,draftFit} from './draftFit.js';
+import {rankedTrioEvidence} from './rankedTeams.js';
 import {applySkillMechanics, coreMechanicFit} from './skillMechanics.js';
 import {isCurrentSeason, currentSeason, isRankedOpeningWeek} from './seasonContext.js';
 import { characterVariants, roleNames, synergyPairs } from "./data.js";
@@ -3528,7 +3529,11 @@ export function evaluateCandidate(selectedIds, candidateId, tier = "all", remote
   const scoreAxes = VECTOR_SCORING_FLAGS.useLeanScoring
     ? leanCandidateComponents(effectiveCandidate, effectiveSelected, tier, scores, feedbackScore, fitOverride, structuralFit)
     : null;
-  const total = scoreAxes?.total ?? legacyTotal;
+  const rankedEvidence = selected.length === 2
+    ? rankedTrioEvidence([...selected.map(c => c.variantId), candidate.variantId], tier) : null;
+  // The regular official model and the live trio snapshot can share matches.
+  const observedTerm = (rankedEvidence?.adjustment ?? 0) * (isCurrentSeason(officialStatsSource) ? .35 : 1);
+  const total = (scoreAxes?.total ?? legacyTotal) + observedTerm;
 
   return {
     character: candidate,
@@ -3536,9 +3541,10 @@ export function evaluateCandidate(selectedIds, candidateId, tier = "all", remote
     total: Number(total.toFixed(3)),
     scores,
     draftFit: structuralFit,
+    rankedEvidence,
     scoreAxes: scoreAxes ? {
       individual: Number(scoreAxes.individual.toFixed(3)),
-      composition: Number(scoreAxes.composition.toFixed(3)),
+      composition: Number((scoreAxes.composition + observedTerm).toFixed(3)),
     } : null,
     archetype: VECTOR_SCORING_FLAGS.useArchetypeModel ? archetypeInfoFor(candidate, selected) : null,
     feedbackCandidateId: candidateFeedbackId,

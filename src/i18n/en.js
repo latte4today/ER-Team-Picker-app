@@ -1,4 +1,12 @@
 export const en = {
+  "rank.smallTrioSample": "Small sample",
+  "rank.trioEvidence": "{count} observed games · Top 3 {top3}% · Win {win}% · Avg. placement {placement}",
+  "rank.liveTrios": "Top observed Ranked teams",
+  "rank.liveTriosBasis": "14-day archive sample · Latest match {date} · 15+ matches, ordered by adjusted Top 3",
+  "recent.usageDown": "Pick share declines",
+  "recent.performanceDown": "Top 3 rate declines",
+  "recent.noDeclines": "No declines meet the sample and movement thresholds.",
+  "recent.observedBeforeAfter": "{before}% → {after}% · {games} games",
   "skill.control": "CC duration",
   "skill.compare": "Compare by metric",
   "skill.selectMetric": "Select metric",
