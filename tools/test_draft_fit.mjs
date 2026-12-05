@@ -37,7 +37,12 @@ try {
   assert.ok(mixedResults[0].character.role!=='support','a second damage source should lead an underpowered two-pick draft');
   const protectedCarry=draftFit(draftCoverage([tank,shooter],[{...tankVector, damage:1.3},carryVector]),
     {role:'support'},{...tankVector,frontline:0,damage:.25,peel:1,support:1});
-  assert.ok(protectedCarry.score>0,'adequate team damage still leaves room for protection');
+  assert.ok(protectedCarry.score>0,'two damage threats still leave room for protection');
+  const singleCarry=draftCoverage([tank,shooter],[{...tankVector,damage:.68}, {...carryVector,damage:1.3}]);
+  const lowDamagePick={...tankVector,frontline:0,damage:.46,peel:1,support:1};
+  const secondDamagePick={...lowDamagePick,damage:.94,peel:.34,support:.57};
+  assert.ok(draftFit(singleCarry,shooter,secondDamagePick).score>draftFit(singleCarry,{role:'support'},lowDamagePick).score,
+    'a pick that only reaches the total with one carry should still pay for an inadequate second damage source');
   const fixed=evaluateCandidate(['rio:bow','hart:guitar'],'lenox:whip');
   assert.equal(fixed.draftFit.primary,'frontline');
   updateOfficialStats({source:{seasonId:phase.seasonId-1},officialEmpiricalVectorStatsByTier:{

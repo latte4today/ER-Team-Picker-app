@@ -31,6 +31,9 @@ export function draftCoverage(team, vectors) {
     const max=Math.max(0,...values);
     const have=axis.id==='damage'?sum:max+(sum-max)*.55;
     const target=axis.id==='damage' ? (team.length===1 ? 1.42 : COMPLETED_TEAM_DAMAGE_TARGET) : axis.target;
+    if (axis.id==='damage' && team.length===2) {
+      return {...axis,target,missing:Math.max(0,target-have), strongest:max, secondary:sum-max};
+    }
     return {...axis,target,missing:Math.max(0,target-have)};
   });
 }
@@ -46,6 +49,9 @@ export function draftFit(coverage, character, vector) {
   const unmetDamage = damage?.target === COMPLETED_TEAM_DAMAGE_TARGET
     ? Math.max(0, damage.missing - profile.damage) / damage.target : 0;
   const protectionWeight = 1 - .55 * Math.min(1, unmetDamage * COMPLETED_TEAM_DAMAGE_TARGET / .35);
-  const score=gains.reduce((sum,gain)=>sum+gain.value*(gain.id==='peel'?protectionWeight:1),0)-2.4*unmetDamage;
+  const secondThreat = damage?.secondary === undefined ? 0
+    : Math.max(0, .88 - Math.max(damage.secondary, Math.min(damage.strongest, profile.damage)));
+  const score=gains.reduce((sum,gain)=>sum+gain.value*(gain.id==='peel'?protectionWeight:1),0)
+    - 2.4*unmetDamage - 1.2*secondThreat;
   return {score,primary:gains[0]?.value>=.12?gains[0].id:null};
 }
