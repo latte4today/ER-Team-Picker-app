@@ -5,7 +5,7 @@ import {mountDraftAssist} from './draftAssist.js';
 import { metaMovementRows, movementBar } from "./metaMovement.js";
 import { hasFullRankedBaseline } from "./characterAvailability.js";
 import { metaTrends as bundledMetaTrends } from "./metaTrends.js";
-import {preseasonReference, recentCohort, recentCoreRows, recentMetaVersion, recentRankingEvidence, recentStrengthCorrection, PRESEASON_META_POLICY} from './recentMeta.js';
+import {preseasonReference, recentCohort, recentCoreRows, recentCoreUsage, recentMetaVersion, recentRankingEvidence, recentStrengthCorrection, PRESEASON_META_POLICY} from './recentMeta.js';
 import {renderRecentEvidence, renderRecentDashboard} from './recentMetaView.js';
 import { characterVariants, roleNames, roles } from "./data.js";
 import {
@@ -86,7 +86,10 @@ function traitBuildRowsForVariant(variantId, tier) {
 
 function topCoresForVariant(variantId, tier, { limit = CORE_MAX_CHOICES, minGames = CORE_MIN_GAMES } = {}) {
   const rows = traitBuildRowsForVariant(variantId, tier);
-  return topCoreRowsForVariant(variantId, recentCoreRows(variantId, tier, rows), { limit, minGames })
+  const usage = recentCoreUsage(variantId, tier);
+  return topCoreRowsForVariant(variantId, recentCoreRows(variantId, tier, rows), { limit: usage ? Infinity : limit, minGames })
+    .sort((a,b) => usage ? (usage.get(String(b.core)) ?? 0) - (usage.get(String(a.core)) ?? 0) : b.games - a.games)
+    .slice(0, limit)
     .map((row) => ({
       core: row.core,
       name: row.name,
@@ -1135,14 +1138,12 @@ function altCoreChips(group, tier) {
   const { all, played, fitChosen } = coreRanked(group);
   const scoredByCode = new Map(all.map((row) => [String(row.recommendedCore.core), row]));
   const table = topCoresForVariant(group.best.character.variantId, tier);
-  // coreRanked's order when we have it - it knows which core fits this team -
-  // then anything the override left unevaluated, best placement first.
-  const ordered = [
-    ...all.map((row) => row.recommendedCore),
-    ...table
-      .filter((core) => !scoredByCode.has(String(core.core)))
-      .sort((a, b) => (b.top3Rate ?? 0) - (a.top3Rate ?? 0)),
-  ];
+  const byCode = new Map(all.map(row => [String(row.recommendedCore.core), row.recommendedCore]));
+  for (const core of table) byCode.set(String(core.core), core);
+  const usage = recentCoreUsage(group.best.character.variantId, tier);
+  const ordered = [...byCode.values()].sort((a,b) => usage
+    ? (usage.get(String(b.core)) ?? 0) - (usage.get(String(a.core)) ?? 0)
+    : (b.games ?? 0) - (a.games ?? 0));
   if (ordered.length < 2) return "";
   const currentCode = String(group.display?.recommendedCore?.core ?? "");
   const totalGames = ordered.reduce((sum, core) => sum + (core.games ?? 0), 0);
@@ -1151,7 +1152,8 @@ function altCoreChips(group, tier) {
     const img = traitImage(core.name);
     const icon = img ? `<img src="${img}" alt="">` : "";
     const rate = Number.isFinite(core.top3Rate) ? `${(core.top3Rate * 100).toFixed(1)}%` : "";
-    const share = totalGames > 0 ? Math.round(100 * (core.games ?? 0) / totalGames) : null;
+    const share = usage ? usage.has(String(core.core)) ? (100 * usage.get(String(core.core))).toFixed(1) : null
+      : totalGames > 0 ? Math.round(100 * (core.games ?? 0) / totalGames) : null;
     const current = String(core.core) === currentCode ? " rec-alt-current" : "";
     // Both numbers, because they disagree often enough to matter: the core most
     // people run is the best-placing one on about half of the builds that offer a
@@ -1160,9 +1162,9 @@ function altCoreChips(group, tier) {
     const style = playstyleTag(core.top3Rate, core.winRate);
     const title = `${core.name} · ${t("recommend.top3Rate")} ${rate}`
       + (win ? ` · ${t("recommend.winRate")} ${win}` : "")
-      + ` · ${t("recommend.pickShare")} ${share}%`
+      + (share === null ? "" : ` · ${t("recommend.pickShare")} ${share}%`)
       + (style ? ` · ${style.label}` : "")
-      + (row && row === played ? ` · ${t("recommend.mostPlayedCore")}` : "")
+      + (core === ordered[0] && (usage?.has(String(core.core)) ?? Boolean(played)) ? ` · ${t("recommend.mostPlayedCore")}` : "")
       + (row && row === fitChosen ? ` · ${t("recommend.fitsTeam")}` : "");
     return `<button type="button" class="rec-alt${current}" data-choose-pick="${group.best.character.variantId}" data-choose-core="${core.core ?? ""}" title="${title}">`
       + `${icon}<span>${core.name}</span>${rate ? `<small>${rate}</small>` : ""}`

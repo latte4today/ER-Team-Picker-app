@@ -30,3 +30,17 @@ const first=evaluateCandidate(['rio:bow','seres:two_handed_sword'],'luke:bat','a
 const second=evaluateCandidate(['rio:bow','seres:two_handed_sword'],'luke:bat','all',{},[],damage);
 assert.notEqual(first.total,second.total,'real scoring must reflect the chosen trait');
 console.log('Trait selection: shared self/team state, score and role effects, invalid/empty rejection, refresh and keyboard focus passed.');
+
+const chipState={
+  coreRanked:group=>({all:[group.best],played:group.best,fitChosen:null}),
+  topCoresForVariant:()=>[{core:'7000501',name:'벽력',games:44},{core:'7000401',name:'흡혈마',games:150}],
+  recentCoreUsage:()=>new Map([['7000501',.15],['7000401',.65]]),
+  traitImage:()=>null, playstyleTag:()=>null, t:key=>key,
+};
+vm.createContext(chipState);
+vm.runInContext(source.slice(source.indexOf('function altCoreChips('),source.indexOf('function compactReasonLabels(')),chipState);
+const best={character:{variantId:'nia:pistol'},recommendedCore:{core:'7000501',name:'벽력',games:44}};
+const html=chipState.altCoreChips({best,display:best},'all');
+assert.ok(html.indexOf('흡혈마')<html.indexOf('벽력'),'observed popularity, not the recommended core, determines chip order');
+assert.match(html,/<em>65\.0%<\/em>/,'use all picks as the denominator');
+assert.match(html,/rec-alt-current[^>]+data-choose-core="7000501"/,'active recommendation stays marked');

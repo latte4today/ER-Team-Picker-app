@@ -19,6 +19,8 @@ function capabilities(character, vector) {
   };
 }
 
+const COMPLETED_TEAM_DAMAGE_TARGET = 2.45;
+
 export function draftCoverage(team, vectors) {
   const profiles=team.map((c,i)=>capabilities(c,vectors[i]));
   return AXES.map(axis=>{
@@ -28,7 +30,7 @@ export function draftCoverage(team, vectors) {
     const sum=values.reduce((a,b)=>a+b,0);
     const max=Math.max(0,...values);
     const have=axis.id==='damage'?sum:max+(sum-max)*.55;
-    const target=axis.id==='damage'&&team.length===1?1.42:axis.target;
+    const target=axis.id==='damage' ? (team.length===1 ? 1.42 : COMPLETED_TEAM_DAMAGE_TARGET) : axis.target;
     return {...axis,target,missing:Math.max(0,target-have)};
   });
 }
@@ -38,6 +40,12 @@ export function draftFit(coverage, character, vector) {
   const gains=coverage.map(({id,target,missing,weight})=>({
     id,value:weight*Math.min(missing,profile[id])/target,
   })).sort((a,b)=>b.value-a.value);
-  const score=gains.reduce((sum,gain)=>sum+gain.value,0);
+  const damage = coverage.find(({id}) => id==='damage');
+  // Support can complete a high-damage team. When the finished team would still
+  // lack damage, protection alone should not outrank filling that shortfall.
+  const unmetDamage = damage?.target === COMPLETED_TEAM_DAMAGE_TARGET
+    ? Math.max(0, damage.missing - profile.damage) / damage.target : 0;
+  const protectionWeight = 1 - .55 * Math.min(1, unmetDamage * COMPLETED_TEAM_DAMAGE_TARGET / .35);
+  const score=gains.reduce((sum,gain)=>sum+gain.value*(gain.id==='peel'?protectionWeight:1),0)-2.4*unmetDamage;
   return {score,primary:gains[0]?.value>=.12?gains[0].id:null};
 }

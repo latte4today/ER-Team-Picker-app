@@ -3,6 +3,7 @@
 // Official publisher mirror: https://game.naver.com/lounge/Eternal_Return/board/detail/8265647
 // Original: https://playeternalreturn.com/posts/news/3867
 export const RANKED_AVAILABILITY = {
+  meissa: { firstFullRankedDay: '2026-12-02T00:00:00+09:00' }, // 13.2: ranked restriction through December 1.
   seres: { firstFullRankedDay: '2026-10-07T00:00:00+09:00' },
 };
 

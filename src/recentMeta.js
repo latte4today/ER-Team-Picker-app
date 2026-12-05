@@ -113,6 +113,13 @@ export function recentStrengthCorrection(variantId,tier,baseline,now=Date.now())
   return clamp((recent-baseline)*weight+momentum,-policy.maxCorrection,policy.maxCorrection);
 }
 
+// Usage can be displayed before this cohort is large enough to drive scoring.
+export function recentCoreUsage(variantId,tier,now=Date.now()) {
+  const evidence=recentEvidence(variantId,tier,now);
+  if (!evidence?.cohort.transfer || evidence.row.games<30) return null;
+  return new Map(evidence.row.cores.map(core=>[String(core.core),core.games/evidence.row.games]));
+}
+
 // Keep historical combat measurements for that exact core, replacing only its
 // outcome fields. Missing cores get no borrowed damage/healing measurements.
 export function recentCoreRows(variantId,tier,legacy=[],now=Date.now()) {

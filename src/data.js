@@ -66,6 +66,7 @@ export const characters = [
   c("mai", "마이", "frontline", ["peel", "shield", "durable"], "skill", 3),
   c("markus", "마커스", "frontline", ["initiate", "cc", "durable"], "hybrid", 3),
   c("magnus", "매그너스", "frontline", ["initiate", "cc", "durable"], "hybrid", 2),
+  c("meissa", "메이사", "ranged", ["sustained", "range", "poke", "mobility"], "hybrid", 3),
   c("mirka", "미르카", "bruiser", ["dive", "burst", "mobility"], "hybrid", 3),
   c("vanya", "바냐", "mage", ["poke", "selfShield", "zone", "mobility"], "skill", 3),
   c("barbara", "바바라", "mage", ["zone", "poke", "objective"], "skill", 4),
@@ -202,6 +203,7 @@ export const characterWeapons = {
   mai: ["whip"],
   markus: ["axe", "hammer"],
   martina: ["camera"],
+  meissa: ["bow"],
   mirka: ["hammer"],
   nadine: ["bow", "crossbow"],
   nathapon: ["camera"],
@@ -341,6 +343,7 @@ const initiateStrengths = {
 
 // 탈출 강도 (0–5): 교전 진입 후 빠져나오는 능력
 const escapeStrengths = {
+  meissa: 3, // Energy Shift
   daniel: 4, shoichi: 3, jackie: 2, cathy: 2,
 };
 

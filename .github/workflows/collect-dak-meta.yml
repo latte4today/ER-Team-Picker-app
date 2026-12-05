@@ -8,7 +8,7 @@ name: Collect dak.gg Meta
 on:
   push:
     branches: [main]
-    paths: ['tools/build_recent_meta.mjs']
+    paths: ['tools/build_recent_meta.mjs', 'src/officialCharacterCodes.js']
   schedule:
     - cron: '30 4 * * *' # 04:30 UTC / 13:30 KST - outside the collect-seeds windows
     - cron: '30 0,8,12,16,20 * * *' # Refresh season and patch cohorts every four hours.
