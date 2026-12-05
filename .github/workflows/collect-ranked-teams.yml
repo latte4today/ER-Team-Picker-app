@@ -1,0 +1,50 @@
+name: Publish Ranked Team Snapshot
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/collect-ranked-teams.yml
+      - tools/build_ranked_team_snapshot.mjs
+  schedule:
+    - cron: '20 */6 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: ranked-team-snapshot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - uses: actions/checkout@v5
+        with:
+          repository: latte4today/ER-Team-Picker-data
+          token: ${{ secrets.DATA_REPO_TOKEN }}
+          path: ranked-archive
+          persist-credentials: false
+      - name: Build current ranked team snapshot
+        run: node tools/build_ranked_team_snapshot.mjs ranked-archive/official-archive
+      - name: Publish aggregate counts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/rankedTeamSnapshot.json
+          git diff --cached --quiet && exit 0
+          git commit -m "data: refresh ranked team snapshot"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
