@@ -4575,3 +4575,55 @@ details[open] > summary .dashboard-expand-hint > span { transform: rotate(180deg
   margin: 8px 0 0;
   padding-inline-start: 24px;
 }
+
+.skill-catalog-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+}
+
+.skill-catalog-controls select {
+  max-width: 100%;
+  margin-inline-start: 4px;
+}
+
+.skill-analysis-metrics {
+  margin-block: 12px;
+}
+
+.skill-evidence-table th,
+.skill-evidence-table td {
+  text-align: start;
+  white-space: normal;
+  vertical-align: top;
+}
+
+.skill-evidence-table th > span {
+  margin-inline-end: 4px;
+  color: var(--muted);
+}
+
+.skill-evidence-table small {
+  display: block;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.combat-reference {
+  margin-block: 10px;
+}
+
+.combat-reference summary {
+  cursor: pointer;
+  width: fit-content;
+}
+
+.skill-catalog-controls + [data-skill-catalog-result] {
+  margin-block: 10px;
+}
+
+.skill-compare-scroll {
+  max-height: 20rem;
+  overflow: auto;
+}

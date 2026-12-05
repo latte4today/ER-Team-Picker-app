@@ -41,6 +41,7 @@ import {
 import { coreIconPath, topCoreRowsForVariant, normalizeCoreName } from "./traitMeta.js";
 import { officialPairSynergyLift } from "./pairSynergyLift.js";
 import { teamMetricProfile, teamMetricTags } from "./characterMetrics.js";
+import { renderSkillAnalysis, renderSkillCatalog, renderSkillComparison, renderTraitReference } from "./skillAnalysisView.js";
 import {
   helpsMeleeEngage,
   isCounterOnlyRanged,
@@ -2936,6 +2937,7 @@ function renderDashboardCharacterDetails(id) {
     }).join('') : `<p>${t(teamEmptyKey)}</p>`}`;
   return renderDetailPages([
     {label:t('detail.overview'),html:overview}, {label:t('detail.cores'),html:coreDetails},
+    {label:t('skill.title'),html:renderSkillAnalysis(character, cores[0]?.core)},
     {label:t('detail.teams'),html:teams},
     {label:t('detail.synergies'),html:renderCharacterSynergies(character)},
   ]);
@@ -3129,6 +3131,7 @@ function renderHomeDashboard() {
         </div>
       </section>
       ${renderRecentDashboard(tierSelect.value, characterById, t)}
+      ${renderSkillCatalog(characterVariants)}
       <section class="rank-section">
         <div class="section-title-row">
           <h3>${t("rank.characterTitle")}</h3>
@@ -3574,6 +3577,9 @@ function renderRecommendations() {
               ...selectedCoresMap(), [result.character.variantId]: core?.core,
             })}
             ${altCoreChips(group, tierSelect.value)}
+            <details class="combat-reference" data-character-skill="${result.character.variantId}" data-skill-core-code="${core?.core ?? ''}">
+              <summary>${t('skill.title')}</summary><div></div>
+            </details>
             <div class="feedback-row">
               <button class="feedback-button" type="button" data-choose-pick="${shown.character.variantId}" data-choose-core="${core?.core ?? ""}">${t("recommend.choosePick")}</button>
             </div>
@@ -4305,8 +4311,17 @@ recommendations.addEventListener("click", (event) => {
 });
 recommendations.addEventListener("toggle", (event) => {
   const card = event.target;
+  if (!card.open) return;
+  if (card.dataset.characterSkill || card.hasAttribute('data-trait-reference')) {
+    const body = card.lastElementChild;
+    if (body.childElementCount) return;
+    body.innerHTML = card.dataset.characterSkill
+      ? renderSkillAnalysis(characterById(card.dataset.characterSkill), card.dataset.skillCoreCode)
+      : renderTraitReference();
+    return;
+  }
   if (card.dataset.dashboardInline === 'true') return;
-  if (!card.open || (!card.dataset.dashboardCharacter && !card.dataset.dashboardTeam && !card.dataset.dashboardTrend)) return;
+  if (!card.dataset.dashboardCharacter && !card.dataset.dashboardTeam && !card.dataset.dashboardTrend) return;
   const body = card.querySelector('.dashboard-detail-body');
   if (!body) return;
   if (!body.childElementCount) {
@@ -4318,6 +4333,19 @@ recommendations.addEventListener("toggle", (event) => {
   }
   openDashboardDetails(card, body);
 }, true);
+recommendations.addEventListener('change', event => {
+  if (event.target.matches('[data-skill-compare]')) {
+    const catalog = event.target.closest('.skill-catalog');
+    const metric = event.target.value;
+    catalog.querySelector('[data-skill-comparison]').innerHTML = metric ? renderSkillComparison(characterVariants, metric) : '';
+    return;
+  }
+  if (!event.target.matches('[data-skill-variant], [data-skill-core]')) return;
+  const catalog = event.target.closest('.skill-catalog');
+  const variant = catalog.querySelector('[data-skill-variant]').value;
+  const core = catalog.querySelector('[data-skill-core]').value;
+  catalog.querySelector('[data-skill-catalog-result]').innerHTML = renderSkillAnalysis(characterById(variant), core);
+});
 dashboardDetailDialog.addEventListener("toggle", (event) => {
   const card = event.target;
   if (!card.open || card.dataset.dashboardInline !== 'true') return;

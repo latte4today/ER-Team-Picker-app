@@ -1,0 +1,65 @@
+// Ranked/Squad selection tree, patch 13.2. Effects are summaries; slots are
+// shared by main/secondary trees. Only the selected core enters scoring.
+export const traitSources = [
+  'https://playeternalreturn.com/posts/news/3742?hl=ko-KR',
+  'https://playeternalreturn.com/posts/news/3982?hl=ko-KR',
+  'https://erwagg.com/character/91?weapon=16',
+  'https://erwagg.com/character/5',
+  'https://erwagg.com/character/2?weapon=10',
+];
+
+const rows = [
+  [7000201, '파괴', 0, '취약', '같은 적에게 연속 적중하면 추가 고정 피해와 방어력 감소.', ['armorBreak', 'setup']],
+  [7000401, '파괴', 0, '흡혈마', '교전 중 적중을 반복할수록 흡혈과 공격 능력치 증가.', ['selfHeal', 'damageBuff', 'setup']],
+  [7000601, '파괴', 0, '아드레날린', '기본 공격 적중을 누적해 공격 속도 증가. 최대 중첩에서 이동 속도 증가.', ['attackSpeed', 'speed', 'setup']],
+  [7000701, '파괴', 0, '액셀러레이터', '교전 첫 기본 공격들을 가속하며 마지막 강화 타격에 추가 피해.', ['attackSpeed']],
+  [7010501, '파괴', 1, '열세극복', '자신보다 최대 체력이 높은 실험체에게 추가 피해.', ['hpDamage', 'setup']],
+  [7010901, '파괴', 1, '광분', '자신의 체력이 낮을수록 모든 피해 흡혈 증가.', ['selfHeal', 'setup']],
+  [7011001, '파괴', 1, '약자 멸시', '체력이 낮은 적에게 추가 피해.', ['execute', 'setup']],
+  [7011501, '파괴', 1, '상흔', '적중으로 치유 감소를 누적하고 최대 중첩 대상에게 추가 피해.', ['antiHeal', 'setup']],
+  [7011101, '파괴', 2, '곰 탈', '곰·적 실험체·보스 처치 중첩으로 공격 능력치 증가.', ['damageBuff', 'scaling']],
+  [7011201, '파괴', 2, '멧돼지 탈', '멧돼지·적 실험체·보스 처치 중첩으로 최대 체력 증가.', ['mitigation', 'scaling']],
+  [7011301, '파괴', 2, '늑대 탈', '늑대·적 실험체·보스 처치 중첩으로 공격 속도 증가.', ['attackSpeed', 'scaling']],
+  [7011401, '파괴', 2, '들개 탈', '들개·적 실험체·보스 처치 중첩으로 모든 피해 흡혈 증가.', ['selfHeal', 'scaling']],
+  [7100101, '저항', 0, '금강', '적을 이동 불가로 만들면 방어력 증가. 종료 시 주변 피해 및 둔화.', ['mitigation', 'area', 'slow', 'setup']],
+  [7100201, '저항', 0, '불괴', '무기 스킬 사용 후 받는 피해 감소 및 방해 효과 저항 증가.', ['mitigation', 'tenacity', 'setup']],
+  [7100401, '저항', 0, '빛의 수호', '자신에게 보호막. 파괴될 때 해로운 효과 해제 및 이동 속도 증가.', ['selfShield', 'cleanse', 'speed', 'setup']],
+  [7100501, '저항', 0, '응징', '받은 피해로 감쇄 중첩을 얻습니다. 기본 공격으로 중첩을 써서 피해와 둔화를 주거나, 기다려 회복합니다.', ['mitigation', 'slow', 'selfHeal', 'setup']],
+  [7110101, '저항', 1, '대담', '스킬 또는 특성으로 보호막이나 회복을 받으면 방어력 증가.', ['mitigation', 'setup']],
+  [7111001, '저항', 1, '진통제', '자신의 체력이 낮을수록 방어력 증가.', ['mitigation', 'setup']],
+  [7110701, '저항', 1, '불굴', '궁극기 사용 시 자신에게 보호막 부여.', ['selfShield', 'setup']],
+  [7111101, '저항', 1, '경계심', '낮은 체력에서 적 실험체의 피해를 받으면 잠시 피해 감소.', ['mitigation', 'setup']],
+  [7110401, '저항', 2, '견고', '방해 효과 저항 증가.', ['tenacity']],
+  [7110601, '저항', 2, '먹보', '음식 섭취 시간이 짧아지고 회복량이 낮은 음식의 회복량 증가.', ['economy']],
+  [7110201, '저항', 2, '특공대', '주변에 아군이 없을 때 받는 피해 감소.', ['mitigation', 'setup']],
+  [7111201, '저항', 2, '담금질', '2일 차 낮부터 방어력이 주기적으로 증가.', ['mitigation', 'scaling']],
+  [7211301, '지원', 0, '폭발 선인장', '적에게 표식을 남기고 아군 적중으로 폭발. 터뜨린 아군의 이동 속도 증가.', ['allySpeed', 'hpDamage', 'setup']],
+  [7200201, '지원', 0, '증폭 드론', '궁극기 사용 시 인근 아군과 자신의 이동 속도 및 스킬 피해 증가.', ['allySpeed', 'teamDamage', 'teamArea', 'setup']],
+  [7200301, '지원', 0, '치유 드론', '낮은 체력에서 피격 시 주변 아군과 자신을 시간에 걸쳐 회복.', ['allyHeal', 'selfHeal', 'teamArea', 'setup']],
+  [7200501, '지원', 0, '헌신', '적 실험체에게 개별 스킬로 피해를 주면 주변 아군과 자신에게 보호막.', ['allyShield', 'selfShield', 'teamArea', 'setup']],
+  [7211001, '지원', 1, '사냥의 전율', '야생동물 대상 피해 증가. 사냥에 관여하면 회복 및 이동 속도 증가.', ['objective', 'economy']],
+  [7210101, '지원', 1, '가시 덤불', '적을 이동 불가로 만들면 치유 감소 및 받는 피해 증가.', ['antiHeal', 'vulnerability', 'setup']],
+  [7211401, '지원', 1, '위압감', '가까운 적이 받는 피해 증가.', ['vulnerability', 'area']],
+  [7200101, '지원', 1, '초재생', '자신의 스킬·특성이 만드는 보호막과 회복 효과 증폭.', ['healShieldAmp', 'setup']],
+  [7210401, '지원', 2, '후방 보급', '밤마다 망원 카메라 획득.', ['vision', 'economy']],
+  [7211101, '지원', 2, '코인 토스', '실험체 처치 관여 시 추가 크레딧 획득.', ['economy']],
+  [7210801, '지원', 2, '할인 쿠폰', '키오스크 구매 비용 감소.', ['economy']],
+  [7110801, '지원', 2, '캠핑 가이드', '가젯 에너지, 비전투 이동, 채집 및 음식 제작 지원.', ['economy']],
+  [7300101, '혼돈', 0, '스텔라 차지', '서로 다른 스킬 사용 후 기본 공격에 추가 피해 및 기본 스킬 쿨다운 감소.', ['reset', 'setup']],
+  [7300201, '혼돈', 0, '도깨비불', '짧은 시간에 큰 피해를 주면 지속 피해와 강한 치유 감소 부여.', ['dot', 'antiHeal', 'setup']],
+  [7000501, '혼돈', 0, '벽력', '스킬로 피해를 주면 전류가 발생해 주변 적에게 한 번 전이. 먼 거리에서 피해 증가.', ['area', 'distanceDamage', 'setup']],
+  [7300301, '혼돈', 0, '와류', '같은 적에게 연속 적중하면 이동 속도 증가. 종료 시 주변 피해와 명중 대상 수에 비례한 자가 회복.', ['speed', 'area', 'selfHeal', 'setup']],
+  [7310201, '혼돈', 1, '서큘러 시스템', '스킬 사용으로 자신을 회복.', ['selfHeal', 'setup']],
+  [7010701, '혼돈', 1, '상처 악화', '적 실험체에게 피해를 입히면 추가 지속 피해.', ['dot', 'setup']],
+  [7310401, '혼돈', 1, '철갑탄', '적 실험체에게 피해를 주면 잠시 방어 관통 증가.', ['penetration', 'setup']],
+  [7310601, '혼돈', 1, '속사', '스킬 사용 후 기본 공격 적중 시 공격 능력치 및 공격 속도 증가.', ['damageBuff', 'attackSpeed', 'setup']],
+  [7310101, '혼돈', 2, '힘의 축적', '시간이 지날수록 공격력 또는 스킬 증폭 증가.', ['damageBuff', 'scaling']],
+  [7310301, '혼돈', 2, '오버워치', '쿨다운 감소를 제공하고 일정 수치 보유 시 추가 능력치 부여.', ['reset', 'scaling']],
+  [7310501, '혼돈', 2, 'R_echarger', '궁극기 쿨다운 감소. 궁극기 사용 후 잠시 공격 능력치 증가.', ['reset', 'damageBuff', 'setup']],
+  [7310701, '혼돈', 2, '천상의 수집품', '높은 등급의 장비를 장착할수록 능력치 증가.', ['scaling']],
+];
+
+export const rankedTraitMechanics = rows.map(([code, tree, slot, name, summary, effects]) =>
+  ({code: String(code), tree, slot, name, summary, effects}));
+
+export const traitMechanicsByCode = Object.fromEntries(rankedTraitMechanics.map(row => [row.code, row]));

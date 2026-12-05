@@ -1,4 +1,5 @@
 import {draftCoverage,draftFit} from './draftFit.js';
+import {applySkillMechanics, coreMechanicFit} from './skillMechanics.js';
 import {isCurrentSeason, currentSeason, isRankedOpeningWeek} from './seasonContext.js';
 import { characterVariants, roleNames, synergyPairs } from "./data.js";
 import { getFeedbackScore, loadFeedback } from "./feedback.js";
@@ -973,7 +974,8 @@ function characterVectorFromEffective(eff) {
   }
 
   for (const axis of VECTOR_AXES) v[axis] = clamp(v[axis], 0, 1.3);
-  return blendEmpiricalVector(v, eff, eff.effectiveCore?.core, eff.effectiveTier ?? "all");
+  const blended = blendEmpiricalVector(v, eff, eff.effectiveCore?.core, eff.effectiveTier ?? "all");
+  return applySkillMechanics(blended, eff);
 }
 
 function characterVector(character, core, tier = "all") {
@@ -2462,6 +2464,7 @@ function leanCandidateComponents(candidate, selected, tier, scores, feedbackScor
   // the whole heuristic bundle to fix it costs outcome gradient (it also carries the
   // structural terms measured at AUC 0.494), so the core terms get their own weight.
   const coreTerm = (scores.officialCoreFit + scores.officialCoreRoleShift) * config.coreFitWeight;
+  const mechanicsFit = coreMechanicFit(candidate);
   // Separate from coreTerm on purpose. coreFitWeight buys agreement with what
   // players pick and pays for it in how those picks place (see its comment);
   // this is the core's own measured outcome, and it sits in `individual` so
@@ -2469,7 +2472,7 @@ function leanCandidateComponents(candidate, selected, tier, scores, feedbackScor
   const coreStrengthTerm = leanCoreStrengthScore(candidate, tier) * config.coreStrengthWeight;
   const stackPenalty = leanStackPenalty(candidate, selected, config);
   if (structuralFit) {
-    const individual = strengthScore * 0.30 + coreStrengthTerm * 0.5 - candidate.difficulty * config.difficultyWeight;
+    const individual = strengthScore * 0.30 + coreStrengthTerm * 0.5 + mechanicsFit - candidate.difficulty * config.difficultyWeight;
     const composition = structuralFit.score - stackPenalty + clamp(scores.relationship + feedbackScore, -.25, .25);
     return { individual, composition, total: individual+composition };
   }
@@ -2481,7 +2484,7 @@ function leanCandidateComponents(candidate, selected, tier, scores, feedbackScor
     : 0;
   const individual =
     strengthScore * strengthWeight +
-    coreStrengthTerm -
+    coreStrengthTerm + mechanicsFit -
     candidate.difficulty * config.difficultyWeight +
     standaloneContext;
   const composition = selected.length > 0 ? (
