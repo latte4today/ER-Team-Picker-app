@@ -8,7 +8,7 @@ name: Collect dak.gg Meta
 on:
   push:
     branches: [main]
-    paths: ['tools/build_recent_meta.mjs', 'src/officialCharacterCodes.js']
+    paths: ['tools/build_recent_meta.mjs', 'src/officialCharacterCodes.js', '.github/workflows/collect-dak-meta.yml']
   schedule:
     - cron: '30 4 * * *' # 04:30 UTC / 13:30 KST - outside the collect-seeds windows
     - cron: '30 0,8,12,16,20 * * *' # Refresh season and patch cohorts every four hours.
@@ -24,12 +24,11 @@ on:
         required: false
         default: false
 
-concurrency:
-  group: collect-dak-meta-${{ github.ref }}
-  cancel-in-progress: false
-
 jobs:
   recent-meta:
+    concurrency:
+      group: collect-dak-recent-${{ github.ref }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -72,6 +71,9 @@ jobs:
           done
           [ "$pushed" -eq 1 ]
   collect:
+    concurrency:
+      group: collect-dak-daily-${{ github.ref }}
+      cancel-in-progress: false
     if: (github.event_name == 'workflow_dispatch' || github.event.schedule == '30 4 * * *') && inputs.recent_only != true
     runs-on: ubuntu-latest
     timeout-minutes: 60
