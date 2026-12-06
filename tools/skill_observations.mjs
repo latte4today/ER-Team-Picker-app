@@ -46,6 +46,11 @@ export const supplementalKits = {
 // Effects missed by literal parsing or whose subjects are ambiguous in the
 // existing localization. Keys refer to official Skill/Group/Name IDs.
 export const reviewedSkills = {
+  1026200: {add: ['summon', 'zone']},
+  1026210: {add: ['summon', 'zone']},
+  1026300: {add: ['projectile']},
+  1026310: {add: ['projectile']},
+  1026410: {add: ['zone']},
   1002300: {add: ['projectile', 'channel']},
   1002400: {add: ['freeMove', 'reset']},
   1002500: {add: ['fear', 'localControl']},

@@ -317,7 +317,7 @@ export const en = {
   "recommender.signatureReasons.adela": "Adela limits enemy movement with skill placement and CC, creating angles for allied skill dealers.",
   "recommender.signatureReasons.alonso": "Alonso opens fights with guaranteed CC and wide area control, setting up targets for allies to focus.",
   "recommender.signatureReasons.arda": "Arda stabilizes engage timing for dive compositions with CC and support abilities.",
-  "recommender.signatureReasons.barbara": "Barbara controls areas with installations, limiting enemy entry and maintaining sustained fire.",
+  "recommender.signatureReasons.barbara": "Barbara can hold a path to her allies with sentries and her grenade stun. With Artifact selected, she can also avoid a burst aimed at her.",
   "recommender.signatureReasons.bernice": "Bernice counters enemy dives with traps and suppression, compensating for short-range dealers.",
   "recommender.signatureReasons.bianca": "Bianca excels at quickly eliminating a single target with burst damage and CC.",
   "recommender.signatureReasons.bihyung": "Bihyung pressures the enemy core dealer quickly with strong dive and burst damage.",

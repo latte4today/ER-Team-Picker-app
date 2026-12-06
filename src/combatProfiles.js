@@ -46,7 +46,6 @@ const byCharacter = {
   tia: "rangedEngageHelper",
   nia: "rangedEngageHelper",
   bernice: "rangedEngageHelper",
-  barbara: "rangedEngageHelper",
   nathapon: "rangedEngageHelper",
   lucia: "rangedEngageHelper",
 
@@ -61,6 +60,7 @@ const byCharacter = {
   craver: "diveFollowRanged",
 
   zahir: "counterOnlyRanged",
+  barbara: "counterOnlyRanged",
   sissela: "counterOnlyRanged",
   adriana: "counterOnlyRanged",
   rio: "counterOnlyRanged",

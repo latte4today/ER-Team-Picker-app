@@ -39,6 +39,10 @@ try {
     'two melee picks do not generate a request to protect a backline dealer');
   assert.equal(protectionReason(['luke:bat', 'rio:bow']), true,
     'the protection reason still applies to a selected backline dealer');
+  assert.equal(protectionReason(['luke:bat', 'barbara:pistol']), false,
+    'Barbara can contest enemy entries with her own kit');
+  assert.equal(protectionReason(['barbara:pistol', 'rio:bow']), true,
+    'a self-sufficient mage does not remove another carry’s protection needs');
   const mixed=['sua:hammer','nia:pistol'];
   const mixedResults=sample(mixed);
   assert.ok(mixedResults[0].character.role!=='support','a second damage source should lead an underpowered two-pick draft');

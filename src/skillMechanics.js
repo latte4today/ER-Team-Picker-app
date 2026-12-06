@@ -97,6 +97,20 @@ export function skillProfile(character) {
   return profile;
 }
 
+export function entryDenial(character) {
+  const stats = skillProfile(character)?.strength;
+  if (!stats) return 0;
+  return Math.min(1, stats.antiDive + .9 * Math.min(stats.zone, stats.hardControl));
+}
+
+export function backlineProtectionNeed(character) {
+  if (!['ranged','mage'].includes(character?.role)) return 0;
+  const stats = skillProfile(character)?.strength;
+  if (!stats) return 1;
+  return Math.max(.18, 1 - .36 * Math.min(1.5, stats.independentMove)
+    - .22 * Math.min(2, stats.survival) - .54 * entryDenial(character));
+}
+
 export function applySkillMechanics(vector, character) {
   const kit = skillProfile(character);
   if (!kit) return vector;
@@ -106,7 +120,7 @@ export function applySkillMechanics(vector, character) {
   // Boost control and peel at their point of use. Long-range CC is not
   // evidence of dive mobility, and target-only leaps cannot supply retreat.
   add('cc', .07 * Math.min(2, strength.hardControl) + .03 * Math.min(1, strength.areaControl));
-  add('peel', .07 * Math.min(1.5, strength.protection) + .05 * Math.min(1, strength.antiDive));
+  add('peel', .07 * Math.min(1.5, strength.protection) + .20 * entryDenial(character));
   add('durability', .045 * Math.min(2, strength.survival));
   add('sustain', .035 * Math.min(1.5, strength.healing));
   add('engage', .05 * Math.min(1.25, strength.hardControl) * Math.min(1, strength.independentMove + .6 * strength.followUp)

@@ -1,6 +1,6 @@
 import {draftCoverage,draftFit} from './draftFit.js';
 import {rankedTrioEvidence} from './rankedTeams.js';
-import {applySkillMechanics, coreMechanicFit} from './skillMechanics.js';
+import {applySkillMechanics, backlineProtectionNeed, coreMechanicFit} from './skillMechanics.js';
 import {isCurrentSeason, currentSeason, isRankedOpeningWeek} from './seasonContext.js';
 import { characterVariants, roleNames, synergyPairs } from "./data.js";
 import { getFeedbackScore, loadFeedback } from "./feedback.js";
@@ -469,6 +469,10 @@ function isMeleeDealer(character) {
 
 function isBacklineDealer(character) {
   return character.role === "ranged" || character.role === "mage";
+}
+
+function teamBacklineProtectionNeed(team) {
+  return Math.max(0, ...team.map(backlineProtectionNeed));
 }
 
 function isSupport(character) {
@@ -1448,7 +1452,7 @@ function vectorSpecializationScore(candidate, selected, selectedVector = null, c
   const cv = candidateVector ?? characterVectorFromEffective(candidate);
   let score = 0;
 
-  const selectedHasBacklineDealer = selected.some(isBacklineDealer);
+  const protectionNeed = teamBacklineProtectionNeed(selected);
   const selectedCanStart = selSum.engage >= 0.45 || selSum.frontline >= 0.9 || (selSum.cc >= 1.65 && selSum.tempo >= 0.75);
   const selectedHasFrontline = selected.some(isFrontRole) || selSum.frontline >= 1.00 || (selSum.durability >= 1.35 && selSum.engage >= 0.25);
   const selectedHasFollowup = selSum.burst >= 0.28 || selSum.pick >= 0.28 || selSum.tempo >= 0.90 || selSum.damage >= 1.45;
@@ -1461,7 +1465,7 @@ function vectorSpecializationScore(candidate, selected, selectedVector = null, c
   if (selectedCanStart && !selectedHasFollowup) score += cv.burst * 0.44 + cv.pick * 0.34 + cv.tempo * 0.20 + cv.duel * 0.16;
   if (!selectedHasControlPlan) score += cv.cc * 0.26 + cv.zone * 0.28 + cv.pick * 0.10;
 
-  if (selectedHasBacklineDealer && selSum.peel < 0.45) score += cv.peel * 0.70;
+  if (selSum.peel < 0.45) score += cv.peel * 0.70 * protectionNeed;
   if (selSum.frontline >= 0.65 && selSum.sustain < 0.50) score += cv.sustain * 0.48;
 
   if (selSum.damage < 1.30) {
@@ -2657,7 +2661,6 @@ function specializationReasons(candidate, selected, scores) {
   const selectedHasFrontline = selected.some(isFrontRole) || selSum.frontline >= 1.00 || (selSum.durability >= 1.35 && selSum.engage >= 0.25);
   const selectedCanStart = selSum.engage >= 0.45 || selSum.frontline >= 0.9 || (selSum.cc >= 1.65 && selSum.tempo >= 0.75);
   const selectedHasFollowup = selSum.burst >= 0.28 || selSum.pick >= 0.28 || selSum.tempo >= 0.90 || selSum.damage >= 1.45;
-  const selectedHasBacklineDealer = selected.some(isBacklineDealer);
 
   if (!selectedHasFrontline && (cv.frontline >= 0.55 || cv.engage >= 0.35)) {
     reasons.push(t("recommender.reason.specNeedsFrontline", { nameSubject: subjectName(candidate), name: characterName(candidate) }));
@@ -2669,7 +2672,7 @@ function specializationReasons(candidate, selected, scores) {
     reasons.push(t("recommender.reason.specNeedsFollowup", { nameSubject: subjectName(candidate), name: characterName(candidate) }));
   }
   const candidateCanProtect = cv.peel >= 0.25 || candidate.tags.some((tag) => ["peel", "shield", "healing"].includes(tag));
-  if (selectedHasBacklineDealer && selSum.peel < 0.45 && candidateCanProtect) {
+  if (teamBacklineProtectionNeed(selected) >= 0.64 && selSum.peel < 0.45 && candidateCanProtect) {
     reasons.push(t("recommender.reason.specNeedsPeel", { nameSubject: subjectName(candidate), name: characterName(candidate) }));
   }
   if (selSum.frontline >= 1.25 && selSum.range < 0.25 && (cv.range >= 0.35 || cv.poke >= 0.25 || cv.zone >= 0.22)) {
@@ -3359,7 +3362,7 @@ function officialCoreRoleShiftScore(candidate, selected, tier, cores = {}) {
     - selectedCoreProfile.support * 0.18;
   const selectedCc = teamCcPower(selected) + selectedCoreProfile.cc * 0.85;
   const selectedHasFront = selected.some((character) => isFrontRole(character) || isTank(character));
-  const selectedHasBackline = selected.some(isBacklineDealer);
+  const protectionNeed = teamBacklineProtectionNeed(selected);
   const selectedHasSupport = selected.some(isSupport) || selectedCoreProfile.support >= 0.62;
   const candidateIsPrimaryDps = isMeleeDealer(candidate) || isBacklineDealer(candidate);
   const candidateCanFront = isFrontRole(candidate) || isTank(candidate);
@@ -3374,7 +3377,7 @@ function officialCoreRoleShiftScore(candidate, selected, tier, cores = {}) {
 
   const needsDamage = selectedShape.reliableDps < 1 || selectedDamage < 0.35;
   const needsFront = !selectedHasFront && selected.length >= 1;
-  const needsPeel = selectedHasBackline && !selectedHasSupport && selectedCc < 2.1;
+  const needsPeel = protectionNeed >= 0.64 && !selectedHasSupport && selectedCc < 2.1;
   const needsCc = selectedCc < 1.6;
 
   if (needsDamage) {

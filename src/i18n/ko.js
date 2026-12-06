@@ -317,7 +317,7 @@ export const ko = {
   "recommender.signatureReasons.adela": "아델라는 스킬 배치와 CC로 상대 이동을 제한해 아군 스킬 딜러의 적중 각을 만들어줍니다.",
   "recommender.signatureReasons.alonso": "알론소는 확정 CC와 넓은 광역 군중제어로 한 번에 교전을 열어 아군 포커싱 대상을 만들어줍니다.",
   "recommender.signatureReasons.arda": "아르다는 CC와 보조 능력으로 박치기 조합의 진입 호응을 안정적으로 만들어줍니다.",
-  "recommender.signatureReasons.barbara": "바바라는 설치물 중심의 지역 장악으로 상대가 들어오는 길을 제한하고 지속 화력을 냅니다.",
+  "recommender.signatureReasons.barbara": "바바라는 센트리건과 수류탄 기절을 아군 쪽 진입로에 두면 파고드는 적을 받아치기 좋습니다. 아티팩트 선택 시 자신에게 집중되는 피해를 한 번 피할 수 있습니다.",
   "recommender.signatureReasons.bernice": "버니스는 덫과 저지력으로 상대 진입을 끊어 짧은 사거리 딜러의 약점을 보완합니다.",
   "recommender.signatureReasons.bianca": "비앙카는 순간 폭딜과 단일 CC로 한 대상을 빠르게 전장이탈시키는 데 강점이 있습니다.",
   "recommender.signatureReasons.bihyung": "비형은 진입 후 순간 화력과 포커싱이 좋아 상대 핵심 딜러를 빠르게 압박합니다.",

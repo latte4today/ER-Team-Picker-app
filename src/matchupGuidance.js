@@ -1,5 +1,6 @@
 import { characterMetric } from './characterMetrics.js';
 import { combatStyle } from './combatProfiles.js';
+import { backlineProtectionNeed, entryDenial } from './skillMechanics.js';
 
 // Tactical comparisons, not measured encounter win rates.
 export function matchupProfile(team) {
@@ -9,7 +10,7 @@ export function matchupProfile(team) {
     p.melee+=Number(melee(member)); p.ranged+=Number(ranged(member));
     p.first+=Number(melee(member)&&(style==='firstEngage'||style==='guardSometimesEngage'));
     p.dive+=Number(style==='firstEngage'||style==='delayedEngage'||tags.has('dive'));
-    p.guard+=Number(style==='guardOnly'||tags.has('peel')||tags.has('shield'));
+    p.guard+=Number(guarding(member));
     p.counter+=Number(style==='counterOnlyRanged'||style==='guardOnly');
     p.zone+=Number(tags.has('zone'));
     p.helpers+=Number(style==='rangedEngageHelper');
@@ -27,7 +28,8 @@ const tagsOf = c => new Set(c.tags ?? []);
 const ranged = c => ['ranged', 'mage'].includes(c.role);
 const melee = c => ['frontline', 'bruiser', 'assassin'].includes(c.role);
 const diving = c => ['firstEngage', 'delayedEngage'].includes(combatStyle(c)) || tagsOf(c).has('dive');
-const guarding = c => combatStyle(c) === 'guardOnly' || tagsOf(c).has('peel') || tagsOf(c).has('shield');
+const guarding = c => combatStyle(c) === 'guardOnly' || tagsOf(c).has('peel') || tagsOf(c).has('shield') || entryDenial(c) >= .7;
+const exposed = c => backlineProtectionNeed(c) >= .64;
 const zoneControl = c => tagsOf(c).has('zone') || tagsOf(c).has('poke');
 const idOf = c => c.variantId ?? c.characterId ?? c.id;
 const mean = xs => xs.reduce((s, n) => s + n, 0) / Math.max(1, xs.length);
@@ -69,8 +71,8 @@ export function compareMatchup(ownTeam, enemyTeam) {
   const a = matchupProfile(ownTeam), b = matchupProfile(enemyTeam), risks = [], chances = [];
   const add = (rows, kind, reason, priority, own, enemy, ownScore, enemyScore) =>
     rows.push(comparison(kind, reason, priority, own, enemy, ownScore, enemyScore, ownTeam, enemyTeam));
-  if (b.dive >= 2 && a.ranged >= 2 && a.guard === 0)
-    add(risks, 'caution', 'exposedBackline', 3, ownTeam.filter(ranged), enemyTeam.filter(diving), vulnerability, c => reach(c) - mean(ownTeam.filter(ranged).map(mobility)));
+  if (b.dive >= 2 && ownTeam.filter(exposed).length >= 2 && a.guard === 0)
+    add(risks, 'caution', 'exposedBackline', 3, ownTeam.filter(exposed), enemyTeam.filter(diving), vulnerability, c => reach(c) - mean(ownTeam.filter(exposed).map(mobility)));
   if (a.melee >= 2 && a.first >= 1 && b.guard >= 1 && b.counter >= 1)
     add(risks, 'caution', 'deniedEngage', 2, ownTeam.filter(melee), enemyTeam.filter(guarding), c => 5 - mobility(c), control);
   if (a.melee >= 2 && b.ranged >= 2 && b.zone >= 1 && a.helpers === 0)
