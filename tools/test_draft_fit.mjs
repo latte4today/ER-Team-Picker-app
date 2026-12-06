@@ -32,6 +32,13 @@ try {
   assert.ok(frontline[0].character.role==='frontline'||frontline[0].character.role==='bruiser');
   assert.equal(new Set([...damage,...frontline].map(r=>r.character.characterId)).size,10);
   assert.ok(new Set(frontline.map(r=>r.draftFit.score)).size>=4,'avoid saturating several compatible picks at the same fit value');
+  const backlineProtectionReason = '후방 딜러를 살릴 보호';
+  const protectionReason = pair => evaluateCandidate(pair, 'johann:arcana').reasons
+    .some(reason => reason.includes(backlineProtectionReason));
+  assert.equal(protectionReason(['abigail:axe', 'luke:bat']), false,
+    'two melee picks do not generate a request to protect a backline dealer');
+  assert.equal(protectionReason(['luke:bat', 'rio:bow']), true,
+    'the protection reason still applies to a selected backline dealer');
   const mixed=['sua:hammer','nia:pistol'];
   const mixedResults=sample(mixed);
   assert.ok(mixedResults[0].character.role!=='support','a second damage source should lead an underpowered two-pick draft');

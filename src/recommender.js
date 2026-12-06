@@ -1448,7 +1448,7 @@ function vectorSpecializationScore(candidate, selected, selectedVector = null, c
   const cv = candidateVector ?? characterVectorFromEffective(candidate);
   let score = 0;
 
-  const selectedHasBacklinePlan = selSum.range >= 0.35 || selSum.poke >= 0.35 || selSum.damage >= 1.15;
+  const selectedHasBacklineDealer = selected.some(isBacklineDealer);
   const selectedCanStart = selSum.engage >= 0.45 || selSum.frontline >= 0.9 || (selSum.cc >= 1.65 && selSum.tempo >= 0.75);
   const selectedHasFrontline = selected.some(isFrontRole) || selSum.frontline >= 1.00 || (selSum.durability >= 1.35 && selSum.engage >= 0.25);
   const selectedHasFollowup = selSum.burst >= 0.28 || selSum.pick >= 0.28 || selSum.tempo >= 0.90 || selSum.damage >= 1.45;
@@ -1461,7 +1461,7 @@ function vectorSpecializationScore(candidate, selected, selectedVector = null, c
   if (selectedCanStart && !selectedHasFollowup) score += cv.burst * 0.44 + cv.pick * 0.34 + cv.tempo * 0.20 + cv.duel * 0.16;
   if (!selectedHasControlPlan) score += cv.cc * 0.26 + cv.zone * 0.28 + cv.pick * 0.10;
 
-  if (selectedHasBacklinePlan && selSum.peel < 0.45) score += cv.peel * 0.70;
+  if (selectedHasBacklineDealer && selSum.peel < 0.45) score += cv.peel * 0.70;
   if (selSum.frontline >= 0.65 && selSum.sustain < 0.50) score += cv.sustain * 0.48;
 
   if (selSum.damage < 1.30) {
@@ -2657,7 +2657,7 @@ function specializationReasons(candidate, selected, scores) {
   const selectedHasFrontline = selected.some(isFrontRole) || selSum.frontline >= 1.00 || (selSum.durability >= 1.35 && selSum.engage >= 0.25);
   const selectedCanStart = selSum.engage >= 0.45 || selSum.frontline >= 0.9 || (selSum.cc >= 1.65 && selSum.tempo >= 0.75);
   const selectedHasFollowup = selSum.burst >= 0.28 || selSum.pick >= 0.28 || selSum.tempo >= 0.90 || selSum.damage >= 1.45;
-  const selectedHasBacklinePlan = selSum.range >= 0.35 || selSum.poke >= 0.35 || selSum.damage >= 1.15;
+  const selectedHasBacklineDealer = selected.some(isBacklineDealer);
 
   if (!selectedHasFrontline && (cv.frontline >= 0.55 || cv.engage >= 0.35)) {
     reasons.push(t("recommender.reason.specNeedsFrontline", { nameSubject: subjectName(candidate), name: characterName(candidate) }));
@@ -2669,7 +2669,7 @@ function specializationReasons(candidate, selected, scores) {
     reasons.push(t("recommender.reason.specNeedsFollowup", { nameSubject: subjectName(candidate), name: characterName(candidate) }));
   }
   const candidateCanProtect = cv.peel >= 0.25 || candidate.tags.some((tag) => ["peel", "shield", "healing"].includes(tag));
-  if (selectedHasBacklinePlan && selSum.peel < 0.45 && candidateCanProtect) {
+  if (selectedHasBacklineDealer && selSum.peel < 0.45 && candidateCanProtect) {
     reasons.push(t("recommender.reason.specNeedsPeel", { nameSubject: subjectName(candidate), name: characterName(candidate) }));
   }
   if (selSum.frontline >= 1.25 && selSum.range < 0.25 && (cv.range >= 0.35 || cv.poke >= 0.25 || cv.zone >= 0.22)) {
