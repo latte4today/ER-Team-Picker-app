@@ -2,7 +2,7 @@ export const DAK_META_SOURCE = {
   leaderboard: "https://dak.gg/er/leaderboard",
   statistics: "https://dak.gg/er/statistics",
   seasonKey: "SEASON_22",
-  generatedAt: "2026-12-19T11:07:38.370Z",
+  generatedAt: "2026-12-20T11:13:48.185Z",
 };
 
 export const statsTierBuckets = {
@@ -27,10 +27,10 @@ export const experimentTiers = {
   all: {
     debi_marlene: "B",
     estelle: "S",
-    meissa: "D",
     katja: "A",
-    aya: "B",
+    meissa: "D",
     craver: "B",
+    aya: "A",
     yuki: "B",
     shoichi: "D",
     lucia: "B",
@@ -38,375 +38,375 @@ export const experimentTiers = {
     rio: "B",
     hisui: "C",
     luke: "B",
-    fenrir: "B",
+    haze: "B",
     jackie: "D",
-    haze: "A",
-    magnus: "B",
+    magnus: "C",
+    fenrir: "B",
     aiden: "B",
     abigail: "C",
     darko: "B",
-    yumin: "A",
+    yumin: "S",
     isol: "S",
     nicky: "C",
     rozzi: "S",
-    hyunwoo: "C",
-    kenneth: "B",
+    hyunwoo: "D",
+    kenneth: "C",
+    sissela: "C",
     bihyung: "B",
-    sissela: "B",
     yan: "B",
     isaac: "B",
-    shirin: "C",
-    li_dailin: "S",
-    cathy: "B",
     leon: "A",
-    istvan: "C",
     karla: "A",
+    li_dailin: "A",
+    shirin: "B",
+    cathy: "B",
+    istvan: "C",
+    seres: "B",
+    nia: "A",
     daniel: "A",
     felix: "S",
-    seres: "B",
-    nia: "S",
     garnet: "B",
     lenore: "B",
-    alex: "B",
     vanya: "A",
-    piolo: "B",
+    alex: "A",
+    piolo: "A",
     lenox: "B",
     barbara: "B",
-    henry: "B",
     markus: "B",
-    tsubame: "A",
-    emma: "A",
+    henry: "B",
+    tsubame: "B",
     william: "A",
+    emma: "A",
     eleven: "A",
-    mirka: "B",
-    justina: "D",
+    mirka: "A",
     camilo: "S",
+    justina: "D",
     adriana: "A",
     chiara: "C",
-    sua: "B",
+    laura: "B",
     bianca: "C",
-    tia: "B",
-    laura: "S",
-    bernice: "C",
-    nadine: "B",
+    sua: "B",
+    tia: "A",
+    bernice: "B",
     alonso: "D",
+    nadine: "A",
     chloe: "S",
     nathapon: "S",
-    arda: "C",
+    echion: "B",
     irem: "S",
-    echion: "A",
-    silvia: "S",
     eva: "S",
-    ian: "S",
+    silvia: "A",
+    arda: "D",
+    ian: "A",
+    celine: "B",
+    hart: "B",
     fiora: "B",
-    hart: "C",
-    celine: "A",
     elena: "B",
-    hyejin: "S",
-    adela: "B",
+    hyejin: "B",
     sho: "B",
-    coreline: "D",
-    theodore: "C",
+    adela: "A",
     adina: "C",
     leni: "D",
-    tazia: "A",
+    coreline: "D",
+    tazia: "S",
+    theodore: "B",
     zahir: "S",
-    jenny: "A",
+    jenny: "B",
     mai: "A",
-    martina: "C",
-    charlotte: "D",
+    martina: "B",
+    charlotte: "C",
     priya: "C",
     johann: "B"
   },
   bronze: {
     debi_marlene: "B",
-    meissa: "B",
-    katja: "B",
+    meissa: "C",
+    katja: "A",
     estelle: "S",
     aya: "S",
-    yuki: "A",
     hisui: "C",
+    yuki: "A",
     craver: "B",
     lucia: "B",
-    blair: "D",
     shoichi: "D",
+    blair: "D",
     rio: "B",
     abigail: "B",
     luke: "C",
     darko: "B",
-    jackie: "D",
     magnus: "B",
-    bihyung: "C",
-    fenrir: "B",
+    jackie: "D",
     haze: "B",
-    nicky: "B",
+    bihyung: "B",
+    nicky: "C",
+    fenrir: "B",
     aiden: "A",
     yumin: "A",
     isol: "S",
     rozzi: "S",
     hyunwoo: "D",
+    sissela: "B",
     shirin: "C",
     nia: "A",
     leon: "S",
-    sissela: "B",
     li_dailin: "A",
-    istvan: "D",
-    kenneth: "B",
+    istvan: "C",
+    kenneth: "C",
     seres: "B",
     lenore: "S",
     cathy: "B",
-    isaac: "B",
     garnet: "B",
+    isaac: "B",
     vanya: "A",
     yan: "B",
-    karla: "A",
+    karla: "B",
     felix: "A",
     daniel: "A",
-    barbara: "B",
-    lenox: "B",
-    tsubame: "B",
+    barbara: "C",
     henry: "B",
+    tsubame: "B",
     alex: "A",
-    markus: "B",
-    eleven: "A",
+    lenox: "B",
+    markus: "C",
+    eleven: "S",
     piolo: "S",
     emma: "B",
-    sua: "B",
     mirka: "B",
     camilo: "S",
-    tia: "A",
+    sua: "B",
     adriana: "B",
+    tia: "A",
     bianca: "C",
     chiara: "C",
+    laura: "C",
     alonso: "B",
     justina: "D",
-    laura: "B",
     william: "A",
-    nadine: "B",
-    bernice: "C",
     nathapon: "S",
-    irem: "B",
+    bernice: "C",
+    nadine: "A",
     chloe: "S",
+    irem: "B",
     eva: "A",
     arda: "C",
     ian: "A",
-    celine: "A",
-    elena: "B",
+    celine: "B",
     silvia: "A",
-    echion: "A",
+    elena: "B",
+    echion: "B",
     fiora: "B",
-    hart: "D",
-    coreline: "D",
+    hart: "C",
     hyejin: "B",
     sho: "A",
-    adina: "B",
+    coreline: "D",
     leni: "D",
-    theodore: "D",
+    adina: "B",
     adela: "B",
-    tazia: "A",
+    theodore: "C",
+    tazia: "S",
     zahir: "S",
     jenny: "B",
     mai: "B",
     charlotte: "C",
-    martina: "C",
+    martina: "B",
     priya: "C",
     johann: "A"
   },
   gold: {
     debi_marlene: "B",
-    meissa: "B",
-    katja: "B",
+    meissa: "C",
+    katja: "A",
     estelle: "S",
     aya: "S",
-    yuki: "A",
     hisui: "C",
+    yuki: "A",
     craver: "B",
     lucia: "B",
-    blair: "D",
     shoichi: "D",
+    blair: "D",
     rio: "B",
     abigail: "B",
     luke: "C",
     darko: "B",
-    jackie: "D",
     magnus: "B",
-    bihyung: "C",
-    fenrir: "B",
+    jackie: "D",
     haze: "B",
-    nicky: "B",
+    bihyung: "B",
+    nicky: "C",
+    fenrir: "B",
     aiden: "A",
     yumin: "A",
     isol: "S",
     rozzi: "S",
     hyunwoo: "D",
+    sissela: "B",
     shirin: "C",
     nia: "A",
     leon: "S",
-    sissela: "B",
     li_dailin: "A",
-    istvan: "D",
-    kenneth: "B",
+    istvan: "C",
+    kenneth: "C",
     seres: "B",
     lenore: "S",
     cathy: "B",
-    isaac: "B",
     garnet: "B",
+    isaac: "B",
     vanya: "A",
     yan: "B",
-    karla: "A",
+    karla: "B",
     felix: "A",
     daniel: "A",
-    barbara: "B",
-    lenox: "B",
-    tsubame: "B",
+    barbara: "C",
     henry: "B",
+    tsubame: "B",
     alex: "A",
-    markus: "B",
-    eleven: "A",
+    lenox: "B",
+    markus: "C",
+    eleven: "S",
     piolo: "S",
     emma: "B",
-    sua: "B",
     mirka: "B",
     camilo: "S",
-    tia: "A",
+    sua: "B",
     adriana: "B",
+    tia: "A",
     bianca: "C",
     chiara: "C",
+    laura: "C",
     alonso: "B",
     justina: "D",
-    laura: "B",
     william: "A",
-    nadine: "B",
-    bernice: "C",
     nathapon: "S",
-    irem: "B",
+    bernice: "C",
+    nadine: "A",
     chloe: "S",
+    irem: "B",
     eva: "A",
     arda: "C",
     ian: "A",
-    celine: "A",
-    elena: "B",
+    celine: "B",
     silvia: "A",
-    echion: "A",
+    elena: "B",
+    echion: "B",
     fiora: "B",
-    hart: "D",
-    coreline: "D",
+    hart: "C",
     hyejin: "B",
     sho: "A",
-    adina: "B",
+    coreline: "D",
     leni: "D",
-    theodore: "D",
+    adina: "B",
     adela: "B",
-    tazia: "A",
+    theodore: "C",
+    tazia: "S",
     zahir: "S",
     jenny: "B",
     mai: "B",
     charlotte: "C",
-    martina: "C",
+    martina: "B",
     priya: "C",
     johann: "A"
   },
   platinum_plus: {
     debi_marlene: "B",
-    meissa: "B",
-    katja: "B",
+    meissa: "C",
+    katja: "A",
     estelle: "S",
     aya: "S",
-    yuki: "A",
     hisui: "C",
+    yuki: "A",
     craver: "B",
     lucia: "B",
-    blair: "D",
     shoichi: "D",
+    blair: "D",
     rio: "B",
     abigail: "B",
     luke: "C",
     darko: "B",
-    jackie: "D",
     magnus: "B",
-    bihyung: "C",
-    fenrir: "B",
+    jackie: "D",
     haze: "B",
-    nicky: "B",
+    bihyung: "B",
+    nicky: "C",
+    fenrir: "B",
     aiden: "A",
     yumin: "A",
     isol: "S",
     rozzi: "S",
     hyunwoo: "D",
+    sissela: "B",
     shirin: "C",
     nia: "A",
     leon: "S",
-    sissela: "B",
     li_dailin: "A",
-    istvan: "D",
-    kenneth: "B",
+    istvan: "C",
+    kenneth: "C",
     seres: "B",
     lenore: "S",
     cathy: "B",
-    isaac: "B",
     garnet: "B",
+    isaac: "B",
     vanya: "A",
     yan: "B",
-    karla: "A",
+    karla: "B",
     felix: "A",
     daniel: "A",
-    barbara: "B",
-    lenox: "B",
-    tsubame: "B",
+    barbara: "C",
     henry: "B",
+    tsubame: "B",
     alex: "A",
-    markus: "B",
-    eleven: "A",
+    lenox: "B",
+    markus: "C",
+    eleven: "S",
     piolo: "S",
     emma: "B",
-    sua: "B",
     mirka: "B",
     camilo: "S",
-    tia: "A",
+    sua: "B",
     adriana: "B",
+    tia: "A",
     bianca: "C",
     chiara: "C",
+    laura: "C",
     alonso: "B",
     justina: "D",
-    laura: "B",
     william: "A",
-    nadine: "B",
-    bernice: "C",
     nathapon: "S",
-    irem: "B",
+    bernice: "C",
+    nadine: "A",
     chloe: "S",
+    irem: "B",
     eva: "A",
     arda: "C",
     ian: "A",
-    celine: "A",
-    elena: "B",
+    celine: "B",
     silvia: "A",
-    echion: "A",
+    elena: "B",
+    echion: "B",
     fiora: "B",
-    hart: "D",
-    coreline: "D",
+    hart: "C",
     hyejin: "B",
     sho: "A",
-    adina: "B",
+    coreline: "D",
     leni: "D",
-    theodore: "D",
+    adina: "B",
     adela: "B",
-    tazia: "A",
+    theodore: "C",
+    tazia: "S",
     zahir: "S",
     jenny: "B",
     mai: "B",
     charlotte: "C",
-    martina: "C",
+    martina: "B",
     priya: "C",
     johann: "A"
   },
   diamond_plus: {
     debi_marlene: "B",
     estelle: "S",
-    meissa: "D",
     katja: "A",
-    aya: "B",
+    meissa: "D",
     craver: "B",
+    aya: "A",
     yuki: "B",
     shoichi: "D",
     lucia: "B",
@@ -414,177 +414,177 @@ export const experimentTiers = {
     rio: "B",
     hisui: "C",
     luke: "B",
-    fenrir: "B",
+    haze: "B",
     jackie: "D",
-    haze: "A",
-    magnus: "B",
+    magnus: "C",
+    fenrir: "B",
     aiden: "B",
     abigail: "C",
     darko: "B",
-    yumin: "A",
+    yumin: "S",
     isol: "S",
     nicky: "C",
     rozzi: "S",
-    hyunwoo: "C",
-    kenneth: "B",
+    hyunwoo: "D",
+    kenneth: "C",
+    sissela: "C",
     bihyung: "B",
-    sissela: "B",
     yan: "B",
     isaac: "B",
-    shirin: "C",
-    li_dailin: "S",
-    cathy: "B",
     leon: "A",
-    istvan: "C",
     karla: "A",
+    li_dailin: "A",
+    shirin: "B",
+    cathy: "B",
+    istvan: "C",
+    seres: "B",
+    nia: "A",
     daniel: "A",
     felix: "S",
-    seres: "B",
-    nia: "S",
     garnet: "B",
     lenore: "B",
-    alex: "B",
     vanya: "A",
-    piolo: "B",
+    alex: "A",
+    piolo: "A",
     lenox: "B",
     barbara: "B",
-    henry: "B",
     markus: "B",
-    tsubame: "A",
-    emma: "A",
+    henry: "B",
+    tsubame: "B",
     william: "A",
+    emma: "A",
     eleven: "A",
-    mirka: "B",
-    justina: "D",
+    mirka: "A",
     camilo: "S",
+    justina: "D",
     adriana: "A",
     chiara: "C",
-    sua: "B",
+    laura: "B",
     bianca: "C",
-    tia: "B",
-    laura: "S",
-    bernice: "C",
-    nadine: "B",
+    sua: "B",
+    tia: "A",
+    bernice: "B",
     alonso: "D",
+    nadine: "A",
     chloe: "S",
     nathapon: "S",
-    arda: "C",
+    echion: "B",
     irem: "S",
-    echion: "A",
-    silvia: "S",
     eva: "S",
-    ian: "S",
+    silvia: "A",
+    arda: "D",
+    ian: "A",
+    celine: "B",
+    hart: "B",
     fiora: "B",
-    hart: "C",
-    celine: "A",
     elena: "B",
-    hyejin: "S",
-    adela: "B",
+    hyejin: "B",
     sho: "B",
-    coreline: "D",
-    theodore: "C",
+    adela: "A",
     adina: "C",
     leni: "D",
-    tazia: "A",
+    coreline: "D",
+    tazia: "S",
+    theodore: "B",
     zahir: "S",
-    jenny: "A",
+    jenny: "B",
     mai: "A",
-    martina: "C",
-    charlotte: "D",
+    martina: "B",
+    charlotte: "C",
     priya: "C",
     johann: "B"
   },
   mithril_plus: {
-    debi_marlene: "S",
-    craver: "B",
-    blair: "B",
-    estelle: "S",
-    shoichi: "B",
+    debi_marlene: "A",
+    craver: "A",
+    blair: "A",
+    estelle: "A",
     lucia: "A",
-    kenneth: "A",
+    shoichi: "B",
+    kenneth: "B",
     yuki: "B",
-    meissa: "C",
     fenrir: "C",
-    yan: "A",
-    jackie: "D",
-    rio: "A",
-    felix: "A",
-    luke: "B",
+    yan: "S",
+    luke: "A",
+    rio: "B",
     rozzi: "S",
+    meissa: "C",
+    jackie: "C",
+    felix: "A",
     aiden: "B",
+    katja: "C",
+    haze: "A",
+    aya: "A",
     isaac: "D",
-    haze: "B",
-    katja: "B",
-    aya: "B",
     magnus: "C",
     hyunwoo: "C",
-    daniel: "B",
-    isol: "B",
-    li_dailin: "B",
-    hisui: "C",
     karla: "S",
-    yumin: "A",
+    hisui: "B",
+    isol: "A",
+    daniel: "B",
     william: "A",
+    sissela: "B",
+    li_dailin: "B",
+    yumin: "B",
     lenox: "B",
-    piolo: "B",
     emma: "A",
-    alex: "S",
-    leon: "B",
     darko: "B",
-    sissela: "A",
-    istvan: "C",
-    nadine: "A",
+    piolo: "B",
+    alex: "S",
+    leon: "A",
     garnet: "A",
+    istvan: "D",
+    nadine: "S",
     eleven: "B",
-    shirin: "C",
-    seres: "A",
-    fiora: "B",
-    cathy: "C",
-    nicky: "B",
-    abigail: "C",
-    mirka: "C",
     nia: "B",
+    nicky: "B",
+    seres: "A",
+    fiora: "A",
+    abigail: "C",
+    cathy: "C",
+    shirin: "C",
+    mirka: "C",
+    sua: "B",
     ian: "B",
-    vanya: "B",
+    vanya: "A",
     bihyung: "B",
-    sua: "C",
-    martina: "B",
-    justina: "B",
-    chiara: "C",
-    tia: "S",
-    markus: "B",
     barbara: "A",
+    markus: "C",
     adriana: "A",
-    bianca: "C",
-    echion: "A",
     adina: "A",
-    adela: "C",
-    tsubame: "A",
+    tia: "S",
+    chiara: "C",
+    echion: "B",
+    laura: "S",
+    justina: "D",
+    bianca: "C",
     hyejin: "A",
     alonso: "C",
-    silvia: "S",
-    elena: "A",
-    bernice: "D",
-    laura: "S",
+    tsubame: "B",
+    adela: "B",
+    elena: "B",
+    martina: "B",
     camilo: "C",
+    chloe: "B",
+    zahir: "B",
+    bernice: "D",
+    hart: "S",
+    silvia: "S",
     irem: "B",
     mai: "S",
-    chloe: "B",
-    lenore: "B",
-    zahir: "B",
-    nathapon: "S",
     leni: "C",
-    henry: "B",
-    hart: "B",
-    arda: "D",
+    nathapon: "A",
     eva: "A",
+    henry: "B",
+    arda: "D",
+    lenore: "C",
+    celine: "A",
     sho: "B",
     theodore: "D",
-    celine: "B",
     tazia: "A",
-    coreline: "C",
     jenny: "A",
-    priya: "A",
+    coreline: "B",
+    priya: "B",
     charlotte: "D",
     johann: "A"
   }
@@ -593,3367 +593,3331 @@ export const experimentTiers = {
 export const statisticsPerformance = {
   all: {
     debi_marlene: {
-      games: 14177,
-      avgPlacement: 4.32,
-      winRate: 0.12,
-      top3Rate: 0.387
+      games: 13900,
+      avgPlacement: 4.31,
+      winRate: 0.123,
+      top3Rate: 0.388
     },
     estelle: {
-      games: 10702,
+      games: 10180,
       avgPlacement: 4.22,
       winRate: 0.138,
-      top3Rate: 0.41
-    },
-    meissa: {
-      games: 10472,
-      avgPlacement: 4.36,
-      winRate: 0.115,
-      top3Rate: 0.382
+      top3Rate: 0.411
     },
     katja: {
-      games: 10249,
-      avgPlacement: 4.31,
+      games: 10150,
+      avgPlacement: 4.3,
       winRate: 0.134,
-      top3Rate: 0.392
+      top3Rate: 0.393
     },
-    aya: {
-      games: 9287,
-      avgPlacement: 4.21,
-      winRate: 0.139,
-      top3Rate: 0.41
+    meissa: {
+      games: 9611,
+      avgPlacement: 4.36,
+      winRate: 0.116,
+      top3Rate: 0.38
     },
     craver: {
-      games: 8959,
-      avgPlacement: 4.3,
-      winRate: 0.115,
-      top3Rate: 0.398
+      games: 9158,
+      avgPlacement: 4.29,
+      winRate: 0.117,
+      top3Rate: 0.399
+    },
+    aya: {
+      games: 9013,
+      avgPlacement: 4.18,
+      winRate: 0.142,
+      top3Rate: 0.415
     },
     yuki: {
-      games: 8870,
+      games: 8627,
       avgPlacement: 4.25,
-      winRate: 0.125,
-      top3Rate: 0.409
+      winRate: 0.124,
+      top3Rate: 0.41
     },
     shoichi: {
-      games: 8068,
-      avgPlacement: 4.46,
+      games: 8128,
+      avgPlacement: 4.47,
       winRate: 0.118,
-      top3Rate: 0.364
+      top3Rate: 0.362
     },
     lucia: {
-      games: 8038,
-      avgPlacement: 4.32,
-      winRate: 0.127,
+      games: 7974,
+      avgPlacement: 4.34,
+      winRate: 0.124,
       top3Rate: 0.388
     },
     blair: {
-      games: 7858,
-      avgPlacement: 4.43,
+      games: 7333,
+      avgPlacement: 4.42,
       winRate: 0.114,
-      top3Rate: 0.364
+      top3Rate: 0.365
     },
     rio: {
-      games: 7368,
+      games: 7322,
       avgPlacement: 4.29,
-      winRate: 0.146,
-      top3Rate: 0.393
+      winRate: 0.143,
+      top3Rate: 0.395
     },
     hisui: {
-      games: 7304,
-      avgPlacement: 4.47,
-      winRate: 0.125,
-      top3Rate: 0.36
+      games: 7286,
+      avgPlacement: 4.46,
+      winRate: 0.126,
+      top3Rate: 0.361
     },
     luke: {
-      games: 6883,
-      avgPlacement: 4.35,
-      winRate: 0.127,
-      top3Rate: 0.38
-    },
-    fenrir: {
-      games: 6514,
-      avgPlacement: 4.42,
-      winRate: 0.113,
-      top3Rate: 0.366
-    },
-    jackie: {
-      games: 6494,
-      avgPlacement: 4.37,
-      winRate: 0.115,
-      top3Rate: 0.379
+      games: 6756,
+      avgPlacement: 4.34,
+      winRate: 0.13,
+      top3Rate: 0.381
     },
     haze: {
-      games: 6423,
-      avgPlacement: 4.2,
-      winRate: 0.147,
-      top3Rate: 0.412
+      games: 6306,
+      avgPlacement: 4.21,
+      winRate: 0.144,
+      top3Rate: 0.41
+    },
+    jackie: {
+      games: 6269,
+      avgPlacement: 4.38,
+      winRate: 0.116,
+      top3Rate: 0.379
     },
     magnus: {
-      games: 6335,
-      avgPlacement: 4.34,
-      winRate: 0.127,
-      top3Rate: 0.387
+      games: 6216,
+      avgPlacement: 4.36,
+      winRate: 0.125,
+      top3Rate: 0.382
+    },
+    fenrir: {
+      games: 6187,
+      avgPlacement: 4.43,
+      winRate: 0.11,
+      top3Rate: 0.363
     },
     aiden: {
-      games: 6147,
-      avgPlacement: 4.32,
-      winRate: 0.13,
-      top3Rate: 0.392
+      games: 6157,
+      avgPlacement: 4.3,
+      winRate: 0.128,
+      top3Rate: 0.394
     },
     abigail: {
-      games: 6000,
+      games: 5837,
       avgPlacement: 4.38,
-      winRate: 0.126,
+      winRate: 0.13,
       top3Rate: 0.381
     },
     darko: {
-      games: 5860,
-      avgPlacement: 4.33,
-      winRate: 0.133,
-      top3Rate: 0.395
+      games: 5761,
+      avgPlacement: 4.35,
+      winRate: 0.127,
+      top3Rate: 0.388
     },
     yumin: {
-      games: 5777,
-      avgPlacement: 4.26,
-      winRate: 0.14,
-      top3Rate: 0.405
-    },
-    isol: {
-      games: 5767,
-      avgPlacement: 4.23,
-      winRate: 0.146,
-      top3Rate: 0.407
-    },
-    nicky: {
-      games: 5601,
-      avgPlacement: 4.36,
-      winRate: 0.123,
-      top3Rate: 0.387
-    },
-    rozzi: {
-      games: 5512,
-      avgPlacement: 4.19,
-      winRate: 0.143,
-      top3Rate: 0.415
-    },
-    hyunwoo: {
-      games: 5115,
-      avgPlacement: 4.34,
-      winRate: 0.128,
-      top3Rate: 0.393
-    },
-    kenneth: {
-      games: 5029,
-      avgPlacement: 4.29,
-      winRate: 0.141,
-      top3Rate: 0.394
-    },
-    bihyung: {
-      games: 4884,
-      avgPlacement: 4.25,
-      winRate: 0.132,
-      top3Rate: 0.411
-    },
-    sissela: {
-      games: 4764,
+      games: 5646,
       avgPlacement: 4.24,
-      winRate: 0.137,
-      top3Rate: 0.402
-    },
-    yan: {
-      games: 4658,
-      avgPlacement: 4.31,
-      winRate: 0.132,
-      top3Rate: 0.396
-    },
-    isaac: {
-      games: 4600,
-      avgPlacement: 4.34,
-      winRate: 0.126,
-      top3Rate: 0.38
-    },
-    shirin: {
-      games: 4567,
-      avgPlacement: 4.38,
-      winRate: 0.112,
-      top3Rate: 0.379
-    },
-    li_dailin: {
-      games: 4496,
-      avgPlacement: 4.19,
-      winRate: 0.133,
-      top3Rate: 0.413
-    },
-    cathy: {
-      games: 4483,
-      avgPlacement: 4.24,
-      winRate: 0.128,
-      top3Rate: 0.407
-    },
-    leon: {
-      games: 4472,
-      avgPlacement: 4.21,
-      winRate: 0.138,
-      top3Rate: 0.414
-    },
-    istvan: {
-      games: 4168,
-      avgPlacement: 4.34,
-      winRate: 0.115,
-      top3Rate: 0.387
-    },
-    karla: {
-      games: 4088,
-      avgPlacement: 4.22,
-      winRate: 0.133,
-      top3Rate: 0.407
-    },
-    daniel: {
-      games: 4024,
-      avgPlacement: 4.18,
-      winRate: 0.119,
-      top3Rate: 0.422
-    },
-    felix: {
-      games: 4014,
-      avgPlacement: 4.18,
-      winRate: 0.149,
-      top3Rate: 0.418
-    },
-    seres: {
-      games: 3969,
-      avgPlacement: 4.21,
-      winRate: 0.148,
-      top3Rate: 0.403
-    },
-    nia: {
-      games: 3932,
-      avgPlacement: 4.23,
-      winRate: 0.149,
-      top3Rate: 0.405
-    },
-    garnet: {
-      games: 3920,
-      avgPlacement: 4.19,
-      winRate: 0.131,
-      top3Rate: 0.414
-    },
-    lenore: {
-      games: 3750,
-      avgPlacement: 4.23,
-      winRate: 0.138,
-      top3Rate: 0.413
-    },
-    alex: {
-      games: 3563,
-      avgPlacement: 4.14,
-      winRate: 0.123,
-      top3Rate: 0.431
-    },
-    vanya: {
-      games: 3563,
-      avgPlacement: 4.2,
-      winRate: 0.149,
-      top3Rate: 0.414
-    },
-    piolo: {
-      games: 3464,
-      avgPlacement: 4.21,
-      winRate: 0.125,
-      top3Rate: 0.407
-    },
-    lenox: {
-      games: 3440,
-      avgPlacement: 4.29,
-      winRate: 0.135,
-      top3Rate: 0.397
-    },
-    barbara: {
-      games: 3322,
-      avgPlacement: 4.19,
-      winRate: 0.153,
-      top3Rate: 0.424
-    },
-    henry: {
-      games: 3287,
-      avgPlacement: 4.23,
-      winRate: 0.134,
+      winRate: 0.145,
       top3Rate: 0.41
     },
-    markus: {
-      games: 3248,
-      avgPlacement: 4.3,
-      winRate: 0.139,
-      top3Rate: 0.397
-    },
-    tsubame: {
-      games: 3212,
-      avgPlacement: 4.24,
-      winRate: 0.132,
-      top3Rate: 0.409
-    },
-    emma: {
-      games: 3211,
-      avgPlacement: 4.16,
-      winRate: 0.154,
-      top3Rate: 0.43
-    },
-    william: {
-      games: 3127,
+    isol: {
+      games: 5561,
       avgPlacement: 4.21,
-      winRate: 0.156,
-      top3Rate: 0.404
-    },
-    eleven: {
-      games: 3095,
-      avgPlacement: 4.21,
-      winRate: 0.148,
-      top3Rate: 0.419
-    },
-    mirka: {
-      games: 3002,
-      avgPlacement: 4.17,
-      winRate: 0.154,
+      winRate: 0.149,
       top3Rate: 0.411
     },
-    justina: {
-      games: 2962,
-      avgPlacement: 4.36,
-      winRate: 0.123,
+    nicky: {
+      games: 5547,
+      avgPlacement: 4.37,
+      winRate: 0.121,
+      top3Rate: 0.381
+    },
+    rozzi: {
+      games: 5491,
+      avgPlacement: 4.19,
+      winRate: 0.144,
+      top3Rate: 0.413
+    },
+    hyunwoo: {
+      games: 5081,
+      avgPlacement: 4.37,
+      winRate: 0.126,
       top3Rate: 0.385
     },
-    camilo: {
-      games: 2951,
-      avgPlacement: 4.35,
-      winRate: 0.149,
-      top3Rate: 0.391
+    kenneth: {
+      games: 4937,
+      avgPlacement: 4.32,
+      winRate: 0.133,
+      top3Rate: 0.386
     },
-    adriana: {
-      games: 2935,
-      avgPlacement: 4.08,
-      winRate: 0.146,
-      top3Rate: 0.441
-    },
-    chiara: {
-      games: 2888,
-      avgPlacement: 4.41,
+    sissela: {
+      games: 4913,
+      avgPlacement: 4.25,
       winRate: 0.134,
-      top3Rate: 0.369
+      top3Rate: 0.4
     },
-    sua: {
-      games: 2821,
-      avgPlacement: 4.3,
-      winRate: 0.135,
-      top3Rate: 0.394
+    bihyung: {
+      games: 4675,
+      avgPlacement: 4.24,
+      winRate: 0.134,
+      top3Rate: 0.413
     },
-    bianca: {
-      games: 2789,
-      avgPlacement: 4.29,
-      winRate: 0.12,
-      top3Rate: 0.389
-    },
-    tia: {
-      games: 2749,
-      avgPlacement: 4.17,
-      winRate: 0.129,
-      top3Rate: 0.422
-    },
-    laura: {
-      games: 2722,
-      avgPlacement: 4.2,
-      winRate: 0.135,
-      top3Rate: 0.424
-    },
-    bernice: {
-      games: 2662,
+    yan: {
+      games: 4557,
       avgPlacement: 4.33,
-      winRate: 0.136,
+      winRate: 0.128,
       top3Rate: 0.393
     },
-    nadine: {
-      games: 2658,
+    isaac: {
+      games: 4419,
+      avgPlacement: 4.33,
+      winRate: 0.126,
+      top3Rate: 0.388
+    },
+    leon: {
+      games: 4410,
+      avgPlacement: 4.2,
+      winRate: 0.139,
+      top3Rate: 0.413
+    },
+    karla: {
+      games: 4379,
+      avgPlacement: 4.22,
+      winRate: 0.133,
+      top3Rate: 0.406
+    },
+    li_dailin: {
+      games: 4366,
       avgPlacement: 4.19,
+      winRate: 0.13,
+      top3Rate: 0.412
+    },
+    shirin: {
+      games: 4343,
+      avgPlacement: 4.39,
+      winRate: 0.116,
+      top3Rate: 0.376
+    },
+    cathy: {
+      games: 4286,
+      avgPlacement: 4.28,
+      winRate: 0.126,
+      top3Rate: 0.395
+    },
+    istvan: {
+      games: 4084,
+      avgPlacement: 4.36,
+      winRate: 0.108,
+      top3Rate: 0.381
+    },
+    seres: {
+      games: 3988,
+      avgPlacement: 4.21,
+      winRate: 0.148,
+      top3Rate: 0.407
+    },
+    nia: {
+      games: 3935,
+      avgPlacement: 4.25,
+      winRate: 0.144,
+      top3Rate: 0.402
+    },
+    daniel: {
+      games: 3919,
+      avgPlacement: 4.17,
+      winRate: 0.116,
+      top3Rate: 0.427
+    },
+    felix: {
+      games: 3869,
+      avgPlacement: 4.19,
+      winRate: 0.151,
+      top3Rate: 0.415
+    },
+    garnet: {
+      games: 3806,
+      avgPlacement: 4.14,
+      winRate: 0.135,
+      top3Rate: 0.425
+    },
+    lenore: {
+      games: 3592,
+      avgPlacement: 4.25,
+      winRate: 0.139,
+      top3Rate: 0.407
+    },
+    vanya: {
+      games: 3457,
+      avgPlacement: 4.18,
+      winRate: 0.151,
+      top3Rate: 0.421
+    },
+    alex: {
+      games: 3428,
+      avgPlacement: 4.1,
+      winRate: 0.132,
+      top3Rate: 0.442
+    },
+    piolo: {
+      games: 3373,
+      avgPlacement: 4.19,
+      winRate: 0.126,
+      top3Rate: 0.414
+    },
+    lenox: {
+      games: 3330,
+      avgPlacement: 4.23,
+      winRate: 0.138,
+      top3Rate: 0.411
+    },
+    barbara: {
+      games: 3260,
+      avgPlacement: 4.2,
+      winRate: 0.152,
+      top3Rate: 0.421
+    },
+    markus: {
+      games: 3250,
+      avgPlacement: 4.28,
+      winRate: 0.138,
+      top3Rate: 0.4
+    },
+    henry: {
+      games: 3221,
+      avgPlacement: 4.19,
+      winRate: 0.138,
+      top3Rate: 0.415
+    },
+    tsubame: {
+      games: 3159,
+      avgPlacement: 4.24,
+      winRate: 0.132,
+      top3Rate: 0.407
+    },
+    william: {
+      games: 3102,
+      avgPlacement: 4.22,
+      winRate: 0.152,
+      top3Rate: 0.402
+    },
+    emma: {
+      games: 3097,
+      avgPlacement: 4.17,
+      winRate: 0.152,
+      top3Rate: 0.426
+    },
+    eleven: {
+      games: 3039,
+      avgPlacement: 4.22,
+      winRate: 0.148,
+      top3Rate: 0.416
+    },
+    mirka: {
+      games: 2935,
+      avgPlacement: 4.16,
+      winRate: 0.156,
+      top3Rate: 0.409
+    },
+    camilo: {
+      games: 2916,
+      avgPlacement: 4.33,
+      winRate: 0.15,
+      top3Rate: 0.393
+    },
+    justina: {
+      games: 2882,
+      avgPlacement: 4.37,
+      winRate: 0.122,
+      top3Rate: 0.383
+    },
+    adriana: {
+      games: 2879,
+      avgPlacement: 4.11,
       winRate: 0.141,
-      top3Rate: 0.429
+      top3Rate: 0.437
+    },
+    chiara: {
+      games: 2824,
+      avgPlacement: 4.41,
+      winRate: 0.135,
+      top3Rate: 0.371
+    },
+    laura: {
+      games: 2786,
+      avgPlacement: 4.29,
+      winRate: 0.123,
+      top3Rate: 0.403
+    },
+    bianca: {
+      games: 2737,
+      avgPlacement: 4.33,
+      winRate: 0.115,
+      top3Rate: 0.384
+    },
+    sua: {
+      games: 2673,
+      avgPlacement: 4.31,
+      winRate: 0.13,
+      top3Rate: 0.399
+    },
+    tia: {
+      games: 2661,
+      avgPlacement: 4.15,
+      winRate: 0.134,
+      top3Rate: 0.431
+    },
+    bernice: {
+      games: 2556,
+      avgPlacement: 4.31,
+      winRate: 0.14,
+      top3Rate: 0.398
     },
     alonso: {
-      games: 2584,
-      avgPlacement: 4.42,
-      winRate: 0.128,
-      top3Rate: 0.375
+      games: 2524,
+      avgPlacement: 4.44,
+      winRate: 0.126,
+      top3Rate: 0.369
+    },
+    nadine: {
+      games: 2516,
+      avgPlacement: 4.15,
+      winRate: 0.149,
+      top3Rate: 0.435
     },
     chloe: {
-      games: 2559,
-      avgPlacement: 4.13,
-      winRate: 0.154,
+      games: 2435,
+      avgPlacement: 4.15,
+      winRate: 0.153,
       top3Rate: 0.434
     },
     nathapon: {
-      games: 2459,
-      avgPlacement: 4.16,
+      games: 2433,
+      avgPlacement: 4.2,
       winRate: 0.145,
-      top3Rate: 0.42
-    },
-    arda: {
-      games: 2365,
-      avgPlacement: 4.25,
-      winRate: 0.125,
-      top3Rate: 0.408
-    },
-    irem: {
-      games: 2364,
-      avgPlacement: 4.13,
-      winRate: 0.148,
-      top3Rate: 0.429
+      top3Rate: 0.414
     },
     echion: {
-      games: 2326,
-      avgPlacement: 4.23,
-      winRate: 0.145,
-      top3Rate: 0.405
+      games: 2281,
+      avgPlacement: 4.26,
+      winRate: 0.142,
+      top3Rate: 0.399
     },
-    silvia: {
-      games: 2277,
-      avgPlacement: 4.09,
-      winRate: 0.148,
-      top3Rate: 0.437
+    irem: {
+      games: 2264,
+      avgPlacement: 4.13,
+      winRate: 0.149,
+      top3Rate: 0.431
     },
     eva: {
-      games: 2258,
-      avgPlacement: 4.06,
-      winRate: 0.167,
-      top3Rate: 0.438
+      games: 2227,
+      avgPlacement: 4.08,
+      winRate: 0.165,
+      top3Rate: 0.435
     },
-    ian: {
-      games: 2228,
-      avgPlacement: 4.14,
-      winRate: 0.144,
-      top3Rate: 0.425
-    },
-    fiora: {
-      games: 2221,
-      avgPlacement: 4.28,
-      winRate: 0.118,
-      top3Rate: 0.407
-    },
-    hart: {
-      games: 2128,
-      avgPlacement: 4.36,
-      winRate: 0.139,
-      top3Rate: 0.386
-    },
-    celine: {
-      games: 2125,
-      avgPlacement: 4.18,
-      winRate: 0.155,
-      top3Rate: 0.416
-    },
-    elena: {
-      games: 2088,
+    silvia: {
+      games: 2223,
       avgPlacement: 4.13,
-      winRate: 0.133,
-      top3Rate: 0.429
-    },
-    hyejin: {
-      games: 2014,
-      avgPlacement: 4.15,
-      winRate: 0.148,
+      winRate: 0.137,
       top3Rate: 0.421
     },
-    adela: {
-      games: 1925,
-      avgPlacement: 4.25,
+    arda: {
+      games: 2196,
+      avgPlacement: 4.22,
+      winRate: 0.123,
+      top3Rate: 0.413
+    },
+    ian: {
+      games: 2188,
+      avgPlacement: 4.18,
       winRate: 0.142,
-      top3Rate: 0.409
+      top3Rate: 0.421
+    },
+    celine: {
+      games: 2134,
+      avgPlacement: 4.19,
+      winRate: 0.149,
+      top3Rate: 0.413
+    },
+    hart: {
+      games: 2105,
+      avgPlacement: 4.3,
+      winRate: 0.144,
+      top3Rate: 0.395
+    },
+    fiora: {
+      games: 2084,
+      avgPlacement: 4.29,
+      winRate: 0.116,
+      top3Rate: 0.408
+    },
+    elena: {
+      games: 2019,
+      avgPlacement: 4.1,
+      winRate: 0.133,
+      top3Rate: 0.439
+    },
+    hyejin: {
+      games: 1973,
+      avgPlacement: 4.14,
+      winRate: 0.148,
+      top3Rate: 0.422
     },
     sho: {
-      games: 1899,
-      avgPlacement: 4.11,
+      games: 1927,
+      avgPlacement: 4.12,
+      winRate: 0.136,
+      top3Rate: 0.428
+    },
+    adela: {
+      games: 1884,
+      avgPlacement: 4.24,
       winRate: 0.141,
-      top3Rate: 0.426
-    },
-    coreline: {
-      games: 1893,
-      avgPlacement: 4.47,
-      winRate: 0.118,
-      top3Rate: 0.363
-    },
-    theodore: {
-      games: 1835,
-      avgPlacement: 4.38,
-      winRate: 0.134,
-      top3Rate: 0.377
+      top3Rate: 0.411
     },
     adina: {
-      games: 1826,
-      avgPlacement: 4.16,
-      winRate: 0.141,
-      top3Rate: 0.423
+      games: 1844,
+      avgPlacement: 4.17,
+      winRate: 0.14,
+      top3Rate: 0.418
     },
     leni: {
-      games: 1786,
-      avgPlacement: 4.37,
-      winRate: 0.12,
+      games: 1756,
+      avgPlacement: 4.38,
+      winRate: 0.124,
+      top3Rate: 0.374
+    },
+    coreline: {
+      games: 1748,
+      avgPlacement: 4.39,
+      winRate: 0.126,
       top3Rate: 0.376
     },
     tazia: {
-      games: 1747,
-      avgPlacement: 4.27,
-      winRate: 0.153,
-      top3Rate: 0.418
+      games: 1680,
+      avgPlacement: 4.26,
+      winRate: 0.157,
+      top3Rate: 0.42
+    },
+    theodore: {
+      games: 1672,
+      avgPlacement: 4.33,
+      winRate: 0.147,
+      top3Rate: 0.388
     },
     zahir: {
-      games: 1580,
-      avgPlacement: 4.01,
-      winRate: 0.206,
-      top3Rate: 0.443
+      games: 1609,
+      avgPlacement: 4.02,
+      winRate: 0.197,
+      top3Rate: 0.446
     },
     jenny: {
-      games: 1512,
-      avgPlacement: 4.17,
-      winRate: 0.165,
-      top3Rate: 0.421
-    },
-    mai: {
-      games: 1368,
-      avgPlacement: 4.16,
-      winRate: 0.168,
+      games: 1500,
+      avgPlacement: 4.2,
+      winRate: 0.162,
       top3Rate: 0.412
     },
+    mai: {
+      games: 1325,
+      avgPlacement: 4.16,
+      winRate: 0.168,
+      top3Rate: 0.419
+    },
     martina: {
-      games: 1159,
-      avgPlacement: 4.34,
-      winRate: 0.135,
-      top3Rate: 0.39
+      games: 1105,
+      avgPlacement: 4.27,
+      winRate: 0.142,
+      top3Rate: 0.415
     },
     charlotte: {
-      games: 1040,
-      avgPlacement: 4.52,
-      winRate: 0.149,
-      top3Rate: 0.346
+      games: 964,
+      avgPlacement: 4.49,
+      winRate: 0.152,
+      top3Rate: 0.352
     },
     priya: {
-      games: 813,
-      avgPlacement: 4.22,
-      winRate: 0.138,
-      top3Rate: 0.407
+      games: 795,
+      avgPlacement: 4.23,
+      winRate: 0.146,
+      top3Rate: 0.404
     },
     johann: {
-      games: 412,
-      avgPlacement: 4.24,
-      winRate: 0.17,
-      top3Rate: 0.413
+      games: 370,
+      avgPlacement: 4.22,
+      winRate: 0.176,
+      top3Rate: 0.403
     }
   },
   bronze: {
     debi_marlene: {
-      games: 25995,
+      games: 25348,
       avgPlacement: 4.31,
-      winRate: 0.124,
-      top3Rate: 0.392
+      winRate: 0.125,
+      top3Rate: 0.391
     },
     meissa: {
-      games: 23483,
+      games: 20934,
       avgPlacement: 4.33,
       winRate: 0.121,
-      top3Rate: 0.39
+      top3Rate: 0.389
     },
     katja: {
-      games: 20513,
-      avgPlacement: 4.32,
+      games: 19971,
+      avgPlacement: 4.31,
       winRate: 0.134,
       top3Rate: 0.392
     },
     estelle: {
-      games: 19827,
+      games: 18670,
       avgPlacement: 4.24,
-      winRate: 0.137,
-      top3Rate: 0.407
+      winRate: 0.135,
+      top3Rate: 0.409
     },
     aya: {
-      games: 16161,
-      avgPlacement: 4.15,
-      winRate: 0.149,
-      top3Rate: 0.424
-    },
-    yuki: {
-      games: 15537,
-      avgPlacement: 4.2,
-      winRate: 0.133,
-      top3Rate: 0.417
+      games: 15592,
+      avgPlacement: 4.13,
+      winRate: 0.15,
+      top3Rate: 0.428
     },
     hisui: {
-      games: 15330,
-      avgPlacement: 4.47,
-      winRate: 0.126,
-      top3Rate: 0.359
+      games: 14936,
+      avgPlacement: 4.46,
+      winRate: 0.125,
+      top3Rate: 0.36
+    },
+    yuki: {
+      games: 14828,
+      avgPlacement: 4.2,
+      winRate: 0.132,
+      top3Rate: 0.418
     },
     craver: {
-      games: 14284,
-      avgPlacement: 4.28,
-      winRate: 0.119,
-      top3Rate: 0.4
+      games: 14587,
+      avgPlacement: 4.29,
+      winRate: 0.118,
+      top3Rate: 0.399
     },
     lucia: {
-      games: 14190,
+      games: 13708,
       avgPlacement: 4.34,
       winRate: 0.127,
-      top3Rate: 0.385
-    },
-    blair: {
-      games: 13173,
-      avgPlacement: 4.41,
-      winRate: 0.115,
-      top3Rate: 0.372
+      top3Rate: 0.386
     },
     shoichi: {
-      games: 13164,
+      games: 12825,
       avgPlacement: 4.46,
-      winRate: 0.114,
+      winRate: 0.116,
       top3Rate: 0.366
     },
-    rio: {
-      games: 12490,
-      avgPlacement: 4.29,
-      winRate: 0.149,
-      top3Rate: 0.395
-    },
-    abigail: {
-      games: 12134,
-      avgPlacement: 4.35,
-      winRate: 0.132,
-      top3Rate: 0.387
-    },
-    luke: {
-      games: 12023,
+    blair: {
+      games: 12124,
       avgPlacement: 4.4,
-      winRate: 0.123,
+      winRate: 0.115,
       top3Rate: 0.374
     },
-    darko: {
-      games: 11989,
-      avgPlacement: 4.34,
-      winRate: 0.132,
-      top3Rate: 0.391
-    },
-    jackie: {
-      games: 11343,
-      avgPlacement: 4.33,
-      winRate: 0.12,
-      top3Rate: 0.387
-    },
-    magnus: {
-      games: 11282,
-      avgPlacement: 4.32,
-      winRate: 0.133,
+    rio: {
+      games: 12000,
+      avgPlacement: 4.29,
+      winRate: 0.15,
       top3Rate: 0.396
     },
-    bihyung: {
-      games: 10981,
-      avgPlacement: 4.3,
-      winRate: 0.128,
-      top3Rate: 0.4
+    abigail: {
+      games: 11699,
+      avgPlacement: 4.35,
+      winRate: 0.132,
+      top3Rate: 0.386
     },
-    fenrir: {
-      games: 10901,
-      avgPlacement: 4.4,
-      winRate: 0.113,
-      top3Rate: 0.373
+    luke: {
+      games: 11673,
+      avgPlacement: 4.37,
+      winRate: 0.126,
+      top3Rate: 0.38
+    },
+    darko: {
+      games: 11559,
+      avgPlacement: 4.35,
+      winRate: 0.128,
+      top3Rate: 0.386
+    },
+    magnus: {
+      games: 10880,
+      avgPlacement: 4.33,
+      winRate: 0.131,
+      top3Rate: 0.392
+    },
+    jackie: {
+      games: 10730,
+      avgPlacement: 4.34,
+      winRate: 0.121,
+      top3Rate: 0.388
     },
     haze: {
-      games: 10853,
-      avgPlacement: 4.21,
-      winRate: 0.145,
-      top3Rate: 0.412
-    },
-    nicky: {
-      games: 10578,
-      avgPlacement: 4.34,
-      winRate: 0.125,
-      top3Rate: 0.391
-    },
-    aiden: {
-      games: 10292,
-      avgPlacement: 4.28,
-      winRate: 0.14,
-      top3Rate: 0.401
-    },
-    yumin: {
-      games: 10096,
-      avgPlacement: 4.24,
-      winRate: 0.143,
+      games: 10573,
+      avgPlacement: 4.23,
+      winRate: 0.142,
       top3Rate: 0.408
     },
+    bihyung: {
+      games: 10362,
+      avgPlacement: 4.29,
+      winRate: 0.13,
+      top3Rate: 0.4
+    },
+    nicky: {
+      games: 10331,
+      avgPlacement: 4.37,
+      winRate: 0.123,
+      top3Rate: 0.384
+    },
+    fenrir: {
+      games: 10199,
+      avgPlacement: 4.4,
+      winRate: 0.111,
+      top3Rate: 0.374
+    },
+    aiden: {
+      games: 10086,
+      avgPlacement: 4.28,
+      winRate: 0.136,
+      top3Rate: 0.402
+    },
+    yumin: {
+      games: 9759,
+      avgPlacement: 4.22,
+      winRate: 0.148,
+      top3Rate: 0.411
+    },
     isol: {
-      games: 9872,
+      games: 9353,
       avgPlacement: 4.2,
-      winRate: 0.146,
-      top3Rate: 0.417
+      winRate: 0.149,
+      top3Rate: 0.419
     },
     rozzi: {
-      games: 9206,
+      games: 9195,
       avgPlacement: 4.21,
-      winRate: 0.139,
+      winRate: 0.141,
       top3Rate: 0.413
     },
     hyunwoo: {
-      games: 9076,
-      avgPlacement: 4.35,
-      winRate: 0.128,
-      top3Rate: 0.389
-    },
-    shirin: {
-      games: 9012,
+      games: 8958,
       avgPlacement: 4.38,
-      winRate: 0.111,
-      top3Rate: 0.378
-    },
-    nia: {
-      games: 8565,
-      avgPlacement: 4.24,
-      winRate: 0.146,
-      top3Rate: 0.405
-    },
-    leon: {
-      games: 8540,
-      avgPlacement: 4.18,
-      winRate: 0.146,
-      top3Rate: 0.422
+      winRate: 0.127,
+      top3Rate: 0.381
     },
     sissela: {
-      games: 8415,
-      avgPlacement: 4.2,
-      winRate: 0.143,
-      top3Rate: 0.413
+      games: 8544,
+      avgPlacement: 4.24,
+      winRate: 0.138,
+      top3Rate: 0.406
     },
-    li_dailin: {
-      games: 8285,
-      avgPlacement: 4.21,
-      winRate: 0.132,
-      top3Rate: 0.414
-    },
-    istvan: {
-      games: 8239,
+    shirin: {
+      games: 8462,
       avgPlacement: 4.38,
-      winRate: 0.11,
-      top3Rate: 0.38
+      winRate: 0.114,
+      top3Rate: 0.377
     },
-    kenneth: {
-      games: 8120,
-      avgPlacement: 4.31,
+    nia: {
+      games: 8288,
+      avgPlacement: 4.26,
       winRate: 0.14,
-      top3Rate: 0.395
-    },
-    seres: {
-      games: 8018,
-      avgPlacement: 4.22,
-      winRate: 0.145,
-      top3Rate: 0.404
-    },
-    lenore: {
-      games: 7764,
-      avgPlacement: 4.18,
-      winRate: 0.154,
-      top3Rate: 0.421
-    },
-    cathy: {
-      games: 7710,
-      avgPlacement: 4.23,
-      winRate: 0.13,
-      top3Rate: 0.41
-    },
-    isaac: {
-      games: 7582,
-      avgPlacement: 4.31,
-      winRate: 0.131,
-      top3Rate: 0.386
-    },
-    garnet: {
-      games: 7577,
-      avgPlacement: 4.2,
-      winRate: 0.132,
-      top3Rate: 0.411
-    },
-    vanya: {
-      games: 7322,
-      avgPlacement: 4.21,
-      winRate: 0.149,
-      top3Rate: 0.418
-    },
-    yan: {
-      games: 7147,
-      avgPlacement: 4.31,
-      winRate: 0.13,
-      top3Rate: 0.4
-    },
-    karla: {
-      games: 6548,
-      avgPlacement: 4.23,
-      winRate: 0.132,
-      top3Rate: 0.409
-    },
-    felix: {
-      games: 6317,
-      avgPlacement: 4.24,
-      winRate: 0.148,
-      top3Rate: 0.404
-    },
-    daniel: {
-      games: 6268,
-      avgPlacement: 4.15,
-      winRate: 0.124,
-      top3Rate: 0.429
-    },
-    barbara: {
-      games: 6131,
-      avgPlacement: 4.24,
-      winRate: 0.145,
-      top3Rate: 0.408
-    },
-    lenox: {
-      games: 6022,
-      avgPlacement: 4.29,
-      winRate: 0.137,
-      top3Rate: 0.396
-    },
-    tsubame: {
-      games: 5966,
-      avgPlacement: 4.27,
-      winRate: 0.131,
-      top3Rate: 0.405
-    },
-    henry: {
-      games: 5937,
-      avgPlacement: 4.2,
-      winRate: 0.138,
-      top3Rate: 0.416
-    },
-    alex: {
-      games: 5813,
-      avgPlacement: 4.11,
-      winRate: 0.129,
-      top3Rate: 0.437
-    },
-    markus: {
-      games: 5806,
-      avgPlacement: 4.28,
-      winRate: 0.139,
-      top3Rate: 0.4
-    },
-    eleven: {
-      games: 5705,
-      avgPlacement: 4.18,
-      winRate: 0.154,
-      top3Rate: 0.424
-    },
-    piolo: {
-      games: 5702,
-      avgPlacement: 4.14,
-      winRate: 0.137,
-      top3Rate: 0.424
-    },
-    emma: {
-      games: 5504,
-      avgPlacement: 4.16,
-      winRate: 0.142,
-      top3Rate: 0.431
-    },
-    sua: {
-      games: 5258,
-      avgPlacement: 4.33,
-      winRate: 0.126,
-      top3Rate: 0.396
-    },
-    mirka: {
-      games: 5187,
-      avgPlacement: 4.15,
-      winRate: 0.15,
-      top3Rate: 0.418
-    },
-    camilo: {
-      games: 5117,
-      avgPlacement: 4.27,
-      winRate: 0.154,
-      top3Rate: 0.403
-    },
-    tia: {
-      games: 4998,
-      avgPlacement: 4.16,
-      winRate: 0.136,
-      top3Rate: 0.43
-    },
-    adriana: {
-      games: 4997,
-      avgPlacement: 4.11,
-      winRate: 0.145,
-      top3Rate: 0.435
-    },
-    bianca: {
-      games: 4977,
-      avgPlacement: 4.34,
-      winRate: 0.119,
-      top3Rate: 0.387
-    },
-    chiara: {
-      games: 4843,
-      avgPlacement: 4.37,
-      winRate: 0.138,
-      top3Rate: 0.376
-    },
-    alonso: {
-      games: 4727,
-      avgPlacement: 4.35,
-      winRate: 0.145,
-      top3Rate: 0.39
-    },
-    justina: {
-      games: 4701,
-      avgPlacement: 4.34,
-      winRate: 0.125,
-      top3Rate: 0.387
-    },
-    laura: {
-      games: 4639,
-      avgPlacement: 4.27,
-      winRate: 0.129,
-      top3Rate: 0.404
-    },
-    william: {
-      games: 4588,
-      avgPlacement: 4.24,
-      winRate: 0.155,
       top3Rate: 0.401
     },
-    nadine: {
-      games: 4365,
+    leon: {
+      games: 8224,
       avgPlacement: 4.17,
-      winRate: 0.142,
-      top3Rate: 0.426
+      winRate: 0.146,
+      top3Rate: 0.423
     },
-    bernice: {
-      games: 4304,
-      avgPlacement: 4.35,
-      winRate: 0.137,
-      top3Rate: 0.389
-    },
-    nathapon: {
-      games: 4207,
-      avgPlacement: 4.1,
-      winRate: 0.16,
-      top3Rate: 0.435
-    },
-    irem: {
-      games: 4117,
-      avgPlacement: 4.2,
-      winRate: 0.139,
-      top3Rate: 0.409
-    },
-    chloe: {
-      games: 4077,
-      avgPlacement: 4.11,
-      winRate: 0.158,
-      top3Rate: 0.439
-    },
-    eva: {
-      games: 4056,
-      avgPlacement: 4.16,
-      winRate: 0.157,
-      top3Rate: 0.422
-    },
-    arda: {
-      games: 4002,
-      avgPlacement: 4.2,
+    li_dailin: {
+      games: 7987,
+      avgPlacement: 4.21,
       winRate: 0.132,
-      top3Rate: 0.421
-    },
-    ian: {
-      games: 3715,
-      avgPlacement: 4.16,
-      winRate: 0.143,
-      top3Rate: 0.42
-    },
-    celine: {
-      games: 3657,
-      avgPlacement: 4.16,
-      winRate: 0.154,
-      top3Rate: 0.421
-    },
-    elena: {
-      games: 3613,
-      avgPlacement: 4.18,
-      winRate: 0.135,
-      top3Rate: 0.42
-    },
-    silvia: {
-      games: 3593,
-      avgPlacement: 4.12,
-      winRate: 0.145,
-      top3Rate: 0.429
-    },
-    echion: {
-      games: 3582,
-      avgPlacement: 4.24,
-      winRate: 0.147,
-      top3Rate: 0.399
-    },
-    fiora: {
-      games: 3483,
-      avgPlacement: 4.23,
-      winRate: 0.125,
-      top3Rate: 0.416
-    },
-    hart: {
-      games: 3320,
-      avgPlacement: 4.38,
-      winRate: 0.138,
-      top3Rate: 0.385
-    },
-    coreline: {
-      games: 3311,
-      avgPlacement: 4.44,
-      winRate: 0.115,
-      top3Rate: 0.371
-    },
-    hyejin: {
-      games: 3267,
-      avgPlacement: 4.19,
-      winRate: 0.148,
       top3Rate: 0.413
     },
-    sho: {
-      games: 3139,
-      avgPlacement: 4.07,
-      winRate: 0.154,
-      top3Rate: 0.439
+    istvan: {
+      games: 7879,
+      avgPlacement: 4.38,
+      winRate: 0.108,
+      top3Rate: 0.379
     },
-    adina: {
-      games: 3099,
-      avgPlacement: 4.15,
-      winRate: 0.153,
+    kenneth: {
+      games: 7858,
+      avgPlacement: 4.31,
+      winRate: 0.137,
+      top3Rate: 0.391
+    },
+    seres: {
+      games: 7803,
+      avgPlacement: 4.21,
+      winRate: 0.145,
+      top3Rate: 0.41
+    },
+    lenore: {
+      games: 7495,
+      avgPlacement: 4.19,
+      winRate: 0.152,
+      top3Rate: 0.417
+    },
+    cathy: {
+      games: 7409,
+      avgPlacement: 4.24,
+      winRate: 0.131,
+      top3Rate: 0.407
+    },
+    garnet: {
+      games: 7305,
+      avgPlacement: 4.16,
+      winRate: 0.134,
+      top3Rate: 0.421
+    },
+    isaac: {
+      games: 7115,
+      avgPlacement: 4.3,
+      winRate: 0.133,
+      top3Rate: 0.39
+    },
+    vanya: {
+      games: 7002,
+      avgPlacement: 4.2,
+      winRate: 0.148,
       top3Rate: 0.419
     },
-    leni: {
-      games: 3068,
-      avgPlacement: 4.36,
-      winRate: 0.122,
-      top3Rate: 0.378
+    yan: {
+      games: 6952,
+      avgPlacement: 4.33,
+      winRate: 0.128,
+      top3Rate: 0.397
     },
-    theodore: {
-      games: 2948,
-      avgPlacement: 4.42,
-      winRate: 0.131,
-      top3Rate: 0.371
-    },
-    adela: {
-      games: 2881,
-      avgPlacement: 4.2,
-      winRate: 0.147,
-      top3Rate: 0.412
-    },
-    tazia: {
-      games: 2510,
+    karla: {
+      games: 6943,
       avgPlacement: 4.23,
-      winRate: 0.155,
-      top3Rate: 0.427
+      winRate: 0.131,
+      top3Rate: 0.408
     },
-    zahir: {
-      games: 2437,
-      avgPlacement: 3.97,
-      winRate: 0.204,
-      top3Rate: 0.45
+    felix: {
+      games: 6099,
+      avgPlacement: 4.24,
+      winRate: 0.149,
+      top3Rate: 0.405
     },
-    jenny: {
-      games: 2407,
-      avgPlacement: 4.18,
-      winRate: 0.163,
-      top3Rate: 0.412
+    daniel: {
+      games: 6019,
+      avgPlacement: 4.14,
+      winRate: 0.124,
+      top3Rate: 0.432
     },
-    mai: {
-      games: 2291,
-      avgPlacement: 4.25,
-      winRate: 0.154,
-      top3Rate: 0.402
+    barbara: {
+      games: 5952,
+      avgPlacement: 4.24,
+      winRate: 0.144,
+      top3Rate: 0.407
     },
-    charlotte: {
-      games: 1991,
-      avgPlacement: 4.45,
-      winRate: 0.158,
-      top3Rate: 0.355
+    henry: {
+      games: 5877,
+      avgPlacement: 4.17,
+      winRate: 0.143,
+      top3Rate: 0.417
     },
-    martina: {
-      games: 1739,
-      avgPlacement: 4.29,
+    tsubame: {
+      games: 5714,
+      avgPlacement: 4.27,
+      winRate: 0.13,
+      top3Rate: 0.406
+    },
+    alex: {
+      games: 5690,
+      avgPlacement: 4.09,
+      winRate: 0.135,
+      top3Rate: 0.443
+    },
+    lenox: {
+      games: 5646,
+      avgPlacement: 4.24,
       winRate: 0.142,
       top3Rate: 0.406
     },
-    priya: {
-      games: 1350,
+    markus: {
+      games: 5643,
+      avgPlacement: 4.29,
+      winRate: 0.138,
+      top3Rate: 0.397
+    },
+    eleven: {
+      games: 5521,
+      avgPlacement: 4.16,
+      winRate: 0.158,
+      top3Rate: 0.422
+    },
+    piolo: {
+      games: 5502,
+      avgPlacement: 4.13,
+      winRate: 0.135,
+      top3Rate: 0.43
+    },
+    emma: {
+      games: 5436,
+      avgPlacement: 4.15,
+      winRate: 0.142,
+      top3Rate: 0.43
+    },
+    mirka: {
+      games: 5054,
+      avgPlacement: 4.18,
+      winRate: 0.149,
+      top3Rate: 0.41
+    },
+    camilo: {
+      games: 4959,
+      avgPlacement: 4.25,
+      winRate: 0.155,
+      top3Rate: 0.407
+    },
+    sua: {
+      games: 4923,
+      avgPlacement: 4.31,
+      winRate: 0.125,
+      top3Rate: 0.403
+    },
+    adriana: {
+      games: 4858,
+      avgPlacement: 4.15,
+      winRate: 0.141,
+      top3Rate: 0.43
+    },
+    tia: {
+      games: 4831,
+      avgPlacement: 4.14,
+      winRate: 0.139,
+      top3Rate: 0.433
+    },
+    bianca: {
+      games: 4828,
+      avgPlacement: 4.35,
+      winRate: 0.119,
+      top3Rate: 0.386
+    },
+    chiara: {
+      games: 4641,
+      avgPlacement: 4.38,
+      winRate: 0.138,
+      top3Rate: 0.376
+    },
+    laura: {
+      games: 4604,
+      avgPlacement: 4.33,
+      winRate: 0.12,
+      top3Rate: 0.39
+    },
+    alonso: {
+      games: 4538,
+      avgPlacement: 4.37,
+      winRate: 0.148,
+      top3Rate: 0.383
+    },
+    justina: {
+      games: 4502,
+      avgPlacement: 4.35,
+      winRate: 0.124,
+      top3Rate: 0.385
+    },
+    william: {
+      games: 4436,
+      avgPlacement: 4.24,
+      winRate: 0.154,
+      top3Rate: 0.401
+    },
+    nathapon: {
+      games: 4133,
+      avgPlacement: 4.13,
+      winRate: 0.159,
+      top3Rate: 0.43
+    },
+    bernice: {
+      games: 4095,
+      avgPlacement: 4.33,
+      winRate: 0.14,
+      top3Rate: 0.396
+    },
+    nadine: {
+      games: 4056,
+      avgPlacement: 4.17,
+      winRate: 0.145,
+      top3Rate: 0.426
+    },
+    chloe: {
+      games: 3999,
+      avgPlacement: 4.13,
+      winRate: 0.154,
+      top3Rate: 0.439
+    },
+    irem: {
+      games: 3960,
       avgPlacement: 4.19,
+      winRate: 0.138,
+      top3Rate: 0.414
+    },
+    eva: {
+      games: 3931,
+      avgPlacement: 4.15,
+      winRate: 0.156,
+      top3Rate: 0.424
+    },
+    arda: {
+      games: 3756,
+      avgPlacement: 4.18,
+      winRate: 0.133,
+      top3Rate: 0.424
+    },
+    ian: {
+      games: 3648,
+      avgPlacement: 4.17,
       winRate: 0.14,
       top3Rate: 0.418
     },
-    johann: {
-      games: 661,
+    celine: {
+      games: 3526,
+      avgPlacement: 4.18,
+      winRate: 0.151,
+      top3Rate: 0.417
+    },
+    silvia: {
+      games: 3475,
+      avgPlacement: 4.13,
+      winRate: 0.14,
+      top3Rate: 0.421
+    },
+    elena: {
+      games: 3465,
+      avgPlacement: 4.19,
+      winRate: 0.132,
+      top3Rate: 0.42
+    },
+    echion: {
+      games: 3421,
+      avgPlacement: 4.26,
+      winRate: 0.144,
+      top3Rate: 0.396
+    },
+    fiora: {
+      games: 3245,
+      avgPlacement: 4.25,
+      winRate: 0.121,
+      top3Rate: 0.415
+    },
+    hart: {
+      games: 3204,
+      avgPlacement: 4.33,
+      winRate: 0.143,
+      top3Rate: 0.392
+    },
+    hyejin: {
+      games: 3166,
+      avgPlacement: 4.15,
+      winRate: 0.148,
+      top3Rate: 0.423
+    },
+    sho: {
+      games: 3141,
+      avgPlacement: 4.1,
+      winRate: 0.145,
+      top3Rate: 0.437
+    },
+    coreline: {
+      games: 3136,
+      avgPlacement: 4.4,
+      winRate: 0.12,
+      top3Rate: 0.379
+    },
+    leni: {
+      games: 3038,
+      avgPlacement: 4.35,
+      winRate: 0.129,
+      top3Rate: 0.381
+    },
+    adina: {
+      games: 3030,
       avgPlacement: 4.12,
-      winRate: 0.198,
-      top3Rate: 0.424
+      winRate: 0.153,
+      top3Rate: 0.427
+    },
+    adela: {
+      games: 2795,
+      avgPlacement: 4.22,
+      winRate: 0.142,
+      top3Rate: 0.409
+    },
+    theodore: {
+      games: 2711,
+      avgPlacement: 4.4,
+      winRate: 0.138,
+      top3Rate: 0.378
+    },
+    tazia: {
+      games: 2434,
+      avgPlacement: 4.21,
+      winRate: 0.16,
+      top3Rate: 0.432
+    },
+    zahir: {
+      games: 2388,
+      avgPlacement: 4,
+      winRate: 0.197,
+      top3Rate: 0.446
+    },
+    jenny: {
+      games: 2292,
+      avgPlacement: 4.18,
+      winRate: 0.162,
+      top3Rate: 0.413
+    },
+    mai: {
+      games: 2207,
+      avgPlacement: 4.21,
+      winRate: 0.158,
+      top3Rate: 0.41
+    },
+    charlotte: {
+      games: 1800,
+      avgPlacement: 4.47,
+      winRate: 0.157,
+      top3Rate: 0.352
+    },
+    martina: {
+      games: 1640,
+      avgPlacement: 4.26,
+      winRate: 0.143,
+      top3Rate: 0.421
+    },
+    priya: {
+      games: 1303,
+      avgPlacement: 4.18,
+      winRate: 0.147,
+      top3Rate: 0.422
+    },
+    johann: {
+      games: 604,
+      avgPlacement: 4.17,
+      winRate: 0.195,
+      top3Rate: 0.404
     }
   },
   gold: {
     debi_marlene: {
-      games: 25995,
+      games: 25348,
       avgPlacement: 4.31,
-      winRate: 0.124,
-      top3Rate: 0.392
+      winRate: 0.125,
+      top3Rate: 0.391
     },
     meissa: {
-      games: 23483,
+      games: 20934,
       avgPlacement: 4.33,
       winRate: 0.121,
-      top3Rate: 0.39
+      top3Rate: 0.389
     },
     katja: {
-      games: 20513,
-      avgPlacement: 4.32,
+      games: 19971,
+      avgPlacement: 4.31,
       winRate: 0.134,
       top3Rate: 0.392
     },
     estelle: {
-      games: 19827,
+      games: 18670,
       avgPlacement: 4.24,
-      winRate: 0.137,
-      top3Rate: 0.407
+      winRate: 0.135,
+      top3Rate: 0.409
     },
     aya: {
-      games: 16161,
-      avgPlacement: 4.15,
-      winRate: 0.149,
-      top3Rate: 0.424
-    },
-    yuki: {
-      games: 15537,
-      avgPlacement: 4.2,
-      winRate: 0.133,
-      top3Rate: 0.417
+      games: 15592,
+      avgPlacement: 4.13,
+      winRate: 0.15,
+      top3Rate: 0.428
     },
     hisui: {
-      games: 15330,
-      avgPlacement: 4.47,
-      winRate: 0.126,
-      top3Rate: 0.359
+      games: 14936,
+      avgPlacement: 4.46,
+      winRate: 0.125,
+      top3Rate: 0.36
+    },
+    yuki: {
+      games: 14828,
+      avgPlacement: 4.2,
+      winRate: 0.132,
+      top3Rate: 0.418
     },
     craver: {
-      games: 14284,
-      avgPlacement: 4.28,
-      winRate: 0.119,
-      top3Rate: 0.4
+      games: 14587,
+      avgPlacement: 4.29,
+      winRate: 0.118,
+      top3Rate: 0.399
     },
     lucia: {
-      games: 14190,
+      games: 13708,
       avgPlacement: 4.34,
       winRate: 0.127,
-      top3Rate: 0.385
-    },
-    blair: {
-      games: 13173,
-      avgPlacement: 4.41,
-      winRate: 0.115,
-      top3Rate: 0.372
+      top3Rate: 0.386
     },
     shoichi: {
-      games: 13164,
+      games: 12825,
       avgPlacement: 4.46,
-      winRate: 0.114,
+      winRate: 0.116,
       top3Rate: 0.366
     },
-    rio: {
-      games: 12490,
-      avgPlacement: 4.29,
-      winRate: 0.149,
-      top3Rate: 0.395
-    },
-    abigail: {
-      games: 12134,
-      avgPlacement: 4.35,
-      winRate: 0.132,
-      top3Rate: 0.387
-    },
-    luke: {
-      games: 12023,
+    blair: {
+      games: 12124,
       avgPlacement: 4.4,
-      winRate: 0.123,
+      winRate: 0.115,
       top3Rate: 0.374
     },
-    darko: {
-      games: 11989,
-      avgPlacement: 4.34,
-      winRate: 0.132,
-      top3Rate: 0.391
-    },
-    jackie: {
-      games: 11343,
-      avgPlacement: 4.33,
-      winRate: 0.12,
-      top3Rate: 0.387
-    },
-    magnus: {
-      games: 11282,
-      avgPlacement: 4.32,
-      winRate: 0.133,
+    rio: {
+      games: 12000,
+      avgPlacement: 4.29,
+      winRate: 0.15,
       top3Rate: 0.396
     },
-    bihyung: {
-      games: 10981,
-      avgPlacement: 4.3,
-      winRate: 0.128,
-      top3Rate: 0.4
+    abigail: {
+      games: 11699,
+      avgPlacement: 4.35,
+      winRate: 0.132,
+      top3Rate: 0.386
     },
-    fenrir: {
-      games: 10901,
-      avgPlacement: 4.4,
-      winRate: 0.113,
-      top3Rate: 0.373
+    luke: {
+      games: 11673,
+      avgPlacement: 4.37,
+      winRate: 0.126,
+      top3Rate: 0.38
+    },
+    darko: {
+      games: 11559,
+      avgPlacement: 4.35,
+      winRate: 0.128,
+      top3Rate: 0.386
+    },
+    magnus: {
+      games: 10880,
+      avgPlacement: 4.33,
+      winRate: 0.131,
+      top3Rate: 0.392
+    },
+    jackie: {
+      games: 10730,
+      avgPlacement: 4.34,
+      winRate: 0.121,
+      top3Rate: 0.388
     },
     haze: {
-      games: 10853,
-      avgPlacement: 4.21,
-      winRate: 0.145,
-      top3Rate: 0.412
-    },
-    nicky: {
-      games: 10578,
-      avgPlacement: 4.34,
-      winRate: 0.125,
-      top3Rate: 0.391
-    },
-    aiden: {
-      games: 10292,
-      avgPlacement: 4.28,
-      winRate: 0.14,
-      top3Rate: 0.401
-    },
-    yumin: {
-      games: 10096,
-      avgPlacement: 4.24,
-      winRate: 0.143,
+      games: 10573,
+      avgPlacement: 4.23,
+      winRate: 0.142,
       top3Rate: 0.408
     },
+    bihyung: {
+      games: 10362,
+      avgPlacement: 4.29,
+      winRate: 0.13,
+      top3Rate: 0.4
+    },
+    nicky: {
+      games: 10331,
+      avgPlacement: 4.37,
+      winRate: 0.123,
+      top3Rate: 0.384
+    },
+    fenrir: {
+      games: 10199,
+      avgPlacement: 4.4,
+      winRate: 0.111,
+      top3Rate: 0.374
+    },
+    aiden: {
+      games: 10086,
+      avgPlacement: 4.28,
+      winRate: 0.136,
+      top3Rate: 0.402
+    },
+    yumin: {
+      games: 9759,
+      avgPlacement: 4.22,
+      winRate: 0.148,
+      top3Rate: 0.411
+    },
     isol: {
-      games: 9872,
+      games: 9353,
       avgPlacement: 4.2,
-      winRate: 0.146,
-      top3Rate: 0.417
+      winRate: 0.149,
+      top3Rate: 0.419
     },
     rozzi: {
-      games: 9206,
+      games: 9195,
       avgPlacement: 4.21,
-      winRate: 0.139,
+      winRate: 0.141,
       top3Rate: 0.413
     },
     hyunwoo: {
-      games: 9076,
-      avgPlacement: 4.35,
-      winRate: 0.128,
-      top3Rate: 0.389
-    },
-    shirin: {
-      games: 9012,
+      games: 8958,
       avgPlacement: 4.38,
-      winRate: 0.111,
-      top3Rate: 0.378
-    },
-    nia: {
-      games: 8565,
-      avgPlacement: 4.24,
-      winRate: 0.146,
-      top3Rate: 0.405
-    },
-    leon: {
-      games: 8540,
-      avgPlacement: 4.18,
-      winRate: 0.146,
-      top3Rate: 0.422
+      winRate: 0.127,
+      top3Rate: 0.381
     },
     sissela: {
-      games: 8415,
-      avgPlacement: 4.2,
-      winRate: 0.143,
-      top3Rate: 0.413
+      games: 8544,
+      avgPlacement: 4.24,
+      winRate: 0.138,
+      top3Rate: 0.406
     },
-    li_dailin: {
-      games: 8285,
-      avgPlacement: 4.21,
-      winRate: 0.132,
-      top3Rate: 0.414
-    },
-    istvan: {
-      games: 8239,
+    shirin: {
+      games: 8462,
       avgPlacement: 4.38,
-      winRate: 0.11,
-      top3Rate: 0.38
+      winRate: 0.114,
+      top3Rate: 0.377
     },
-    kenneth: {
-      games: 8120,
-      avgPlacement: 4.31,
+    nia: {
+      games: 8288,
+      avgPlacement: 4.26,
       winRate: 0.14,
-      top3Rate: 0.395
-    },
-    seres: {
-      games: 8018,
-      avgPlacement: 4.22,
-      winRate: 0.145,
-      top3Rate: 0.404
-    },
-    lenore: {
-      games: 7764,
-      avgPlacement: 4.18,
-      winRate: 0.154,
-      top3Rate: 0.421
-    },
-    cathy: {
-      games: 7710,
-      avgPlacement: 4.23,
-      winRate: 0.13,
-      top3Rate: 0.41
-    },
-    isaac: {
-      games: 7582,
-      avgPlacement: 4.31,
-      winRate: 0.131,
-      top3Rate: 0.386
-    },
-    garnet: {
-      games: 7577,
-      avgPlacement: 4.2,
-      winRate: 0.132,
-      top3Rate: 0.411
-    },
-    vanya: {
-      games: 7322,
-      avgPlacement: 4.21,
-      winRate: 0.149,
-      top3Rate: 0.418
-    },
-    yan: {
-      games: 7147,
-      avgPlacement: 4.31,
-      winRate: 0.13,
-      top3Rate: 0.4
-    },
-    karla: {
-      games: 6548,
-      avgPlacement: 4.23,
-      winRate: 0.132,
-      top3Rate: 0.409
-    },
-    felix: {
-      games: 6317,
-      avgPlacement: 4.24,
-      winRate: 0.148,
-      top3Rate: 0.404
-    },
-    daniel: {
-      games: 6268,
-      avgPlacement: 4.15,
-      winRate: 0.124,
-      top3Rate: 0.429
-    },
-    barbara: {
-      games: 6131,
-      avgPlacement: 4.24,
-      winRate: 0.145,
-      top3Rate: 0.408
-    },
-    lenox: {
-      games: 6022,
-      avgPlacement: 4.29,
-      winRate: 0.137,
-      top3Rate: 0.396
-    },
-    tsubame: {
-      games: 5966,
-      avgPlacement: 4.27,
-      winRate: 0.131,
-      top3Rate: 0.405
-    },
-    henry: {
-      games: 5937,
-      avgPlacement: 4.2,
-      winRate: 0.138,
-      top3Rate: 0.416
-    },
-    alex: {
-      games: 5813,
-      avgPlacement: 4.11,
-      winRate: 0.129,
-      top3Rate: 0.437
-    },
-    markus: {
-      games: 5806,
-      avgPlacement: 4.28,
-      winRate: 0.139,
-      top3Rate: 0.4
-    },
-    eleven: {
-      games: 5705,
-      avgPlacement: 4.18,
-      winRate: 0.154,
-      top3Rate: 0.424
-    },
-    piolo: {
-      games: 5702,
-      avgPlacement: 4.14,
-      winRate: 0.137,
-      top3Rate: 0.424
-    },
-    emma: {
-      games: 5504,
-      avgPlacement: 4.16,
-      winRate: 0.142,
-      top3Rate: 0.431
-    },
-    sua: {
-      games: 5258,
-      avgPlacement: 4.33,
-      winRate: 0.126,
-      top3Rate: 0.396
-    },
-    mirka: {
-      games: 5187,
-      avgPlacement: 4.15,
-      winRate: 0.15,
-      top3Rate: 0.418
-    },
-    camilo: {
-      games: 5117,
-      avgPlacement: 4.27,
-      winRate: 0.154,
-      top3Rate: 0.403
-    },
-    tia: {
-      games: 4998,
-      avgPlacement: 4.16,
-      winRate: 0.136,
-      top3Rate: 0.43
-    },
-    adriana: {
-      games: 4997,
-      avgPlacement: 4.11,
-      winRate: 0.145,
-      top3Rate: 0.435
-    },
-    bianca: {
-      games: 4977,
-      avgPlacement: 4.34,
-      winRate: 0.119,
-      top3Rate: 0.387
-    },
-    chiara: {
-      games: 4843,
-      avgPlacement: 4.37,
-      winRate: 0.138,
-      top3Rate: 0.376
-    },
-    alonso: {
-      games: 4727,
-      avgPlacement: 4.35,
-      winRate: 0.145,
-      top3Rate: 0.39
-    },
-    justina: {
-      games: 4701,
-      avgPlacement: 4.34,
-      winRate: 0.125,
-      top3Rate: 0.387
-    },
-    laura: {
-      games: 4639,
-      avgPlacement: 4.27,
-      winRate: 0.129,
-      top3Rate: 0.404
-    },
-    william: {
-      games: 4588,
-      avgPlacement: 4.24,
-      winRate: 0.155,
       top3Rate: 0.401
     },
-    nadine: {
-      games: 4365,
+    leon: {
+      games: 8224,
       avgPlacement: 4.17,
-      winRate: 0.142,
-      top3Rate: 0.426
+      winRate: 0.146,
+      top3Rate: 0.423
     },
-    bernice: {
-      games: 4304,
-      avgPlacement: 4.35,
-      winRate: 0.137,
-      top3Rate: 0.389
-    },
-    nathapon: {
-      games: 4207,
-      avgPlacement: 4.1,
-      winRate: 0.16,
-      top3Rate: 0.435
-    },
-    irem: {
-      games: 4117,
-      avgPlacement: 4.2,
-      winRate: 0.139,
-      top3Rate: 0.409
-    },
-    chloe: {
-      games: 4077,
-      avgPlacement: 4.11,
-      winRate: 0.158,
-      top3Rate: 0.439
-    },
-    eva: {
-      games: 4056,
-      avgPlacement: 4.16,
-      winRate: 0.157,
-      top3Rate: 0.422
-    },
-    arda: {
-      games: 4002,
-      avgPlacement: 4.2,
+    li_dailin: {
+      games: 7987,
+      avgPlacement: 4.21,
       winRate: 0.132,
-      top3Rate: 0.421
-    },
-    ian: {
-      games: 3715,
-      avgPlacement: 4.16,
-      winRate: 0.143,
-      top3Rate: 0.42
-    },
-    celine: {
-      games: 3657,
-      avgPlacement: 4.16,
-      winRate: 0.154,
-      top3Rate: 0.421
-    },
-    elena: {
-      games: 3613,
-      avgPlacement: 4.18,
-      winRate: 0.135,
-      top3Rate: 0.42
-    },
-    silvia: {
-      games: 3593,
-      avgPlacement: 4.12,
-      winRate: 0.145,
-      top3Rate: 0.429
-    },
-    echion: {
-      games: 3582,
-      avgPlacement: 4.24,
-      winRate: 0.147,
-      top3Rate: 0.399
-    },
-    fiora: {
-      games: 3483,
-      avgPlacement: 4.23,
-      winRate: 0.125,
-      top3Rate: 0.416
-    },
-    hart: {
-      games: 3320,
-      avgPlacement: 4.38,
-      winRate: 0.138,
-      top3Rate: 0.385
-    },
-    coreline: {
-      games: 3311,
-      avgPlacement: 4.44,
-      winRate: 0.115,
-      top3Rate: 0.371
-    },
-    hyejin: {
-      games: 3267,
-      avgPlacement: 4.19,
-      winRate: 0.148,
       top3Rate: 0.413
     },
-    sho: {
-      games: 3139,
-      avgPlacement: 4.07,
-      winRate: 0.154,
-      top3Rate: 0.439
+    istvan: {
+      games: 7879,
+      avgPlacement: 4.38,
+      winRate: 0.108,
+      top3Rate: 0.379
     },
-    adina: {
-      games: 3099,
-      avgPlacement: 4.15,
-      winRate: 0.153,
+    kenneth: {
+      games: 7858,
+      avgPlacement: 4.31,
+      winRate: 0.137,
+      top3Rate: 0.391
+    },
+    seres: {
+      games: 7803,
+      avgPlacement: 4.21,
+      winRate: 0.145,
+      top3Rate: 0.41
+    },
+    lenore: {
+      games: 7495,
+      avgPlacement: 4.19,
+      winRate: 0.152,
+      top3Rate: 0.417
+    },
+    cathy: {
+      games: 7409,
+      avgPlacement: 4.24,
+      winRate: 0.131,
+      top3Rate: 0.407
+    },
+    garnet: {
+      games: 7305,
+      avgPlacement: 4.16,
+      winRate: 0.134,
+      top3Rate: 0.421
+    },
+    isaac: {
+      games: 7115,
+      avgPlacement: 4.3,
+      winRate: 0.133,
+      top3Rate: 0.39
+    },
+    vanya: {
+      games: 7002,
+      avgPlacement: 4.2,
+      winRate: 0.148,
       top3Rate: 0.419
     },
-    leni: {
-      games: 3068,
-      avgPlacement: 4.36,
-      winRate: 0.122,
-      top3Rate: 0.378
+    yan: {
+      games: 6952,
+      avgPlacement: 4.33,
+      winRate: 0.128,
+      top3Rate: 0.397
     },
-    theodore: {
-      games: 2948,
-      avgPlacement: 4.42,
-      winRate: 0.131,
-      top3Rate: 0.371
-    },
-    adela: {
-      games: 2881,
-      avgPlacement: 4.2,
-      winRate: 0.147,
-      top3Rate: 0.412
-    },
-    tazia: {
-      games: 2510,
+    karla: {
+      games: 6943,
       avgPlacement: 4.23,
-      winRate: 0.155,
-      top3Rate: 0.427
+      winRate: 0.131,
+      top3Rate: 0.408
     },
-    zahir: {
-      games: 2437,
-      avgPlacement: 3.97,
-      winRate: 0.204,
-      top3Rate: 0.45
+    felix: {
+      games: 6099,
+      avgPlacement: 4.24,
+      winRate: 0.149,
+      top3Rate: 0.405
     },
-    jenny: {
-      games: 2407,
-      avgPlacement: 4.18,
-      winRate: 0.163,
-      top3Rate: 0.412
+    daniel: {
+      games: 6019,
+      avgPlacement: 4.14,
+      winRate: 0.124,
+      top3Rate: 0.432
     },
-    mai: {
-      games: 2291,
-      avgPlacement: 4.25,
-      winRate: 0.154,
-      top3Rate: 0.402
+    barbara: {
+      games: 5952,
+      avgPlacement: 4.24,
+      winRate: 0.144,
+      top3Rate: 0.407
     },
-    charlotte: {
-      games: 1991,
-      avgPlacement: 4.45,
-      winRate: 0.158,
-      top3Rate: 0.355
+    henry: {
+      games: 5877,
+      avgPlacement: 4.17,
+      winRate: 0.143,
+      top3Rate: 0.417
     },
-    martina: {
-      games: 1739,
-      avgPlacement: 4.29,
+    tsubame: {
+      games: 5714,
+      avgPlacement: 4.27,
+      winRate: 0.13,
+      top3Rate: 0.406
+    },
+    alex: {
+      games: 5690,
+      avgPlacement: 4.09,
+      winRate: 0.135,
+      top3Rate: 0.443
+    },
+    lenox: {
+      games: 5646,
+      avgPlacement: 4.24,
       winRate: 0.142,
       top3Rate: 0.406
     },
-    priya: {
-      games: 1350,
+    markus: {
+      games: 5643,
+      avgPlacement: 4.29,
+      winRate: 0.138,
+      top3Rate: 0.397
+    },
+    eleven: {
+      games: 5521,
+      avgPlacement: 4.16,
+      winRate: 0.158,
+      top3Rate: 0.422
+    },
+    piolo: {
+      games: 5502,
+      avgPlacement: 4.13,
+      winRate: 0.135,
+      top3Rate: 0.43
+    },
+    emma: {
+      games: 5436,
+      avgPlacement: 4.15,
+      winRate: 0.142,
+      top3Rate: 0.43
+    },
+    mirka: {
+      games: 5054,
+      avgPlacement: 4.18,
+      winRate: 0.149,
+      top3Rate: 0.41
+    },
+    camilo: {
+      games: 4959,
+      avgPlacement: 4.25,
+      winRate: 0.155,
+      top3Rate: 0.407
+    },
+    sua: {
+      games: 4923,
+      avgPlacement: 4.31,
+      winRate: 0.125,
+      top3Rate: 0.403
+    },
+    adriana: {
+      games: 4858,
+      avgPlacement: 4.15,
+      winRate: 0.141,
+      top3Rate: 0.43
+    },
+    tia: {
+      games: 4831,
+      avgPlacement: 4.14,
+      winRate: 0.139,
+      top3Rate: 0.433
+    },
+    bianca: {
+      games: 4828,
+      avgPlacement: 4.35,
+      winRate: 0.119,
+      top3Rate: 0.386
+    },
+    chiara: {
+      games: 4641,
+      avgPlacement: 4.38,
+      winRate: 0.138,
+      top3Rate: 0.376
+    },
+    laura: {
+      games: 4604,
+      avgPlacement: 4.33,
+      winRate: 0.12,
+      top3Rate: 0.39
+    },
+    alonso: {
+      games: 4538,
+      avgPlacement: 4.37,
+      winRate: 0.148,
+      top3Rate: 0.383
+    },
+    justina: {
+      games: 4502,
+      avgPlacement: 4.35,
+      winRate: 0.124,
+      top3Rate: 0.385
+    },
+    william: {
+      games: 4436,
+      avgPlacement: 4.24,
+      winRate: 0.154,
+      top3Rate: 0.401
+    },
+    nathapon: {
+      games: 4133,
+      avgPlacement: 4.13,
+      winRate: 0.159,
+      top3Rate: 0.43
+    },
+    bernice: {
+      games: 4095,
+      avgPlacement: 4.33,
+      winRate: 0.14,
+      top3Rate: 0.396
+    },
+    nadine: {
+      games: 4056,
+      avgPlacement: 4.17,
+      winRate: 0.145,
+      top3Rate: 0.426
+    },
+    chloe: {
+      games: 3999,
+      avgPlacement: 4.13,
+      winRate: 0.154,
+      top3Rate: 0.439
+    },
+    irem: {
+      games: 3960,
       avgPlacement: 4.19,
+      winRate: 0.138,
+      top3Rate: 0.414
+    },
+    eva: {
+      games: 3931,
+      avgPlacement: 4.15,
+      winRate: 0.156,
+      top3Rate: 0.424
+    },
+    arda: {
+      games: 3756,
+      avgPlacement: 4.18,
+      winRate: 0.133,
+      top3Rate: 0.424
+    },
+    ian: {
+      games: 3648,
+      avgPlacement: 4.17,
       winRate: 0.14,
       top3Rate: 0.418
     },
-    johann: {
-      games: 661,
+    celine: {
+      games: 3526,
+      avgPlacement: 4.18,
+      winRate: 0.151,
+      top3Rate: 0.417
+    },
+    silvia: {
+      games: 3475,
+      avgPlacement: 4.13,
+      winRate: 0.14,
+      top3Rate: 0.421
+    },
+    elena: {
+      games: 3465,
+      avgPlacement: 4.19,
+      winRate: 0.132,
+      top3Rate: 0.42
+    },
+    echion: {
+      games: 3421,
+      avgPlacement: 4.26,
+      winRate: 0.144,
+      top3Rate: 0.396
+    },
+    fiora: {
+      games: 3245,
+      avgPlacement: 4.25,
+      winRate: 0.121,
+      top3Rate: 0.415
+    },
+    hart: {
+      games: 3204,
+      avgPlacement: 4.33,
+      winRate: 0.143,
+      top3Rate: 0.392
+    },
+    hyejin: {
+      games: 3166,
+      avgPlacement: 4.15,
+      winRate: 0.148,
+      top3Rate: 0.423
+    },
+    sho: {
+      games: 3141,
+      avgPlacement: 4.1,
+      winRate: 0.145,
+      top3Rate: 0.437
+    },
+    coreline: {
+      games: 3136,
+      avgPlacement: 4.4,
+      winRate: 0.12,
+      top3Rate: 0.379
+    },
+    leni: {
+      games: 3038,
+      avgPlacement: 4.35,
+      winRate: 0.129,
+      top3Rate: 0.381
+    },
+    adina: {
+      games: 3030,
       avgPlacement: 4.12,
-      winRate: 0.198,
-      top3Rate: 0.424
+      winRate: 0.153,
+      top3Rate: 0.427
+    },
+    adela: {
+      games: 2795,
+      avgPlacement: 4.22,
+      winRate: 0.142,
+      top3Rate: 0.409
+    },
+    theodore: {
+      games: 2711,
+      avgPlacement: 4.4,
+      winRate: 0.138,
+      top3Rate: 0.378
+    },
+    tazia: {
+      games: 2434,
+      avgPlacement: 4.21,
+      winRate: 0.16,
+      top3Rate: 0.432
+    },
+    zahir: {
+      games: 2388,
+      avgPlacement: 4,
+      winRate: 0.197,
+      top3Rate: 0.446
+    },
+    jenny: {
+      games: 2292,
+      avgPlacement: 4.18,
+      winRate: 0.162,
+      top3Rate: 0.413
+    },
+    mai: {
+      games: 2207,
+      avgPlacement: 4.21,
+      winRate: 0.158,
+      top3Rate: 0.41
+    },
+    charlotte: {
+      games: 1800,
+      avgPlacement: 4.47,
+      winRate: 0.157,
+      top3Rate: 0.352
+    },
+    martina: {
+      games: 1640,
+      avgPlacement: 4.26,
+      winRate: 0.143,
+      top3Rate: 0.421
+    },
+    priya: {
+      games: 1303,
+      avgPlacement: 4.18,
+      winRate: 0.147,
+      top3Rate: 0.422
+    },
+    johann: {
+      games: 604,
+      avgPlacement: 4.17,
+      winRate: 0.195,
+      top3Rate: 0.404
     }
   },
   platinum_plus: {
     debi_marlene: {
-      games: 25995,
+      games: 25348,
       avgPlacement: 4.31,
-      winRate: 0.124,
-      top3Rate: 0.392
+      winRate: 0.125,
+      top3Rate: 0.391
     },
     meissa: {
-      games: 23483,
+      games: 20934,
       avgPlacement: 4.33,
       winRate: 0.121,
-      top3Rate: 0.39
+      top3Rate: 0.389
     },
     katja: {
-      games: 20513,
-      avgPlacement: 4.32,
+      games: 19971,
+      avgPlacement: 4.31,
       winRate: 0.134,
       top3Rate: 0.392
     },
     estelle: {
-      games: 19827,
+      games: 18670,
       avgPlacement: 4.24,
-      winRate: 0.137,
-      top3Rate: 0.407
+      winRate: 0.135,
+      top3Rate: 0.409
     },
     aya: {
-      games: 16161,
-      avgPlacement: 4.15,
-      winRate: 0.149,
-      top3Rate: 0.424
-    },
-    yuki: {
-      games: 15537,
-      avgPlacement: 4.2,
-      winRate: 0.133,
-      top3Rate: 0.417
+      games: 15592,
+      avgPlacement: 4.13,
+      winRate: 0.15,
+      top3Rate: 0.428
     },
     hisui: {
-      games: 15330,
-      avgPlacement: 4.47,
-      winRate: 0.126,
-      top3Rate: 0.359
+      games: 14936,
+      avgPlacement: 4.46,
+      winRate: 0.125,
+      top3Rate: 0.36
+    },
+    yuki: {
+      games: 14828,
+      avgPlacement: 4.2,
+      winRate: 0.132,
+      top3Rate: 0.418
     },
     craver: {
-      games: 14284,
-      avgPlacement: 4.28,
-      winRate: 0.119,
-      top3Rate: 0.4
+      games: 14587,
+      avgPlacement: 4.29,
+      winRate: 0.118,
+      top3Rate: 0.399
     },
     lucia: {
-      games: 14190,
+      games: 13708,
       avgPlacement: 4.34,
       winRate: 0.127,
-      top3Rate: 0.385
-    },
-    blair: {
-      games: 13173,
-      avgPlacement: 4.41,
-      winRate: 0.115,
-      top3Rate: 0.372
+      top3Rate: 0.386
     },
     shoichi: {
-      games: 13164,
+      games: 12825,
       avgPlacement: 4.46,
-      winRate: 0.114,
+      winRate: 0.116,
       top3Rate: 0.366
     },
-    rio: {
-      games: 12490,
-      avgPlacement: 4.29,
-      winRate: 0.149,
-      top3Rate: 0.395
-    },
-    abigail: {
-      games: 12134,
-      avgPlacement: 4.35,
-      winRate: 0.132,
-      top3Rate: 0.387
-    },
-    luke: {
-      games: 12023,
+    blair: {
+      games: 12124,
       avgPlacement: 4.4,
-      winRate: 0.123,
+      winRate: 0.115,
       top3Rate: 0.374
     },
-    darko: {
-      games: 11989,
-      avgPlacement: 4.34,
-      winRate: 0.132,
-      top3Rate: 0.391
-    },
-    jackie: {
-      games: 11343,
-      avgPlacement: 4.33,
-      winRate: 0.12,
-      top3Rate: 0.387
-    },
-    magnus: {
-      games: 11282,
-      avgPlacement: 4.32,
-      winRate: 0.133,
+    rio: {
+      games: 12000,
+      avgPlacement: 4.29,
+      winRate: 0.15,
       top3Rate: 0.396
     },
-    bihyung: {
-      games: 10981,
-      avgPlacement: 4.3,
-      winRate: 0.128,
-      top3Rate: 0.4
+    abigail: {
+      games: 11699,
+      avgPlacement: 4.35,
+      winRate: 0.132,
+      top3Rate: 0.386
     },
-    fenrir: {
-      games: 10901,
-      avgPlacement: 4.4,
-      winRate: 0.113,
-      top3Rate: 0.373
+    luke: {
+      games: 11673,
+      avgPlacement: 4.37,
+      winRate: 0.126,
+      top3Rate: 0.38
+    },
+    darko: {
+      games: 11559,
+      avgPlacement: 4.35,
+      winRate: 0.128,
+      top3Rate: 0.386
+    },
+    magnus: {
+      games: 10880,
+      avgPlacement: 4.33,
+      winRate: 0.131,
+      top3Rate: 0.392
+    },
+    jackie: {
+      games: 10730,
+      avgPlacement: 4.34,
+      winRate: 0.121,
+      top3Rate: 0.388
     },
     haze: {
-      games: 10853,
-      avgPlacement: 4.21,
-      winRate: 0.145,
-      top3Rate: 0.412
-    },
-    nicky: {
-      games: 10578,
-      avgPlacement: 4.34,
-      winRate: 0.125,
-      top3Rate: 0.391
-    },
-    aiden: {
-      games: 10292,
-      avgPlacement: 4.28,
-      winRate: 0.14,
-      top3Rate: 0.401
-    },
-    yumin: {
-      games: 10096,
-      avgPlacement: 4.24,
-      winRate: 0.143,
+      games: 10573,
+      avgPlacement: 4.23,
+      winRate: 0.142,
       top3Rate: 0.408
     },
+    bihyung: {
+      games: 10362,
+      avgPlacement: 4.29,
+      winRate: 0.13,
+      top3Rate: 0.4
+    },
+    nicky: {
+      games: 10331,
+      avgPlacement: 4.37,
+      winRate: 0.123,
+      top3Rate: 0.384
+    },
+    fenrir: {
+      games: 10199,
+      avgPlacement: 4.4,
+      winRate: 0.111,
+      top3Rate: 0.374
+    },
+    aiden: {
+      games: 10086,
+      avgPlacement: 4.28,
+      winRate: 0.136,
+      top3Rate: 0.402
+    },
+    yumin: {
+      games: 9759,
+      avgPlacement: 4.22,
+      winRate: 0.148,
+      top3Rate: 0.411
+    },
     isol: {
-      games: 9872,
+      games: 9353,
       avgPlacement: 4.2,
-      winRate: 0.146,
-      top3Rate: 0.417
+      winRate: 0.149,
+      top3Rate: 0.419
     },
     rozzi: {
-      games: 9206,
+      games: 9195,
       avgPlacement: 4.21,
-      winRate: 0.139,
+      winRate: 0.141,
       top3Rate: 0.413
     },
     hyunwoo: {
-      games: 9076,
-      avgPlacement: 4.35,
-      winRate: 0.128,
-      top3Rate: 0.389
-    },
-    shirin: {
-      games: 9012,
+      games: 8958,
       avgPlacement: 4.38,
-      winRate: 0.111,
-      top3Rate: 0.378
-    },
-    nia: {
-      games: 8565,
-      avgPlacement: 4.24,
-      winRate: 0.146,
-      top3Rate: 0.405
-    },
-    leon: {
-      games: 8540,
-      avgPlacement: 4.18,
-      winRate: 0.146,
-      top3Rate: 0.422
+      winRate: 0.127,
+      top3Rate: 0.381
     },
     sissela: {
-      games: 8415,
-      avgPlacement: 4.2,
-      winRate: 0.143,
-      top3Rate: 0.413
+      games: 8544,
+      avgPlacement: 4.24,
+      winRate: 0.138,
+      top3Rate: 0.406
     },
-    li_dailin: {
-      games: 8285,
-      avgPlacement: 4.21,
-      winRate: 0.132,
-      top3Rate: 0.414
-    },
-    istvan: {
-      games: 8239,
+    shirin: {
+      games: 8462,
       avgPlacement: 4.38,
-      winRate: 0.11,
-      top3Rate: 0.38
+      winRate: 0.114,
+      top3Rate: 0.377
     },
-    kenneth: {
-      games: 8120,
-      avgPlacement: 4.31,
+    nia: {
+      games: 8288,
+      avgPlacement: 4.26,
       winRate: 0.14,
-      top3Rate: 0.395
-    },
-    seres: {
-      games: 8018,
-      avgPlacement: 4.22,
-      winRate: 0.145,
-      top3Rate: 0.404
-    },
-    lenore: {
-      games: 7764,
-      avgPlacement: 4.18,
-      winRate: 0.154,
-      top3Rate: 0.421
-    },
-    cathy: {
-      games: 7710,
-      avgPlacement: 4.23,
-      winRate: 0.13,
-      top3Rate: 0.41
-    },
-    isaac: {
-      games: 7582,
-      avgPlacement: 4.31,
-      winRate: 0.131,
-      top3Rate: 0.386
-    },
-    garnet: {
-      games: 7577,
-      avgPlacement: 4.2,
-      winRate: 0.132,
-      top3Rate: 0.411
-    },
-    vanya: {
-      games: 7322,
-      avgPlacement: 4.21,
-      winRate: 0.149,
-      top3Rate: 0.418
-    },
-    yan: {
-      games: 7147,
-      avgPlacement: 4.31,
-      winRate: 0.13,
-      top3Rate: 0.4
-    },
-    karla: {
-      games: 6548,
-      avgPlacement: 4.23,
-      winRate: 0.132,
-      top3Rate: 0.409
-    },
-    felix: {
-      games: 6317,
-      avgPlacement: 4.24,
-      winRate: 0.148,
-      top3Rate: 0.404
-    },
-    daniel: {
-      games: 6268,
-      avgPlacement: 4.15,
-      winRate: 0.124,
-      top3Rate: 0.429
-    },
-    barbara: {
-      games: 6131,
-      avgPlacement: 4.24,
-      winRate: 0.145,
-      top3Rate: 0.408
-    },
-    lenox: {
-      games: 6022,
-      avgPlacement: 4.29,
-      winRate: 0.137,
-      top3Rate: 0.396
-    },
-    tsubame: {
-      games: 5966,
-      avgPlacement: 4.27,
-      winRate: 0.131,
-      top3Rate: 0.405
-    },
-    henry: {
-      games: 5937,
-      avgPlacement: 4.2,
-      winRate: 0.138,
-      top3Rate: 0.416
-    },
-    alex: {
-      games: 5813,
-      avgPlacement: 4.11,
-      winRate: 0.129,
-      top3Rate: 0.437
-    },
-    markus: {
-      games: 5806,
-      avgPlacement: 4.28,
-      winRate: 0.139,
-      top3Rate: 0.4
-    },
-    eleven: {
-      games: 5705,
-      avgPlacement: 4.18,
-      winRate: 0.154,
-      top3Rate: 0.424
-    },
-    piolo: {
-      games: 5702,
-      avgPlacement: 4.14,
-      winRate: 0.137,
-      top3Rate: 0.424
-    },
-    emma: {
-      games: 5504,
-      avgPlacement: 4.16,
-      winRate: 0.142,
-      top3Rate: 0.431
-    },
-    sua: {
-      games: 5258,
-      avgPlacement: 4.33,
-      winRate: 0.126,
-      top3Rate: 0.396
-    },
-    mirka: {
-      games: 5187,
-      avgPlacement: 4.15,
-      winRate: 0.15,
-      top3Rate: 0.418
-    },
-    camilo: {
-      games: 5117,
-      avgPlacement: 4.27,
-      winRate: 0.154,
-      top3Rate: 0.403
-    },
-    tia: {
-      games: 4998,
-      avgPlacement: 4.16,
-      winRate: 0.136,
-      top3Rate: 0.43
-    },
-    adriana: {
-      games: 4997,
-      avgPlacement: 4.11,
-      winRate: 0.145,
-      top3Rate: 0.435
-    },
-    bianca: {
-      games: 4977,
-      avgPlacement: 4.34,
-      winRate: 0.119,
-      top3Rate: 0.387
-    },
-    chiara: {
-      games: 4843,
-      avgPlacement: 4.37,
-      winRate: 0.138,
-      top3Rate: 0.376
-    },
-    alonso: {
-      games: 4727,
-      avgPlacement: 4.35,
-      winRate: 0.145,
-      top3Rate: 0.39
-    },
-    justina: {
-      games: 4701,
-      avgPlacement: 4.34,
-      winRate: 0.125,
-      top3Rate: 0.387
-    },
-    laura: {
-      games: 4639,
-      avgPlacement: 4.27,
-      winRate: 0.129,
-      top3Rate: 0.404
-    },
-    william: {
-      games: 4588,
-      avgPlacement: 4.24,
-      winRate: 0.155,
       top3Rate: 0.401
     },
-    nadine: {
-      games: 4365,
+    leon: {
+      games: 8224,
       avgPlacement: 4.17,
-      winRate: 0.142,
-      top3Rate: 0.426
+      winRate: 0.146,
+      top3Rate: 0.423
     },
-    bernice: {
-      games: 4304,
-      avgPlacement: 4.35,
-      winRate: 0.137,
-      top3Rate: 0.389
-    },
-    nathapon: {
-      games: 4207,
-      avgPlacement: 4.1,
-      winRate: 0.16,
-      top3Rate: 0.435
-    },
-    irem: {
-      games: 4117,
-      avgPlacement: 4.2,
-      winRate: 0.139,
-      top3Rate: 0.409
-    },
-    chloe: {
-      games: 4077,
-      avgPlacement: 4.11,
-      winRate: 0.158,
-      top3Rate: 0.439
-    },
-    eva: {
-      games: 4056,
-      avgPlacement: 4.16,
-      winRate: 0.157,
-      top3Rate: 0.422
-    },
-    arda: {
-      games: 4002,
-      avgPlacement: 4.2,
+    li_dailin: {
+      games: 7987,
+      avgPlacement: 4.21,
       winRate: 0.132,
-      top3Rate: 0.421
-    },
-    ian: {
-      games: 3715,
-      avgPlacement: 4.16,
-      winRate: 0.143,
-      top3Rate: 0.42
-    },
-    celine: {
-      games: 3657,
-      avgPlacement: 4.16,
-      winRate: 0.154,
-      top3Rate: 0.421
-    },
-    elena: {
-      games: 3613,
-      avgPlacement: 4.18,
-      winRate: 0.135,
-      top3Rate: 0.42
-    },
-    silvia: {
-      games: 3593,
-      avgPlacement: 4.12,
-      winRate: 0.145,
-      top3Rate: 0.429
-    },
-    echion: {
-      games: 3582,
-      avgPlacement: 4.24,
-      winRate: 0.147,
-      top3Rate: 0.399
-    },
-    fiora: {
-      games: 3483,
-      avgPlacement: 4.23,
-      winRate: 0.125,
-      top3Rate: 0.416
-    },
-    hart: {
-      games: 3320,
-      avgPlacement: 4.38,
-      winRate: 0.138,
-      top3Rate: 0.385
-    },
-    coreline: {
-      games: 3311,
-      avgPlacement: 4.44,
-      winRate: 0.115,
-      top3Rate: 0.371
-    },
-    hyejin: {
-      games: 3267,
-      avgPlacement: 4.19,
-      winRate: 0.148,
       top3Rate: 0.413
     },
-    sho: {
-      games: 3139,
-      avgPlacement: 4.07,
-      winRate: 0.154,
-      top3Rate: 0.439
+    istvan: {
+      games: 7879,
+      avgPlacement: 4.38,
+      winRate: 0.108,
+      top3Rate: 0.379
     },
-    adina: {
-      games: 3099,
-      avgPlacement: 4.15,
-      winRate: 0.153,
+    kenneth: {
+      games: 7858,
+      avgPlacement: 4.31,
+      winRate: 0.137,
+      top3Rate: 0.391
+    },
+    seres: {
+      games: 7803,
+      avgPlacement: 4.21,
+      winRate: 0.145,
+      top3Rate: 0.41
+    },
+    lenore: {
+      games: 7495,
+      avgPlacement: 4.19,
+      winRate: 0.152,
+      top3Rate: 0.417
+    },
+    cathy: {
+      games: 7409,
+      avgPlacement: 4.24,
+      winRate: 0.131,
+      top3Rate: 0.407
+    },
+    garnet: {
+      games: 7305,
+      avgPlacement: 4.16,
+      winRate: 0.134,
+      top3Rate: 0.421
+    },
+    isaac: {
+      games: 7115,
+      avgPlacement: 4.3,
+      winRate: 0.133,
+      top3Rate: 0.39
+    },
+    vanya: {
+      games: 7002,
+      avgPlacement: 4.2,
+      winRate: 0.148,
       top3Rate: 0.419
     },
-    leni: {
-      games: 3068,
-      avgPlacement: 4.36,
-      winRate: 0.122,
-      top3Rate: 0.378
+    yan: {
+      games: 6952,
+      avgPlacement: 4.33,
+      winRate: 0.128,
+      top3Rate: 0.397
     },
-    theodore: {
-      games: 2948,
-      avgPlacement: 4.42,
-      winRate: 0.131,
-      top3Rate: 0.371
-    },
-    adela: {
-      games: 2881,
-      avgPlacement: 4.2,
-      winRate: 0.147,
-      top3Rate: 0.412
-    },
-    tazia: {
-      games: 2510,
+    karla: {
+      games: 6943,
       avgPlacement: 4.23,
-      winRate: 0.155,
-      top3Rate: 0.427
+      winRate: 0.131,
+      top3Rate: 0.408
     },
-    zahir: {
-      games: 2437,
-      avgPlacement: 3.97,
-      winRate: 0.204,
-      top3Rate: 0.45
+    felix: {
+      games: 6099,
+      avgPlacement: 4.24,
+      winRate: 0.149,
+      top3Rate: 0.405
     },
-    jenny: {
-      games: 2407,
-      avgPlacement: 4.18,
-      winRate: 0.163,
-      top3Rate: 0.412
+    daniel: {
+      games: 6019,
+      avgPlacement: 4.14,
+      winRate: 0.124,
+      top3Rate: 0.432
     },
-    mai: {
-      games: 2291,
-      avgPlacement: 4.25,
-      winRate: 0.154,
-      top3Rate: 0.402
+    barbara: {
+      games: 5952,
+      avgPlacement: 4.24,
+      winRate: 0.144,
+      top3Rate: 0.407
     },
-    charlotte: {
-      games: 1991,
-      avgPlacement: 4.45,
-      winRate: 0.158,
-      top3Rate: 0.355
+    henry: {
+      games: 5877,
+      avgPlacement: 4.17,
+      winRate: 0.143,
+      top3Rate: 0.417
     },
-    martina: {
-      games: 1739,
-      avgPlacement: 4.29,
+    tsubame: {
+      games: 5714,
+      avgPlacement: 4.27,
+      winRate: 0.13,
+      top3Rate: 0.406
+    },
+    alex: {
+      games: 5690,
+      avgPlacement: 4.09,
+      winRate: 0.135,
+      top3Rate: 0.443
+    },
+    lenox: {
+      games: 5646,
+      avgPlacement: 4.24,
       winRate: 0.142,
       top3Rate: 0.406
     },
-    priya: {
-      games: 1350,
+    markus: {
+      games: 5643,
+      avgPlacement: 4.29,
+      winRate: 0.138,
+      top3Rate: 0.397
+    },
+    eleven: {
+      games: 5521,
+      avgPlacement: 4.16,
+      winRate: 0.158,
+      top3Rate: 0.422
+    },
+    piolo: {
+      games: 5502,
+      avgPlacement: 4.13,
+      winRate: 0.135,
+      top3Rate: 0.43
+    },
+    emma: {
+      games: 5436,
+      avgPlacement: 4.15,
+      winRate: 0.142,
+      top3Rate: 0.43
+    },
+    mirka: {
+      games: 5054,
+      avgPlacement: 4.18,
+      winRate: 0.149,
+      top3Rate: 0.41
+    },
+    camilo: {
+      games: 4959,
+      avgPlacement: 4.25,
+      winRate: 0.155,
+      top3Rate: 0.407
+    },
+    sua: {
+      games: 4923,
+      avgPlacement: 4.31,
+      winRate: 0.125,
+      top3Rate: 0.403
+    },
+    adriana: {
+      games: 4858,
+      avgPlacement: 4.15,
+      winRate: 0.141,
+      top3Rate: 0.43
+    },
+    tia: {
+      games: 4831,
+      avgPlacement: 4.14,
+      winRate: 0.139,
+      top3Rate: 0.433
+    },
+    bianca: {
+      games: 4828,
+      avgPlacement: 4.35,
+      winRate: 0.119,
+      top3Rate: 0.386
+    },
+    chiara: {
+      games: 4641,
+      avgPlacement: 4.38,
+      winRate: 0.138,
+      top3Rate: 0.376
+    },
+    laura: {
+      games: 4604,
+      avgPlacement: 4.33,
+      winRate: 0.12,
+      top3Rate: 0.39
+    },
+    alonso: {
+      games: 4538,
+      avgPlacement: 4.37,
+      winRate: 0.148,
+      top3Rate: 0.383
+    },
+    justina: {
+      games: 4502,
+      avgPlacement: 4.35,
+      winRate: 0.124,
+      top3Rate: 0.385
+    },
+    william: {
+      games: 4436,
+      avgPlacement: 4.24,
+      winRate: 0.154,
+      top3Rate: 0.401
+    },
+    nathapon: {
+      games: 4133,
+      avgPlacement: 4.13,
+      winRate: 0.159,
+      top3Rate: 0.43
+    },
+    bernice: {
+      games: 4095,
+      avgPlacement: 4.33,
+      winRate: 0.14,
+      top3Rate: 0.396
+    },
+    nadine: {
+      games: 4056,
+      avgPlacement: 4.17,
+      winRate: 0.145,
+      top3Rate: 0.426
+    },
+    chloe: {
+      games: 3999,
+      avgPlacement: 4.13,
+      winRate: 0.154,
+      top3Rate: 0.439
+    },
+    irem: {
+      games: 3960,
       avgPlacement: 4.19,
+      winRate: 0.138,
+      top3Rate: 0.414
+    },
+    eva: {
+      games: 3931,
+      avgPlacement: 4.15,
+      winRate: 0.156,
+      top3Rate: 0.424
+    },
+    arda: {
+      games: 3756,
+      avgPlacement: 4.18,
+      winRate: 0.133,
+      top3Rate: 0.424
+    },
+    ian: {
+      games: 3648,
+      avgPlacement: 4.17,
       winRate: 0.14,
       top3Rate: 0.418
     },
-    johann: {
-      games: 661,
+    celine: {
+      games: 3526,
+      avgPlacement: 4.18,
+      winRate: 0.151,
+      top3Rate: 0.417
+    },
+    silvia: {
+      games: 3475,
+      avgPlacement: 4.13,
+      winRate: 0.14,
+      top3Rate: 0.421
+    },
+    elena: {
+      games: 3465,
+      avgPlacement: 4.19,
+      winRate: 0.132,
+      top3Rate: 0.42
+    },
+    echion: {
+      games: 3421,
+      avgPlacement: 4.26,
+      winRate: 0.144,
+      top3Rate: 0.396
+    },
+    fiora: {
+      games: 3245,
+      avgPlacement: 4.25,
+      winRate: 0.121,
+      top3Rate: 0.415
+    },
+    hart: {
+      games: 3204,
+      avgPlacement: 4.33,
+      winRate: 0.143,
+      top3Rate: 0.392
+    },
+    hyejin: {
+      games: 3166,
+      avgPlacement: 4.15,
+      winRate: 0.148,
+      top3Rate: 0.423
+    },
+    sho: {
+      games: 3141,
+      avgPlacement: 4.1,
+      winRate: 0.145,
+      top3Rate: 0.437
+    },
+    coreline: {
+      games: 3136,
+      avgPlacement: 4.4,
+      winRate: 0.12,
+      top3Rate: 0.379
+    },
+    leni: {
+      games: 3038,
+      avgPlacement: 4.35,
+      winRate: 0.129,
+      top3Rate: 0.381
+    },
+    adina: {
+      games: 3030,
       avgPlacement: 4.12,
-      winRate: 0.198,
-      top3Rate: 0.424
+      winRate: 0.153,
+      top3Rate: 0.427
+    },
+    adela: {
+      games: 2795,
+      avgPlacement: 4.22,
+      winRate: 0.142,
+      top3Rate: 0.409
+    },
+    theodore: {
+      games: 2711,
+      avgPlacement: 4.4,
+      winRate: 0.138,
+      top3Rate: 0.378
+    },
+    tazia: {
+      games: 2434,
+      avgPlacement: 4.21,
+      winRate: 0.16,
+      top3Rate: 0.432
+    },
+    zahir: {
+      games: 2388,
+      avgPlacement: 4,
+      winRate: 0.197,
+      top3Rate: 0.446
+    },
+    jenny: {
+      games: 2292,
+      avgPlacement: 4.18,
+      winRate: 0.162,
+      top3Rate: 0.413
+    },
+    mai: {
+      games: 2207,
+      avgPlacement: 4.21,
+      winRate: 0.158,
+      top3Rate: 0.41
+    },
+    charlotte: {
+      games: 1800,
+      avgPlacement: 4.47,
+      winRate: 0.157,
+      top3Rate: 0.352
+    },
+    martina: {
+      games: 1640,
+      avgPlacement: 4.26,
+      winRate: 0.143,
+      top3Rate: 0.421
+    },
+    priya: {
+      games: 1303,
+      avgPlacement: 4.18,
+      winRate: 0.147,
+      top3Rate: 0.422
+    },
+    johann: {
+      games: 604,
+      avgPlacement: 4.17,
+      winRate: 0.195,
+      top3Rate: 0.404
     }
   },
   diamond_plus: {
     debi_marlene: {
-      games: 14177,
-      avgPlacement: 4.32,
-      winRate: 0.12,
-      top3Rate: 0.387
+      games: 13900,
+      avgPlacement: 4.31,
+      winRate: 0.123,
+      top3Rate: 0.388
     },
     estelle: {
-      games: 10702,
+      games: 10180,
       avgPlacement: 4.22,
       winRate: 0.138,
-      top3Rate: 0.41
-    },
-    meissa: {
-      games: 10472,
-      avgPlacement: 4.36,
-      winRate: 0.115,
-      top3Rate: 0.382
+      top3Rate: 0.411
     },
     katja: {
-      games: 10249,
-      avgPlacement: 4.31,
+      games: 10150,
+      avgPlacement: 4.3,
       winRate: 0.134,
-      top3Rate: 0.392
+      top3Rate: 0.393
     },
-    aya: {
-      games: 9287,
-      avgPlacement: 4.21,
-      winRate: 0.139,
-      top3Rate: 0.41
+    meissa: {
+      games: 9611,
+      avgPlacement: 4.36,
+      winRate: 0.116,
+      top3Rate: 0.38
     },
     craver: {
-      games: 8959,
-      avgPlacement: 4.3,
-      winRate: 0.115,
-      top3Rate: 0.398
+      games: 9158,
+      avgPlacement: 4.29,
+      winRate: 0.117,
+      top3Rate: 0.399
+    },
+    aya: {
+      games: 9013,
+      avgPlacement: 4.18,
+      winRate: 0.142,
+      top3Rate: 0.415
     },
     yuki: {
-      games: 8870,
+      games: 8627,
       avgPlacement: 4.25,
-      winRate: 0.125,
-      top3Rate: 0.409
+      winRate: 0.124,
+      top3Rate: 0.41
     },
     shoichi: {
-      games: 8068,
-      avgPlacement: 4.46,
+      games: 8128,
+      avgPlacement: 4.47,
       winRate: 0.118,
-      top3Rate: 0.364
+      top3Rate: 0.362
     },
     lucia: {
-      games: 8038,
-      avgPlacement: 4.32,
-      winRate: 0.127,
+      games: 7974,
+      avgPlacement: 4.34,
+      winRate: 0.124,
       top3Rate: 0.388
     },
     blair: {
-      games: 7858,
-      avgPlacement: 4.43,
+      games: 7333,
+      avgPlacement: 4.42,
       winRate: 0.114,
-      top3Rate: 0.364
+      top3Rate: 0.365
     },
     rio: {
-      games: 7368,
+      games: 7322,
       avgPlacement: 4.29,
-      winRate: 0.146,
-      top3Rate: 0.393
+      winRate: 0.143,
+      top3Rate: 0.395
     },
     hisui: {
-      games: 7304,
-      avgPlacement: 4.47,
-      winRate: 0.125,
-      top3Rate: 0.36
+      games: 7286,
+      avgPlacement: 4.46,
+      winRate: 0.126,
+      top3Rate: 0.361
     },
     luke: {
-      games: 6883,
-      avgPlacement: 4.35,
-      winRate: 0.127,
-      top3Rate: 0.38
-    },
-    fenrir: {
-      games: 6514,
-      avgPlacement: 4.42,
-      winRate: 0.113,
-      top3Rate: 0.366
-    },
-    jackie: {
-      games: 6494,
-      avgPlacement: 4.37,
-      winRate: 0.115,
-      top3Rate: 0.379
+      games: 6756,
+      avgPlacement: 4.34,
+      winRate: 0.13,
+      top3Rate: 0.381
     },
     haze: {
-      games: 6423,
-      avgPlacement: 4.2,
-      winRate: 0.147,
-      top3Rate: 0.412
+      games: 6306,
+      avgPlacement: 4.21,
+      winRate: 0.144,
+      top3Rate: 0.41
+    },
+    jackie: {
+      games: 6269,
+      avgPlacement: 4.38,
+      winRate: 0.116,
+      top3Rate: 0.379
     },
     magnus: {
-      games: 6335,
-      avgPlacement: 4.34,
-      winRate: 0.127,
-      top3Rate: 0.387
+      games: 6216,
+      avgPlacement: 4.36,
+      winRate: 0.125,
+      top3Rate: 0.382
+    },
+    fenrir: {
+      games: 6187,
+      avgPlacement: 4.43,
+      winRate: 0.11,
+      top3Rate: 0.363
     },
     aiden: {
-      games: 6147,
-      avgPlacement: 4.32,
-      winRate: 0.13,
-      top3Rate: 0.392
+      games: 6157,
+      avgPlacement: 4.3,
+      winRate: 0.128,
+      top3Rate: 0.394
     },
     abigail: {
-      games: 6000,
+      games: 5837,
       avgPlacement: 4.38,
-      winRate: 0.126,
+      winRate: 0.13,
       top3Rate: 0.381
     },
     darko: {
-      games: 5860,
-      avgPlacement: 4.33,
-      winRate: 0.133,
-      top3Rate: 0.395
+      games: 5761,
+      avgPlacement: 4.35,
+      winRate: 0.127,
+      top3Rate: 0.388
     },
     yumin: {
-      games: 5777,
-      avgPlacement: 4.26,
-      winRate: 0.14,
-      top3Rate: 0.405
-    },
-    isol: {
-      games: 5767,
-      avgPlacement: 4.23,
-      winRate: 0.146,
-      top3Rate: 0.407
-    },
-    nicky: {
-      games: 5601,
-      avgPlacement: 4.36,
-      winRate: 0.123,
-      top3Rate: 0.387
-    },
-    rozzi: {
-      games: 5512,
-      avgPlacement: 4.19,
-      winRate: 0.143,
-      top3Rate: 0.415
-    },
-    hyunwoo: {
-      games: 5115,
-      avgPlacement: 4.34,
-      winRate: 0.128,
-      top3Rate: 0.393
-    },
-    kenneth: {
-      games: 5029,
-      avgPlacement: 4.29,
-      winRate: 0.141,
-      top3Rate: 0.394
-    },
-    bihyung: {
-      games: 4884,
-      avgPlacement: 4.25,
-      winRate: 0.132,
-      top3Rate: 0.411
-    },
-    sissela: {
-      games: 4764,
+      games: 5646,
       avgPlacement: 4.24,
-      winRate: 0.137,
-      top3Rate: 0.402
-    },
-    yan: {
-      games: 4658,
-      avgPlacement: 4.31,
-      winRate: 0.132,
-      top3Rate: 0.396
-    },
-    isaac: {
-      games: 4600,
-      avgPlacement: 4.34,
-      winRate: 0.126,
-      top3Rate: 0.38
-    },
-    shirin: {
-      games: 4567,
-      avgPlacement: 4.38,
-      winRate: 0.112,
-      top3Rate: 0.379
-    },
-    li_dailin: {
-      games: 4496,
-      avgPlacement: 4.19,
-      winRate: 0.133,
-      top3Rate: 0.413
-    },
-    cathy: {
-      games: 4483,
-      avgPlacement: 4.24,
-      winRate: 0.128,
-      top3Rate: 0.407
-    },
-    leon: {
-      games: 4472,
-      avgPlacement: 4.21,
-      winRate: 0.138,
-      top3Rate: 0.414
-    },
-    istvan: {
-      games: 4168,
-      avgPlacement: 4.34,
-      winRate: 0.115,
-      top3Rate: 0.387
-    },
-    karla: {
-      games: 4088,
-      avgPlacement: 4.22,
-      winRate: 0.133,
-      top3Rate: 0.407
-    },
-    daniel: {
-      games: 4024,
-      avgPlacement: 4.18,
-      winRate: 0.119,
-      top3Rate: 0.422
-    },
-    felix: {
-      games: 4014,
-      avgPlacement: 4.18,
-      winRate: 0.149,
-      top3Rate: 0.418
-    },
-    seres: {
-      games: 3969,
-      avgPlacement: 4.21,
-      winRate: 0.148,
-      top3Rate: 0.403
-    },
-    nia: {
-      games: 3932,
-      avgPlacement: 4.23,
-      winRate: 0.149,
-      top3Rate: 0.405
-    },
-    garnet: {
-      games: 3920,
-      avgPlacement: 4.19,
-      winRate: 0.131,
-      top3Rate: 0.414
-    },
-    lenore: {
-      games: 3750,
-      avgPlacement: 4.23,
-      winRate: 0.138,
-      top3Rate: 0.413
-    },
-    alex: {
-      games: 3563,
-      avgPlacement: 4.14,
-      winRate: 0.123,
-      top3Rate: 0.431
-    },
-    vanya: {
-      games: 3563,
-      avgPlacement: 4.2,
-      winRate: 0.149,
-      top3Rate: 0.414
-    },
-    piolo: {
-      games: 3464,
-      avgPlacement: 4.21,
-      winRate: 0.125,
-      top3Rate: 0.407
-    },
-    lenox: {
-      games: 3440,
-      avgPlacement: 4.29,
-      winRate: 0.135,
-      top3Rate: 0.397
-    },
-    barbara: {
-      games: 3322,
-      avgPlacement: 4.19,
-      winRate: 0.153,
-      top3Rate: 0.424
-    },
-    henry: {
-      games: 3287,
-      avgPlacement: 4.23,
-      winRate: 0.134,
+      winRate: 0.145,
       top3Rate: 0.41
     },
-    markus: {
-      games: 3248,
-      avgPlacement: 4.3,
-      winRate: 0.139,
-      top3Rate: 0.397
-    },
-    tsubame: {
-      games: 3212,
-      avgPlacement: 4.24,
-      winRate: 0.132,
-      top3Rate: 0.409
-    },
-    emma: {
-      games: 3211,
-      avgPlacement: 4.16,
-      winRate: 0.154,
-      top3Rate: 0.43
-    },
-    william: {
-      games: 3127,
+    isol: {
+      games: 5561,
       avgPlacement: 4.21,
-      winRate: 0.156,
-      top3Rate: 0.404
-    },
-    eleven: {
-      games: 3095,
-      avgPlacement: 4.21,
-      winRate: 0.148,
-      top3Rate: 0.419
-    },
-    mirka: {
-      games: 3002,
-      avgPlacement: 4.17,
-      winRate: 0.154,
+      winRate: 0.149,
       top3Rate: 0.411
     },
-    justina: {
-      games: 2962,
-      avgPlacement: 4.36,
-      winRate: 0.123,
+    nicky: {
+      games: 5547,
+      avgPlacement: 4.37,
+      winRate: 0.121,
+      top3Rate: 0.381
+    },
+    rozzi: {
+      games: 5491,
+      avgPlacement: 4.19,
+      winRate: 0.144,
+      top3Rate: 0.413
+    },
+    hyunwoo: {
+      games: 5081,
+      avgPlacement: 4.37,
+      winRate: 0.126,
       top3Rate: 0.385
     },
-    camilo: {
-      games: 2951,
-      avgPlacement: 4.35,
-      winRate: 0.149,
-      top3Rate: 0.391
+    kenneth: {
+      games: 4937,
+      avgPlacement: 4.32,
+      winRate: 0.133,
+      top3Rate: 0.386
     },
-    adriana: {
-      games: 2935,
-      avgPlacement: 4.08,
-      winRate: 0.146,
-      top3Rate: 0.441
-    },
-    chiara: {
-      games: 2888,
-      avgPlacement: 4.41,
+    sissela: {
+      games: 4913,
+      avgPlacement: 4.25,
       winRate: 0.134,
-      top3Rate: 0.369
+      top3Rate: 0.4
     },
-    sua: {
-      games: 2821,
-      avgPlacement: 4.3,
-      winRate: 0.135,
-      top3Rate: 0.394
+    bihyung: {
+      games: 4675,
+      avgPlacement: 4.24,
+      winRate: 0.134,
+      top3Rate: 0.413
     },
-    bianca: {
-      games: 2789,
-      avgPlacement: 4.29,
-      winRate: 0.12,
-      top3Rate: 0.389
-    },
-    tia: {
-      games: 2749,
-      avgPlacement: 4.17,
-      winRate: 0.129,
-      top3Rate: 0.422
-    },
-    laura: {
-      games: 2722,
-      avgPlacement: 4.2,
-      winRate: 0.135,
-      top3Rate: 0.424
-    },
-    bernice: {
-      games: 2662,
+    yan: {
+      games: 4557,
       avgPlacement: 4.33,
-      winRate: 0.136,
+      winRate: 0.128,
       top3Rate: 0.393
     },
-    nadine: {
-      games: 2658,
+    isaac: {
+      games: 4419,
+      avgPlacement: 4.33,
+      winRate: 0.126,
+      top3Rate: 0.388
+    },
+    leon: {
+      games: 4410,
+      avgPlacement: 4.2,
+      winRate: 0.139,
+      top3Rate: 0.413
+    },
+    karla: {
+      games: 4379,
+      avgPlacement: 4.22,
+      winRate: 0.133,
+      top3Rate: 0.406
+    },
+    li_dailin: {
+      games: 4366,
       avgPlacement: 4.19,
+      winRate: 0.13,
+      top3Rate: 0.412
+    },
+    shirin: {
+      games: 4343,
+      avgPlacement: 4.39,
+      winRate: 0.116,
+      top3Rate: 0.376
+    },
+    cathy: {
+      games: 4286,
+      avgPlacement: 4.28,
+      winRate: 0.126,
+      top3Rate: 0.395
+    },
+    istvan: {
+      games: 4084,
+      avgPlacement: 4.36,
+      winRate: 0.108,
+      top3Rate: 0.381
+    },
+    seres: {
+      games: 3988,
+      avgPlacement: 4.21,
+      winRate: 0.148,
+      top3Rate: 0.407
+    },
+    nia: {
+      games: 3935,
+      avgPlacement: 4.25,
+      winRate: 0.144,
+      top3Rate: 0.402
+    },
+    daniel: {
+      games: 3919,
+      avgPlacement: 4.17,
+      winRate: 0.116,
+      top3Rate: 0.427
+    },
+    felix: {
+      games: 3869,
+      avgPlacement: 4.19,
+      winRate: 0.151,
+      top3Rate: 0.415
+    },
+    garnet: {
+      games: 3806,
+      avgPlacement: 4.14,
+      winRate: 0.135,
+      top3Rate: 0.425
+    },
+    lenore: {
+      games: 3592,
+      avgPlacement: 4.25,
+      winRate: 0.139,
+      top3Rate: 0.407
+    },
+    vanya: {
+      games: 3457,
+      avgPlacement: 4.18,
+      winRate: 0.151,
+      top3Rate: 0.421
+    },
+    alex: {
+      games: 3428,
+      avgPlacement: 4.1,
+      winRate: 0.132,
+      top3Rate: 0.442
+    },
+    piolo: {
+      games: 3373,
+      avgPlacement: 4.19,
+      winRate: 0.126,
+      top3Rate: 0.414
+    },
+    lenox: {
+      games: 3330,
+      avgPlacement: 4.23,
+      winRate: 0.138,
+      top3Rate: 0.411
+    },
+    barbara: {
+      games: 3260,
+      avgPlacement: 4.2,
+      winRate: 0.152,
+      top3Rate: 0.421
+    },
+    markus: {
+      games: 3250,
+      avgPlacement: 4.28,
+      winRate: 0.138,
+      top3Rate: 0.4
+    },
+    henry: {
+      games: 3221,
+      avgPlacement: 4.19,
+      winRate: 0.138,
+      top3Rate: 0.415
+    },
+    tsubame: {
+      games: 3159,
+      avgPlacement: 4.24,
+      winRate: 0.132,
+      top3Rate: 0.407
+    },
+    william: {
+      games: 3102,
+      avgPlacement: 4.22,
+      winRate: 0.152,
+      top3Rate: 0.402
+    },
+    emma: {
+      games: 3097,
+      avgPlacement: 4.17,
+      winRate: 0.152,
+      top3Rate: 0.426
+    },
+    eleven: {
+      games: 3039,
+      avgPlacement: 4.22,
+      winRate: 0.148,
+      top3Rate: 0.416
+    },
+    mirka: {
+      games: 2935,
+      avgPlacement: 4.16,
+      winRate: 0.156,
+      top3Rate: 0.409
+    },
+    camilo: {
+      games: 2916,
+      avgPlacement: 4.33,
+      winRate: 0.15,
+      top3Rate: 0.393
+    },
+    justina: {
+      games: 2882,
+      avgPlacement: 4.37,
+      winRate: 0.122,
+      top3Rate: 0.383
+    },
+    adriana: {
+      games: 2879,
+      avgPlacement: 4.11,
       winRate: 0.141,
-      top3Rate: 0.429
+      top3Rate: 0.437
+    },
+    chiara: {
+      games: 2824,
+      avgPlacement: 4.41,
+      winRate: 0.135,
+      top3Rate: 0.371
+    },
+    laura: {
+      games: 2786,
+      avgPlacement: 4.29,
+      winRate: 0.123,
+      top3Rate: 0.403
+    },
+    bianca: {
+      games: 2737,
+      avgPlacement: 4.33,
+      winRate: 0.115,
+      top3Rate: 0.384
+    },
+    sua: {
+      games: 2673,
+      avgPlacement: 4.31,
+      winRate: 0.13,
+      top3Rate: 0.399
+    },
+    tia: {
+      games: 2661,
+      avgPlacement: 4.15,
+      winRate: 0.134,
+      top3Rate: 0.431
+    },
+    bernice: {
+      games: 2556,
+      avgPlacement: 4.31,
+      winRate: 0.14,
+      top3Rate: 0.398
     },
     alonso: {
-      games: 2584,
-      avgPlacement: 4.42,
-      winRate: 0.128,
-      top3Rate: 0.375
+      games: 2524,
+      avgPlacement: 4.44,
+      winRate: 0.126,
+      top3Rate: 0.369
+    },
+    nadine: {
+      games: 2516,
+      avgPlacement: 4.15,
+      winRate: 0.149,
+      top3Rate: 0.435
     },
     chloe: {
-      games: 2559,
-      avgPlacement: 4.13,
-      winRate: 0.154,
+      games: 2435,
+      avgPlacement: 4.15,
+      winRate: 0.153,
       top3Rate: 0.434
     },
     nathapon: {
-      games: 2459,
-      avgPlacement: 4.16,
+      games: 2433,
+      avgPlacement: 4.2,
       winRate: 0.145,
-      top3Rate: 0.42
-    },
-    arda: {
-      games: 2365,
-      avgPlacement: 4.25,
-      winRate: 0.125,
-      top3Rate: 0.408
-    },
-    irem: {
-      games: 2364,
-      avgPlacement: 4.13,
-      winRate: 0.148,
-      top3Rate: 0.429
+      top3Rate: 0.414
     },
     echion: {
-      games: 2326,
-      avgPlacement: 4.23,
-      winRate: 0.145,
-      top3Rate: 0.405
+      games: 2281,
+      avgPlacement: 4.26,
+      winRate: 0.142,
+      top3Rate: 0.399
     },
-    silvia: {
-      games: 2277,
-      avgPlacement: 4.09,
-      winRate: 0.148,
-      top3Rate: 0.437
+    irem: {
+      games: 2264,
+      avgPlacement: 4.13,
+      winRate: 0.149,
+      top3Rate: 0.431
     },
     eva: {
-      games: 2258,
-      avgPlacement: 4.06,
-      winRate: 0.167,
-      top3Rate: 0.438
+      games: 2227,
+      avgPlacement: 4.08,
+      winRate: 0.165,
+      top3Rate: 0.435
     },
-    ian: {
-      games: 2228,
-      avgPlacement: 4.14,
-      winRate: 0.144,
-      top3Rate: 0.425
-    },
-    fiora: {
-      games: 2221,
-      avgPlacement: 4.28,
-      winRate: 0.118,
-      top3Rate: 0.407
-    },
-    hart: {
-      games: 2128,
-      avgPlacement: 4.36,
-      winRate: 0.139,
-      top3Rate: 0.386
-    },
-    celine: {
-      games: 2125,
-      avgPlacement: 4.18,
-      winRate: 0.155,
-      top3Rate: 0.416
-    },
-    elena: {
-      games: 2088,
+    silvia: {
+      games: 2223,
       avgPlacement: 4.13,
-      winRate: 0.133,
-      top3Rate: 0.429
-    },
-    hyejin: {
-      games: 2014,
-      avgPlacement: 4.15,
-      winRate: 0.148,
+      winRate: 0.137,
       top3Rate: 0.421
     },
-    adela: {
-      games: 1925,
-      avgPlacement: 4.25,
+    arda: {
+      games: 2196,
+      avgPlacement: 4.22,
+      winRate: 0.123,
+      top3Rate: 0.413
+    },
+    ian: {
+      games: 2188,
+      avgPlacement: 4.18,
       winRate: 0.142,
-      top3Rate: 0.409
+      top3Rate: 0.421
+    },
+    celine: {
+      games: 2134,
+      avgPlacement: 4.19,
+      winRate: 0.149,
+      top3Rate: 0.413
+    },
+    hart: {
+      games: 2105,
+      avgPlacement: 4.3,
+      winRate: 0.144,
+      top3Rate: 0.395
+    },
+    fiora: {
+      games: 2084,
+      avgPlacement: 4.29,
+      winRate: 0.116,
+      top3Rate: 0.408
+    },
+    elena: {
+      games: 2019,
+      avgPlacement: 4.1,
+      winRate: 0.133,
+      top3Rate: 0.439
+    },
+    hyejin: {
+      games: 1973,
+      avgPlacement: 4.14,
+      winRate: 0.148,
+      top3Rate: 0.422
     },
     sho: {
-      games: 1899,
-      avgPlacement: 4.11,
+      games: 1927,
+      avgPlacement: 4.12,
+      winRate: 0.136,
+      top3Rate: 0.428
+    },
+    adela: {
+      games: 1884,
+      avgPlacement: 4.24,
       winRate: 0.141,
-      top3Rate: 0.426
-    },
-    coreline: {
-      games: 1893,
-      avgPlacement: 4.47,
-      winRate: 0.118,
-      top3Rate: 0.363
-    },
-    theodore: {
-      games: 1835,
-      avgPlacement: 4.38,
-      winRate: 0.134,
-      top3Rate: 0.377
+      top3Rate: 0.411
     },
     adina: {
-      games: 1826,
-      avgPlacement: 4.16,
-      winRate: 0.141,
-      top3Rate: 0.423
+      games: 1844,
+      avgPlacement: 4.17,
+      winRate: 0.14,
+      top3Rate: 0.418
     },
     leni: {
-      games: 1786,
-      avgPlacement: 4.37,
-      winRate: 0.12,
+      games: 1756,
+      avgPlacement: 4.38,
+      winRate: 0.124,
+      top3Rate: 0.374
+    },
+    coreline: {
+      games: 1748,
+      avgPlacement: 4.39,
+      winRate: 0.126,
       top3Rate: 0.376
     },
     tazia: {
-      games: 1747,
-      avgPlacement: 4.27,
-      winRate: 0.153,
-      top3Rate: 0.418
+      games: 1680,
+      avgPlacement: 4.26,
+      winRate: 0.157,
+      top3Rate: 0.42
+    },
+    theodore: {
+      games: 1672,
+      avgPlacement: 4.33,
+      winRate: 0.147,
+      top3Rate: 0.388
     },
     zahir: {
-      games: 1580,
-      avgPlacement: 4.01,
-      winRate: 0.206,
-      top3Rate: 0.443
+      games: 1609,
+      avgPlacement: 4.02,
+      winRate: 0.197,
+      top3Rate: 0.446
     },
     jenny: {
-      games: 1512,
-      avgPlacement: 4.17,
-      winRate: 0.165,
-      top3Rate: 0.421
-    },
-    mai: {
-      games: 1368,
-      avgPlacement: 4.16,
-      winRate: 0.168,
+      games: 1500,
+      avgPlacement: 4.2,
+      winRate: 0.162,
       top3Rate: 0.412
     },
+    mai: {
+      games: 1325,
+      avgPlacement: 4.16,
+      winRate: 0.168,
+      top3Rate: 0.419
+    },
     martina: {
-      games: 1159,
-      avgPlacement: 4.34,
-      winRate: 0.135,
-      top3Rate: 0.39
+      games: 1105,
+      avgPlacement: 4.27,
+      winRate: 0.142,
+      top3Rate: 0.415
     },
     charlotte: {
-      games: 1040,
-      avgPlacement: 4.52,
-      winRate: 0.149,
-      top3Rate: 0.346
+      games: 964,
+      avgPlacement: 4.49,
+      winRate: 0.152,
+      top3Rate: 0.352
     },
     priya: {
-      games: 813,
-      avgPlacement: 4.22,
-      winRate: 0.138,
-      top3Rate: 0.407
+      games: 795,
+      avgPlacement: 4.23,
+      winRate: 0.146,
+      top3Rate: 0.404
     },
     johann: {
-      games: 412,
-      avgPlacement: 4.24,
-      winRate: 0.17,
-      top3Rate: 0.413
+      games: 370,
+      avgPlacement: 4.22,
+      winRate: 0.176,
+      top3Rate: 0.403
     }
   },
   mithril_plus: {
     debi_marlene: {
-      games: 2395,
-      avgPlacement: 4.27,
-      winRate: 0.125,
-      top3Rate: 0.398
+      games: 2421,
+      avgPlacement: 4.32,
+      winRate: 0.121,
+      top3Rate: 0.388
     },
     craver: {
-      games: 1937,
-      avgPlacement: 4.39,
-      winRate: 0.113,
-      top3Rate: 0.382
-    },
-    blair: {
-      games: 1637,
-      avgPlacement: 4.38,
-      winRate: 0.123,
-      top3Rate: 0.37
-    },
-    estelle: {
-      games: 1633,
-      avgPlacement: 4.21,
-      winRate: 0.129,
-      top3Rate: 0.414
-    },
-    shoichi: {
-      games: 1411,
-      avgPlacement: 4.45,
-      winRate: 0.124,
-      top3Rate: 0.373
-    },
-    lucia: {
-      games: 1349,
-      avgPlacement: 4.32,
-      winRate: 0.132,
-      top3Rate: 0.385
-    },
-    kenneth: {
-      games: 1284,
-      avgPlacement: 4.21,
-      winRate: 0.141,
-      top3Rate: 0.397
-    },
-    yuki: {
-      games: 1246,
+      games: 2044,
       avgPlacement: 4.36,
-      winRate: 0.112,
-      top3Rate: 0.388
-    },
-    meissa: {
-      games: 1244,
-      avgPlacement: 4.4,
-      winRate: 0.117,
-      top3Rate: 0.375
-    },
-    fenrir: {
-      games: 1167,
-      avgPlacement: 4.48,
-      winRate: 0.099,
-      top3Rate: 0.343
-    },
-    yan: {
-      games: 1157,
-      avgPlacement: 4.33,
-      winRate: 0.141,
-      top3Rate: 0.398
-    },
-    jackie: {
-      games: 1154,
-      avgPlacement: 4.36,
-      winRate: 0.127,
-      top3Rate: 0.374
-    },
-    rio: {
-      games: 1128,
-      avgPlacement: 4.19,
-      winRate: 0.157,
-      top3Rate: 0.426
-    },
-    felix: {
-      games: 1107,
-      avgPlacement: 4.32,
-      winRate: 0.136,
-      top3Rate: 0.395
-    },
-    luke: {
-      games: 1105,
-      avgPlacement: 4.38,
-      winRate: 0.125,
-      top3Rate: 0.387
-    },
-    rozzi: {
-      games: 1101,
-      avgPlacement: 4.09,
-      winRate: 0.153,
-      top3Rate: 0.43
-    },
-    aiden: {
-      games: 1095,
-      avgPlacement: 4.33,
-      winRate: 0.133,
-      top3Rate: 0.402
-    },
-    isaac: {
-      games: 1057,
-      avgPlacement: 4.52,
-      winRate: 0.1,
-      top3Rate: 0.341
-    },
-    haze: {
-      games: 1042,
-      avgPlacement: 4.26,
-      winRate: 0.15,
-      top3Rate: 0.417
-    },
-    katja: {
-      games: 1039,
-      avgPlacement: 4.31,
-      winRate: 0.123,
-      top3Rate: 0.402
-    },
-    aya: {
-      games: 1021,
-      avgPlacement: 4.37,
       winRate: 0.115,
-      top3Rate: 0.373
-    },
-    magnus: {
-      games: 990,
-      avgPlacement: 4.35,
-      winRate: 0.106,
-      top3Rate: 0.382
-    },
-    hyunwoo: {
-      games: 985,
-      avgPlacement: 4.34,
-      winRate: 0.132,
-      top3Rate: 0.396
-    },
-    daniel: {
-      games: 918,
-      avgPlacement: 4.37,
-      winRate: 0.098,
-      top3Rate: 0.388
-    },
-    isol: {
-      games: 908,
-      avgPlacement: 4.21,
-      winRate: 0.141,
-      top3Rate: 0.425
-    },
-    li_dailin: {
-      games: 880,
-      avgPlacement: 4.19,
-      winRate: 0.131,
-      top3Rate: 0.411
-    },
-    hisui: {
-      games: 876,
-      avgPlacement: 4.46,
-      winRate: 0.135,
-      top3Rate: 0.365
-    },
-    karla: {
-      games: 814,
-      avgPlacement: 4.16,
-      winRate: 0.15,
-      top3Rate: 0.426
-    },
-    yumin: {
-      games: 786,
-      avgPlacement: 4.29,
-      winRate: 0.137,
-      top3Rate: 0.399
-    },
-    william: {
-      games: 785,
-      avgPlacement: 4.13,
-      winRate: 0.163,
-      top3Rate: 0.431
-    },
-    lenox: {
-      games: 785,
-      avgPlacement: 4.31,
-      winRate: 0.121,
-      top3Rate: 0.411
-    },
-    piolo: {
-      games: 742,
-      avgPlacement: 4.3,
-      winRate: 0.108,
-      top3Rate: 0.389
-    },
-    emma: {
-      games: 737,
-      avgPlacement: 4.14,
-      winRate: 0.161,
-      top3Rate: 0.429
-    },
-    alex: {
-      games: 725,
-      avgPlacement: 4.12,
-      winRate: 0.132,
-      top3Rate: 0.44
-    },
-    leon: {
-      games: 721,
-      avgPlacement: 4.32,
-      winRate: 0.118,
-      top3Rate: 0.398
-    },
-    darko: {
-      games: 709,
-      avgPlacement: 4.38,
-      winRate: 0.131,
       top3Rate: 0.386
     },
+    blair: {
+      games: 1618,
+      avgPlacement: 4.33,
+      winRate: 0.127,
+      top3Rate: 0.375
+    },
+    estelle: {
+      games: 1579,
+      avgPlacement: 4.23,
+      winRate: 0.132,
+      top3Rate: 0.403
+    },
+    lucia: {
+      games: 1415,
+      avgPlacement: 4.33,
+      winRate: 0.129,
+      top3Rate: 0.389
+    },
+    shoichi: {
+      games: 1405,
+      avgPlacement: 4.45,
+      winRate: 0.123,
+      top3Rate: 0.374
+    },
+    kenneth: {
+      games: 1260,
+      avgPlacement: 4.28,
+      winRate: 0.14,
+      top3Rate: 0.385
+    },
+    yuki: {
+      games: 1221,
+      avgPlacement: 4.39,
+      winRate: 0.11,
+      top3Rate: 0.378
+    },
+    fenrir: {
+      games: 1182,
+      avgPlacement: 4.46,
+      winRate: 0.101,
+      top3Rate: 0.352
+    },
+    yan: {
+      games: 1180,
+      avgPlacement: 4.29,
+      winRate: 0.138,
+      top3Rate: 0.409
+    },
+    luke: {
+      games: 1161,
+      avgPlacement: 4.34,
+      winRate: 0.134,
+      top3Rate: 0.394
+    },
+    rio: {
+      games: 1160,
+      avgPlacement: 4.26,
+      winRate: 0.15,
+      top3Rate: 0.416
+    },
+    rozzi: {
+      games: 1141,
+      avgPlacement: 4.1,
+      winRate: 0.151,
+      top3Rate: 0.427
+    },
+    meissa: {
+      games: 1130,
+      avgPlacement: 4.39,
+      winRate: 0.112,
+      top3Rate: 0.365
+    },
+    jackie: {
+      games: 1106,
+      avgPlacement: 4.38,
+      winRate: 0.128,
+      top3Rate: 0.372
+    },
+    felix: {
+      games: 1085,
+      avgPlacement: 4.3,
+      winRate: 0.135,
+      top3Rate: 0.394
+    },
+    aiden: {
+      games: 1077,
+      avgPlacement: 4.32,
+      winRate: 0.134,
+      top3Rate: 0.396
+    },
+    katja: {
+      games: 1074,
+      avgPlacement: 4.33,
+      winRate: 0.115,
+      top3Rate: 0.393
+    },
+    haze: {
+      games: 1068,
+      avgPlacement: 4.21,
+      winRate: 0.153,
+      top3Rate: 0.424
+    },
+    aya: {
+      games: 1028,
+      avgPlacement: 4.26,
+      winRate: 0.131,
+      top3Rate: 0.395
+    },
+    isaac: {
+      games: 1015,
+      avgPlacement: 4.51,
+      winRate: 0.1,
+      top3Rate: 0.346
+    },
+    magnus: {
+      games: 1011,
+      avgPlacement: 4.38,
+      winRate: 0.106,
+      top3Rate: 0.374
+    },
+    hyunwoo: {
+      games: 942,
+      avgPlacement: 4.4,
+      winRate: 0.121,
+      top3Rate: 0.379
+    },
+    karla: {
+      games: 899,
+      avgPlacement: 4.12,
+      winRate: 0.148,
+      top3Rate: 0.432
+    },
+    hisui: {
+      games: 896,
+      avgPlacement: 4.36,
+      winRate: 0.141,
+      top3Rate: 0.375
+    },
+    isol: {
+      games: 876,
+      avgPlacement: 4.21,
+      winRate: 0.147,
+      top3Rate: 0.42
+    },
+    daniel: {
+      games: 846,
+      avgPlacement: 4.36,
+      winRate: 0.089,
+      top3Rate: 0.398
+    },
+    william: {
+      games: 832,
+      avgPlacement: 4.15,
+      winRate: 0.157,
+      top3Rate: 0.425
+    },
     sissela: {
+      games: 825,
+      avgPlacement: 4.23,
+      winRate: 0.137,
+      top3Rate: 0.401
+    },
+    li_dailin: {
+      games: 824,
+      avgPlacement: 4.19,
+      winRate: 0.129,
+      top3Rate: 0.403
+    },
+    yumin: {
+      games: 792,
+      avgPlacement: 4.32,
+      winRate: 0.133,
+      top3Rate: 0.393
+    },
+    lenox: {
+      games: 791,
+      avgPlacement: 4.29,
+      winRate: 0.124,
+      top3Rate: 0.413
+    },
+    emma: {
+      games: 751,
+      avgPlacement: 4.15,
+      winRate: 0.148,
+      top3Rate: 0.435
+    },
+    darko: {
+      games: 749,
+      avgPlacement: 4.42,
+      winRate: 0.128,
+      top3Rate: 0.364
+    },
+    piolo: {
+      games: 724,
+      avgPlacement: 4.34,
+      winRate: 0.105,
+      top3Rate: 0.39
+    },
+    alex: {
+      games: 713,
+      avgPlacement: 4.09,
+      winRate: 0.142,
+      top3Rate: 0.453
+    },
+    leon: {
       games: 707,
-      avgPlacement: 4.16,
-      winRate: 0.146,
-      top3Rate: 0.407
+      avgPlacement: 4.23,
+      winRate: 0.12,
+      top3Rate: 0.421
+    },
+    garnet: {
+      games: 687,
+      avgPlacement: 4.05,
+      winRate: 0.143,
+      top3Rate: 0.425
     },
     istvan: {
       games: 687,
-      avgPlacement: 4.41,
-      winRate: 0.102,
-      top3Rate: 0.361
+      avgPlacement: 4.45,
+      winRate: 0.09,
+      top3Rate: 0.351
     },
     nadine: {
-      games: 679,
-      avgPlacement: 4.11,
-      winRate: 0.155,
-      top3Rate: 0.455
-    },
-    garnet: {
-      games: 674,
-      avgPlacement: 4.09,
-      winRate: 0.138,
-      top3Rate: 0.412
+      games: 683,
+      avgPlacement: 4.03,
+      winRate: 0.154,
+      top3Rate: 0.466
     },
     eleven: {
-      games: 672,
+      games: 670,
       avgPlacement: 4.23,
       winRate: 0.128,
       top3Rate: 0.421
     },
-    shirin: {
-      games: 656,
-      avgPlacement: 4.42,
-      winRate: 0.122,
-      top3Rate: 0.358
-    },
-    seres: {
-      games: 650,
-      avgPlacement: 4.17,
-      winRate: 0.169,
-      top3Rate: 0.411
-    },
-    fiora: {
-      games: 638,
-      avgPlacement: 4.4,
-      winRate: 0.1,
-      top3Rate: 0.382
-    },
-    cathy: {
-      games: 638,
-      avgPlacement: 4.31,
-      winRate: 0.133,
-      top3Rate: 0.382
+    nia: {
+      games: 668,
+      avgPlacement: 4.29,
+      winRate: 0.145,
+      top3Rate: 0.383
     },
     nicky: {
-      games: 637,
-      avgPlacement: 4.41,
-      winRate: 0.133,
-      top3Rate: 0.391
-    },
-    abigail: {
-      games: 631,
-      avgPlacement: 4.48,
-      winRate: 0.105,
-      top3Rate: 0.38
-    },
-    mirka: {
-      games: 626,
-      avgPlacement: 4.34,
-      winRate: 0.152,
-      top3Rate: 0.375
-    },
-    nia: {
-      games: 619,
+      games: 661,
       avgPlacement: 4.35,
-      winRate: 0.132,
-      top3Rate: 0.372
-    },
-    ian: {
-      games: 598,
-      avgPlacement: 4.29,
-      winRate: 0.137,
-      top3Rate: 0.405
-    },
-    vanya: {
-      games: 573,
-      avgPlacement: 4.37,
-      winRate: 0.152,
-      top3Rate: 0.38
-    },
-    bihyung: {
-      games: 569,
-      avgPlacement: 4.26,
-      winRate: 0.144,
+      winRate: 0.129,
       top3Rate: 0.401
     },
+    seres: {
+      games: 653,
+      avgPlacement: 4.16,
+      winRate: 0.172,
+      top3Rate: 0.407
+    },
+    fiora: {
+      games: 650,
+      avgPlacement: 4.36,
+      winRate: 0.102,
+      top3Rate: 0.398
+    },
+    abigail: {
+      games: 642,
+      avgPlacement: 4.51,
+      winRate: 0.112,
+      top3Rate: 0.372
+    },
+    cathy: {
+      games: 640,
+      avgPlacement: 4.33,
+      winRate: 0.138,
+      top3Rate: 0.373
+    },
+    shirin: {
+      games: 622,
+      avgPlacement: 4.46,
+      winRate: 0.116,
+      top3Rate: 0.342
+    },
+    mirka: {
+      games: 616,
+      avgPlacement: 4.35,
+      winRate: 0.146,
+      top3Rate: 0.381
+    },
     sua: {
-      games: 556,
+      games: 609,
       avgPlacement: 4.37,
-      winRate: 0.121,
-      top3Rate: 0.379
+      winRate: 0.115,
+      top3Rate: 0.388
     },
-    martina: {
-      games: 550,
+    ian: {
+      games: 603,
+      avgPlacement: 4.27,
+      winRate: 0.134,
+      top3Rate: 0.418
+    },
+    vanya: {
+      games: 590,
       avgPlacement: 4.34,
-      winRate: 0.136,
-      top3Rate: 0.396
+      winRate: 0.166,
+      top3Rate: 0.383
     },
-    justina: {
-      games: 547,
-      avgPlacement: 4.28,
-      winRate: 0.121,
-      top3Rate: 0.393
-    },
-    chiara: {
-      games: 533,
-      avgPlacement: 4.39,
-      winRate: 0.129,
-      top3Rate: 0.36
-    },
-    tia: {
-      games: 532,
-      avgPlacement: 4.11,
-      winRate: 0.141,
-      top3Rate: 0.447
-    },
-    markus: {
-      games: 531,
+    bihyung: {
+      games: 579,
       avgPlacement: 4.27,
       winRate: 0.136,
       top3Rate: 0.409
     },
     barbara: {
-      games: 520,
-      avgPlacement: 4.19,
-      winRate: 0.152,
-      top3Rate: 0.44
+      games: 562,
+      avgPlacement: 4.27,
+      winRate: 0.149,
+      top3Rate: 0.425
+    },
+    markus: {
+      games: 560,
+      avgPlacement: 4.34,
+      winRate: 0.127,
+      top3Rate: 0.407
     },
     adriana: {
-      games: 517,
-      avgPlacement: 4.07,
-      winRate: 0.151,
-      top3Rate: 0.435
-    },
-    bianca: {
-      games: 516,
-      avgPlacement: 4.47,
-      winRate: 0.12,
-      top3Rate: 0.36
-    },
-    echion: {
-      games: 515,
-      avgPlacement: 4.23,
-      winRate: 0.132,
-      top3Rate: 0.414
+      games: 549,
+      avgPlacement: 4.11,
+      winRate: 0.149,
+      top3Rate: 0.443
     },
     adina: {
-      games: 513,
+      games: 547,
       avgPlacement: 4.06,
-      winRate: 0.146,
+      winRate: 0.144,
       top3Rate: 0.435
     },
-    adela: {
-      games: 511,
-      avgPlacement: 4.33,
-      winRate: 0.145,
-      top3Rate: 0.393
+    tia: {
+      games: 543,
+      avgPlacement: 4.06,
+      winRate: 0.138,
+      top3Rate: 0.46
     },
-    tsubame: {
-      games: 492,
-      avgPlacement: 4.25,
-      winRate: 0.136,
-      top3Rate: 0.402
+    chiara: {
+      games: 542,
+      avgPlacement: 4.42,
+      winRate: 0.133,
+      top3Rate: 0.358
+    },
+    echion: {
+      games: 541,
+      avgPlacement: 4.29,
+      winRate: 0.131,
+      top3Rate: 0.403
+    },
+    laura: {
+      games: 529,
+      avgPlacement: 4.16,
+      winRate: 0.146,
+      top3Rate: 0.444
+    },
+    justina: {
+      games: 523,
+      avgPlacement: 4.4,
+      winRate: 0.111,
+      top3Rate: 0.367
+    },
+    bianca: {
+      games: 505,
+      avgPlacement: 4.48,
+      winRate: 0.123,
+      top3Rate: 0.358
     },
     hyejin: {
-      games: 486,
-      avgPlacement: 4.03,
-      winRate: 0.169,
-      top3Rate: 0.426
+      games: 500,
+      avgPlacement: 4,
+      winRate: 0.168,
+      top3Rate: 0.446
     },
     alonso: {
-      games: 473,
-      avgPlacement: 4.38,
-      winRate: 0.133,
-      top3Rate: 0.385
+      games: 500,
+      avgPlacement: 4.45,
+      winRate: 0.124,
+      top3Rate: 0.378
     },
-    silvia: {
-      games: 469,
-      avgPlacement: 4.08,
-      winRate: 0.145,
-      top3Rate: 0.441
+    tsubame: {
+      games: 495,
+      avgPlacement: 4.31,
+      winRate: 0.131,
+      top3Rate: 0.392
+    },
+    adela: {
+      games: 488,
+      avgPlacement: 4.32,
+      winRate: 0.154,
+      top3Rate: 0.4
     },
     elena: {
-      games: 467,
-      avgPlacement: 4.2,
-      winRate: 0.141,
+      games: 482,
+      avgPlacement: 4.24,
+      winRate: 0.133,
+      top3Rate: 0.4
+    },
+    martina: {
+      games: 474,
+      avgPlacement: 4.29,
+      winRate: 0.143,
+      top3Rate: 0.416
+    },
+    camilo: {
+      games: 464,
+      avgPlacement: 4.53,
+      winRate: 0.149,
+      top3Rate: 0.341
+    },
+    chloe: {
+      games: 463,
+      avgPlacement: 4.33,
+      winRate: 0.149,
+      top3Rate: 0.397
+    },
+    zahir: {
+      games: 448,
+      avgPlacement: 4.1,
+      winRate: 0.179,
       top3Rate: 0.422
     },
     bernice: {
-      games: 453,
-      avgPlacement: 4.45,
-      winRate: 0.113,
-      top3Rate: 0.369
-    },
-    laura: {
-      games: 452,
-      avgPlacement: 4.02,
-      winRate: 0.162,
-      top3Rate: 0.473
-    },
-    camilo: {
-      games: 449,
-      avgPlacement: 4.57,
-      winRate: 0.143,
-      top3Rate: 0.347
-    },
-    irem: {
-      games: 448,
-      avgPlacement: 4.32,
-      winRate: 0.123,
-      top3Rate: 0.391
-    },
-    mai: {
-      games: 424,
-      avgPlacement: 4,
-      winRate: 0.193,
-      top3Rate: 0.446
-    },
-    chloe: {
-      games: 406,
+      games: 447,
       avgPlacement: 4.38,
-      winRate: 0.138,
-      top3Rate: 0.384
-    },
-    lenore: {
-      games: 403,
-      avgPlacement: 4.22,
-      winRate: 0.122,
-      top3Rate: 0.4
-    },
-    zahir: {
-      games: 397,
-      avgPlacement: 4.11,
-      winRate: 0.176,
-      top3Rate: 0.411
-    },
-    nathapon: {
-      games: 388,
-      avgPlacement: 4.06,
-      winRate: 0.157,
-      top3Rate: 0.425
-    },
-    leni: {
-      games: 388,
-      avgPlacement: 4.43,
-      winRate: 0.129,
-      top3Rate: 0.356
-    },
-    henry: {
-      games: 384,
-      avgPlacement: 4.19,
-      winRate: 0.141,
-      top3Rate: 0.432
+      winRate: 0.11,
+      top3Rate: 0.38
     },
     hart: {
-      games: 382,
-      avgPlacement: 4.25,
-      winRate: 0.173,
-      top3Rate: 0.411
+      games: 446,
+      avgPlacement: 4.06,
+      winRate: 0.2,
+      top3Rate: 0.439
     },
-    arda: {
-      games: 380,
-      avgPlacement: 4.42,
-      winRate: 0.105,
-      top3Rate: 0.353
+    silvia: {
+      games: 441,
+      avgPlacement: 4.07,
+      winRate: 0.143,
+      top3Rate: 0.442
+    },
+    irem: {
+      games: 438,
+      avgPlacement: 4.36,
+      winRate: 0.123,
+      top3Rate: 0.381
+    },
+    mai: {
+      games: 423,
+      avgPlacement: 4,
+      winRate: 0.196,
+      top3Rate: 0.447
+    },
+    leni: {
+      games: 407,
+      avgPlacement: 4.44,
+      winRate: 0.135,
+      top3Rate: 0.359
+    },
+    nathapon: {
+      games: 402,
+      avgPlacement: 4.12,
+      winRate: 0.152,
+      top3Rate: 0.423
     },
     eva: {
-      games: 361,
-      avgPlacement: 4.08,
-      winRate: 0.158,
-      top3Rate: 0.471
+      games: 395,
+      avgPlacement: 4.13,
+      winRate: 0.152,
+      top3Rate: 0.451
     },
-    sho: {
-      games: 344,
-      avgPlacement: 4.04,
-      winRate: 0.131,
-      top3Rate: 0.456
+    henry: {
+      games: 394,
+      avgPlacement: 4.18,
+      winRate: 0.137,
+      top3Rate: 0.426
     },
-    theodore: {
-      games: 336,
-      avgPlacement: 4.54,
-      winRate: 0.107,
-      top3Rate: 0.339
+    arda: {
+      games: 377,
+      avgPlacement: 4.38,
+      winRate: 0.114,
+      top3Rate: 0.361
+    },
+    lenore: {
+      games: 374,
+      avgPlacement: 4.24,
+      winRate: 0.12,
+      top3Rate: 0.398
     },
     celine: {
-      games: 334,
-      avgPlacement: 4.2,
-      winRate: 0.171,
-      top3Rate: 0.416
+      games: 326,
+      avgPlacement: 4.12,
+      winRate: 0.172,
+      top3Rate: 0.429
+    },
+    sho: {
+      games: 325,
+      avgPlacement: 4.11,
+      winRate: 0.126,
+      top3Rate: 0.458
+    },
+    theodore: {
+      games: 318,
+      avgPlacement: 4.47,
+      winRate: 0.123,
+      top3Rate: 0.365
     },
     tazia: {
-      games: 314,
-      avgPlacement: 4.16,
-      winRate: 0.172,
-      top3Rate: 0.452
-    },
-    coreline: {
-      games: 273,
-      avgPlacement: 4.25,
-      winRate: 0.132,
-      top3Rate: 0.403
+      games: 294,
+      avgPlacement: 4.2,
+      winRate: 0.167,
+      top3Rate: 0.442
     },
     jenny: {
-      games: 263,
-      avgPlacement: 3.99,
+      games: 271,
+      avgPlacement: 3.98,
       winRate: 0.232,
-      top3Rate: 0.468
+      top3Rate: 0.458
+    },
+    coreline: {
+      games: 261,
+      avgPlacement: 4.12,
+      winRate: 0.157,
+      top3Rate: 0.433
     },
     priya: {
-      games: 204,
-      avgPlacement: 4.09,
-      winRate: 0.176,
-      top3Rate: 0.431
+      games: 211,
+      avgPlacement: 4.18,
+      winRate: 0.175,
+      top3Rate: 0.436
     },
     charlotte: {
-      games: 177,
-      avgPlacement: 4.55,
-      winRate: 0.175,
+      games: 171,
+      avgPlacement: 4.45,
+      winRate: 0.181,
       top3Rate: 0.345
     },
     johann: {
-      games: 96,
-      avgPlacement: 3.93,
-      winRate: 0.271,
-      top3Rate: 0.469
+      games: 100,
+      avgPlacement: 3.87,
+      winRate: 0.29,
+      top3Rate: 0.46
     }
   }
 };
 
 export const rankerCompositionStats = [
-  {
-    teammates: [
-      "leni",
-      "mai"
-    ],
-    candidate: "shoichi",
-    games: 3,
-    avgPlacement: 3.33,
-    winRate: 0.333,
-    top3Rate: 0.667,
-    oneTrickRatio: 0.687
-  },
-  {
-    teammates: [
-      "alex",
-      "karla"
-    ],
-    candidate: "jackie",
-    games: 3,
-    avgPlacement: 3.33,
-    winRate: 0.333,
-    top3Rate: 0.667,
-    oneTrickRatio: 0.811
-  },
-  {
-    teammates: [
-      "luke",
-      "sissela"
-    ],
-    candidate: "jackie",
-    games: 2,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.93
-  },
   {
     teammates: [
       "bihyung",
@@ -3968,51 +3932,63 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "isol",
-      "tia"
+      "adriana",
+      "shoichi"
     ],
-    candidate: "luke",
-    games: 2,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.829
-  },
-  {
-    teammates: [
-      "kenneth",
-      "meissa"
-    ],
-    candidate: "priya",
+    candidate: "kenneth",
     games: 2,
     avgPlacement: 1.5,
     winRate: 0.5,
     top3Rate: 1,
-    oneTrickRatio: 0.675
+    oneTrickRatio: 0.502
   },
   {
     teammates: [
-      "alex",
-      "kenneth"
+      "debi_marlene",
+      "magnus"
     ],
-    candidate: "isol",
+    candidate: "william",
     games: 2,
     avgPlacement: 2.5,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.518
+    oneTrickRatio: 0.71
   },
   {
     teammates: [
-      "blair",
-      "craver"
+      "estelle",
+      "haze"
     ],
-    candidate: "debi_marlene",
+    candidate: "nadine",
     games: 2,
-    avgPlacement: 1.5,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.477
+  },
+  {
+    teammates: [
+      "hisui",
+      "hyejin"
+    ],
+    candidate: "garnet",
+    games: 2,
+    avgPlacement: 2.5,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.762
+  },
+  {
+    teammates: [
+      "alex",
+      "karla"
+    ],
+    candidate: "jackie",
+    games: 2,
+    avgPlacement: 2,
     winRate: 0.5,
     top3Rate: 1,
-    oneTrickRatio: 0.407
+    oneTrickRatio: 0.723
   },
   {
     teammates: [
@@ -4028,27 +4004,15 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "eleven",
-      "rio"
+      "blair",
+      "craver"
     ],
-    candidate: "nathapon",
+    candidate: "kenneth",
     games: 2,
-    avgPlacement: 2.5,
+    avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.56
-  },
-  {
-    teammates: [
-      "mirka",
-      "tia"
-    ],
-    candidate: "nadine",
-    games: 2,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.635
+    oneTrickRatio: 0.478
   },
   {
     teammates: [
@@ -4064,18 +4028,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "estelle",
-      "haze"
-    ],
-    candidate: "nadine",
-    games: 2,
-    avgPlacement: 1.5,
-    winRate: 0.5,
-    top3Rate: 1,
-    oneTrickRatio: 0.428
-  },
-  {
-    teammates: [
       "katja",
       "lenox"
     ],
@@ -4088,15 +4040,63 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "hart",
-      "rio"
+      "debi_marlene",
+      "seres"
     ],
-    candidate: "justina",
+    candidate: "blair",
+    games: 2,
+    avgPlacement: 2.5,
+    winRate: 0.5,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "henry",
+      "zahir"
+    ],
+    candidate: "craver",
     games: 2,
     avgPlacement: 3,
     winRate: 0.5,
     top3Rate: 0.5,
-    oneTrickRatio: 0.423
+    oneTrickRatio: 0.914
+  },
+  {
+    teammates: [
+      "craver",
+      "markus"
+    ],
+    candidate: "haze",
+    games: 2,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.426
+  },
+  {
+    teammates: [
+      "aya",
+      "sissela"
+    ],
+    candidate: "hart",
+    games: 2,
+    avgPlacement: 3.5,
+    winRate: 0,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.42
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "katja"
+    ],
+    candidate: "hisui",
+    games: 2,
+    avgPlacement: 4.5,
+    winRate: 0.5,
+    top3Rate: 0.5,
+    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -4108,19 +4108,31 @@ export const rankerCompositionStats = [
     avgPlacement: 3.5,
     winRate: 0.5,
     top3Rate: 0.5,
-    oneTrickRatio: 0.451
+    oneTrickRatio: 0.449
   },
   {
     teammates: [
-      "daniel",
-      "kenneth"
+      "hart",
+      "rio"
     ],
-    candidate: "nadine",
+    candidate: "justina",
     games: 2,
-    avgPlacement: 4,
+    avgPlacement: 3,
+    winRate: 0.5,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.419
+  },
+  {
+    teammates: [
+      "markus",
+      "sissela"
+    ],
+    candidate: "tazia",
+    games: 2,
+    avgPlacement: 4.5,
     winRate: 0,
     top3Rate: 0.5,
-    oneTrickRatio: 0.699
+    oneTrickRatio: 0.474
   },
   {
     teammates: [
@@ -4133,18 +4145,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0.5,
     oneTrickRatio: 0.963
-  },
-  {
-    teammates: [
-      "estelle",
-      "zahir"
-    ],
-    candidate: "nadine",
-    games: 2,
-    avgPlacement: 3.5,
-    winRate: 0,
-    top3Rate: 0.5,
-    oneTrickRatio: 0.534
   },
   {
     teammates: [
@@ -4172,87 +4172,75 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "leni",
+      "mai"
+    ],
+    candidate: "shoichi",
+    games: 2,
+    avgPlacement: 4.5,
+    winRate: 0,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.741
+  },
+  {
+    teammates: [
       "estelle",
       "rio"
     ],
-    candidate: "haze",
-    games: 2,
-    avgPlacement: 4.5,
-    winRate: 0.5,
-    top3Rate: 0.5,
-    oneTrickRatio: 0.574
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "nicky"
-    ],
     candidate: "meissa",
     games: 2,
-    avgPlacement: 3.5,
+    avgPlacement: 2.5,
     winRate: 0.5,
     top3Rate: 0.5,
-    oneTrickRatio: 0.909
+    oneTrickRatio: 0.696
   },
   {
     teammates: [
-      "bihyung",
-      "rozzi"
-    ],
-    candidate: "bianca",
-    games: 2,
-    avgPlacement: 4,
-    winRate: 0.5,
-    top3Rate: 0.5,
-    oneTrickRatio: 0.759
-  },
-  {
-    teammates: [
-      "debi_marlene",
+      "camilo",
       "isaac"
     ],
-    candidate: "jackie",
+    candidate: "charlotte",
     games: 2,
-    avgPlacement: 3,
+    avgPlacement: 2.5,
     winRate: 0.5,
     top3Rate: 0.5,
-    oneTrickRatio: 0.807
+    oneTrickRatio: 0.891
   },
   {
     teammates: [
-      "chiara",
-      "yan"
+      "nadine",
+      "nicky"
     ],
     candidate: "craver",
     games: 2,
-    avgPlacement: 4,
-    winRate: 0.5,
-    top3Rate: 0.5,
-    oneTrickRatio: 0.641
-  },
-  {
-    teammates: [
-      "adina",
-      "shirin"
-    ],
-    candidate: "debi_marlene",
-    games: 2,
-    avgPlacement: 6,
+    avgPlacement: 3,
     winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.629
+    top3Rate: 0.5,
+    oneTrickRatio: 0.478
   },
   {
     teammates: [
-      "craver",
+      "lucia",
+      "luke"
+    ],
+    candidate: "jackie",
+    games: 2,
+    avgPlacement: 3.5,
+    winRate: 0,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.819
+  },
+  {
+    teammates: [
+      "lucia",
       "piolo"
     ],
-    candidate: "yan",
+    candidate: "li_dailin",
     games: 2,
-    avgPlacement: 5.5,
+    avgPlacement: 5,
     winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.692
+    top3Rate: 0.5,
+    oneTrickRatio: 0.437
   },
   {
     teammates: [
@@ -4268,39 +4256,15 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "charlotte"
+      "craver",
+      "sissela"
     ],
-    candidate: "felix",
+    candidate: "debi_marlene",
     games: 2,
-    avgPlacement: 4.5,
+    avgPlacement: 6.5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.894
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "eleven"
-    ],
-    candidate: "emma",
-    games: 2,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.661
-  },
-  {
-    teammates: [
-      "alonso",
-      "katja"
-    ],
-    candidate: "nia",
-    games: 2,
-    avgPlacement: 7.5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.46
+    oneTrickRatio: 0.693
   },
   {
     teammates: [
@@ -4316,27 +4280,15 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "nia"
+      "leni",
+      "sua"
     ],
-    candidate: "estelle",
+    candidate: "felix",
     games: 2,
-    avgPlacement: 7.5,
+    avgPlacement: 4.5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.442
-  },
-  {
-    teammates: [
-      "markus",
-      "tsubame"
-    ],
-    candidate: "bianca",
-    games: 2,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.976
+    oneTrickRatio: 0.492
   },
   {
     teammates: [
@@ -4448,63 +4400,87 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "adriana",
-      "katja"
+      "adela",
+      "garnet"
     ],
     candidate: "rozzi",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.553
+    oneTrickRatio: 0.547
   },
   {
     teammates: [
-      "markus",
-      "yuki"
+      "haze",
+      "seres"
+    ],
+    candidate: "jenny",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.547
+  },
+  {
+    teammates: [
+      "celine",
+      "seres"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.547
+  },
+  {
+    teammates: [
+      "estelle",
+      "haze"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.547
+  },
+  {
+    teammates: [
+      "alonso",
+      "zahir"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.547
+  },
+  {
+    teammates: [
+      "darko",
+      "nia"
     ],
     candidate: "blair",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.553
+    oneTrickRatio: 0.914
   },
   {
     teammates: [
-      "jackie",
-      "li_dailin"
+      "fiora",
+      "luke"
     ],
-    candidate: "debi_marlene",
+    candidate: "craver",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.553
-  },
-  {
-    teammates: [
-      "adina",
-      "hyunwoo"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.553
-  },
-  {
-    teammates: [
-      "emma",
-      "isol"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 3,
+    avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.553
+    oneTrickRatio: 0.914
   },
   {
     teammates: [
@@ -4516,7 +4492,7 @@ export const rankerCompositionStats = [
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.934
+    oneTrickRatio: 0.914
   },
   {
     teammates: [
@@ -4528,7 +4504,7 @@ export const rankerCompositionStats = [
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.934
+    oneTrickRatio: 0.914
   },
   {
     teammates: [
@@ -4540,175 +4516,55 @@ export const rankerCompositionStats = [
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.934
+    oneTrickRatio: 0.914
   },
   {
     teammates: [
-      "eva",
-      "katja"
+      "alex",
+      "bernice"
     ],
-    candidate: "hart",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.934
-  },
-  {
-    teammates: [
-      "eva",
-      "li_dailin"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.934
-  },
-  {
-    teammates: [
-      "aya",
-      "magnus"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.934
-  },
-  {
-    teammates: [
-      "hisui",
-      "isol"
-    ],
-    candidate: "blair",
+    candidate: "sissela",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.934
+    oneTrickRatio: 0.45
   },
   {
     teammates: [
-      "sua",
-      "yuki"
+      "craver",
+      "eleven"
     ],
-    candidate: "blair",
+    candidate: "katja",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.934
+    oneTrickRatio: 0.45
   },
   {
     teammates: [
-      "fiora",
-      "yuki"
+      "estelle",
+      "lucia"
     ],
-    candidate: "blair",
+    candidate: "haze",
     games: 1,
-    avgPlacement: 2,
-    winRate: 0,
+    avgPlacement: 1,
+    winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.934
+    oneTrickRatio: 0.45
   },
   {
     teammates: [
-      "abigail",
-      "bernice"
+      "felix",
+      "istvan"
     ],
-    candidate: "justina",
+    candidate: "adriana",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.454
-  },
-  {
-    teammates: [
-      "lenox",
-      "rio"
-    ],
-    candidate: "coreline",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.454
-  },
-  {
-    teammates: [
-      "eleven",
-      "hisui"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.454
-  },
-  {
-    teammates: [
-      "darko",
-      "jackie"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.454
-  },
-  {
-    teammates: [
-      "aiden",
-      "hyunwoo"
-    ],
-    candidate: "adriana",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.454
-  },
-  {
-    teammates: [
-      "lucia",
-      "meissa"
-    ],
-    candidate: "coreline",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.454
-  },
-  {
-    teammates: [
-      "adela",
-      "debi_marlene"
-    ],
-    candidate: "coreline",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.454
-  },
-  {
-    teammates: [
-      "hart",
-      "haze"
-    ],
-    candidate: "coreline",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.454
+    oneTrickRatio: 0.45
   },
   {
     teammates: [
@@ -4820,114 +4676,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "kenneth",
-      "rozzi"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "karla",
-      "markus"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "justina"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "aya",
-      "debi_marlene"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "bihyung",
-      "tia"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "adina",
-      "felix"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "eleven",
-      "nia"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "celine",
-      "eleven"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "adina",
-      "hisui"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
       "fenrir",
       "laura"
     ],
@@ -5009,6 +4757,114 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.939
+  },
+  {
+    teammates: [
+      "fenrir",
+      "yuki"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "adina",
+      "sho"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "barbara",
+      "kenneth"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "hart",
+      "kenneth"
+    ],
+    candidate: "celine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "katja",
+      "mai"
+    ],
+    candidate: "celine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "kenneth",
+      "leon"
+    ],
+    candidate: "theodore",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "emma",
+      "mirka"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "eleven",
+      "sua"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "alonso",
+      "william"
+    ],
+    candidate: "celine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
   },
   {
     teammates: [
@@ -5120,303 +4976,123 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "seres"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "seres",
-      "yan"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "yan",
-      "yuki"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "blair",
-      "magnus"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "nadine"
-    ],
-    candidate: "haze",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.404
-  },
-  {
-    teammates: [
-      "estelle",
-      "yuki"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.404
-  },
-  {
-    teammates: [
-      "shoichi",
-      "tia"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.404
-  },
-  {
-    teammates: [
-      "hisui",
-      "markus"
+      "hyejin",
+      "luke"
     ],
     candidate: "rio",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.404
-  },
-  {
-    teammates: [
-      "garnet",
-      "meissa"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.404
-  },
-  {
-    teammates: [
-      "blair",
-      "isaac"
-    ],
-    candidate: "arda",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.404
-  },
-  {
-    teammates: [
-      "emma",
-      "mirka"
-    ],
-    candidate: "william",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.479
+    oneTrickRatio: 0.402
   },
   {
     teammates: [
       "eleven",
-      "sua"
+      "leon"
     ],
-    candidate: "zahir",
+    candidate: "katja",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.479
-  },
-  {
-    teammates: [
-      "alonso",
-      "william"
-    ],
-    candidate: "celine",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.479
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "eleven"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.479
-  },
-  {
-    teammates: [
-      "lenore",
-      "seres"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.479
-  },
-  {
-    teammates: [
-      "fiora",
-      "rozzi"
-    ],
-    candidate: "theodore",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.479
-  },
-  {
-    teammates: [
-      "hisui",
-      "mirka"
-    ],
-    candidate: "theodore",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.479
-  },
-  {
-    teammates: [
-      "garnet",
-      "rozzi"
-    ],
-    candidate: "theodore",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.479
-  },
-  {
-    teammates: [
-      "ian",
-      "kenneth"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.57
-  },
-  {
-    teammates: [
-      "aiden",
-      "markus"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.57
-  },
-  {
-    teammates: [
-      "aiden",
-      "tsubame"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.57
+    oneTrickRatio: 0.402
   },
   {
     teammates: [
       "bihyung",
-      "isaac"
+      "hart"
     ],
-    candidate: "nadine",
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.402
+  },
+  {
+    teammates: [
+      "elena",
+      "li_dailin"
+    ],
+    candidate: "justina",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.57
+    oneTrickRatio: 0.402
   },
   {
     teammates: [
-      "hyejin",
-      "luke"
+      "markus",
+      "nia"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.402
+  },
+  {
+    teammates: [
+      "arda",
+      "magnus"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "chloe",
+      "hyunwoo"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "karla",
+      "lenox"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "eleven",
+      "karla"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "sua",
+      "zahir"
     ],
     candidate: "rozzi",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.57
-  },
-  {
-    teammates: [
-      "shoichi",
-      "vanya"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.57
-  },
-  {
-    teammates: [
-      "echion",
-      "leni"
-    ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.57
+    oneTrickRatio: 0.585
   },
   {
     teammates: [
@@ -5428,19 +5104,199 @@ export const rankerCompositionStats = [
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.57
+    oneTrickRatio: 0.585
   },
   {
     teammates: [
-      "fiora",
-      "hyunwoo"
+      "darko",
+      "lucia"
     ],
-    candidate: "tsubame",
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.585
+  },
+  {
+    teammates: [
+      "camilo",
+      "yan"
+    ],
+    candidate: "nadine",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.57
+    oneTrickRatio: 0.585
+  },
+  {
+    teammates: [
+      "alex",
+      "camilo"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "abigail",
+      "estelle"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "fenrir",
+      "sissela"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "echion",
+      "isaac"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "haze",
+      "seres"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "vanya"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "fenrir",
+      "rio"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "blair",
+      "lenox"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "darko",
+      "fenrir"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "luke",
+      "sissela"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "abigail",
+      "chloe"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "blair",
+      "yan"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "li_dailin",
+      "martina"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "nia"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.878
   },
   {
     teammates: [
@@ -5660,123 +5516,51 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "emma",
-      "vanya"
-    ],
-    candidate: "zahir",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.836
-  },
-  {
-    teammates: [
-      "bernice",
-      "magnus"
-    ],
-    candidate: "zahir",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.836
-  },
-  {
-    teammates: [
-      "darko",
-      "hart"
-    ],
-    candidate: "zahir",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.836
-  },
-  {
-    teammates: [
-      "abigail",
-      "chloe"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.875
-  },
-  {
-    teammates: [
-      "blair",
-      "yan"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.875
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "martina"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.875
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "nia"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.875
-  },
-  {
-    teammates: [
-      "isaac",
+      "lenore",
       "mai"
     ],
-    candidate: "jackie",
+    candidate: "fenrir",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.875
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
-      "alonso",
-      "arda"
+      "bianca",
+      "sua"
     ],
-    candidate: "jackie",
+    candidate: "fenrir",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
+    avgPlacement: 3,
+    winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.875
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
-      "camilo",
-      "leni"
+      "bianca",
+      "lucia"
     ],
-    candidate: "jackie",
+    candidate: "daniel",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
+    avgPlacement: 2,
+    winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.875
+    oneTrickRatio: 0.486
+  },
+  {
+    teammates: [
+      "bianca",
+      "istvan"
+    ],
+    candidate: "fenrir",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
@@ -5788,125 +5572,233 @@ export const rankerCompositionStats = [
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.493
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
-      "estelle",
-      "zahir"
+      "johann",
+      "katja"
     ],
-    candidate: "fenrir",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.493
-  },
-  {
-    teammates: [
-      "garnet",
-      "silvia"
-    ],
-    candidate: "fenrir",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.493
-  },
-  {
-    teammates: [
-      "kenneth",
-      "silvia"
-    ],
-    candidate: "fenrir",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.493
-  },
-  {
-    teammates: [
-      "craver",
-      "isaac"
-    ],
-    candidate: "daniel",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.493
-  },
-  {
-    teammates: [
-      "estelle",
-      "lucia"
-    ],
-    candidate: "hisui",
+    candidate: "abigail",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.665
   },
   {
     teammates: [
-      "li_dailin",
+      "fenrir",
       "luke"
     ],
-    candidate: "hisui",
+    candidate: "darko",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.665
   },
   {
     teammates: [
-      "echion",
-      "seres"
+      "camilo",
+      "nathapon"
     ],
-    candidate: "hisui",
+    candidate: "abigail",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "yumin"
-    ],
-    candidate: "hisui",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.665
   },
   {
     teammates: [
       "isaac",
-      "kenneth"
+      "martina"
     ],
-    candidate: "hisui",
+    candidate: "darko",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.665
+  },
+  {
+    teammates: [
+      "estelle",
+      "yumin"
+    ],
+    candidate: "abigail",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.665
+  },
+  {
+    teammates: [
+      "chiara",
+      "fenrir"
+    ],
+    candidate: "abigail",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.665
+  },
+  {
+    teammates: [
+      "henry",
+      "martina"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "adina",
+      "yuki"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "cathy",
+      "chiara"
+    ],
+    candidate: "tsubame",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "bihyung",
+      "echion"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "haze",
+      "shoichi"
+    ],
+    candidate: "hart",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "adriana",
+      "alonso"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "hart",
+      "shoichi"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "craver",
+      "meissa"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "blair",
+      "debi_marlene"
+    ],
+    candidate: "mai",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "adela",
+      "daniel"
+    ],
+    candidate: "jenny",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "craver",
+      "sissela"
+    ],
+    candidate: "hisui",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 1
   },
   {
     teammates: [
-      "karla",
-      "silvia"
+      "adina",
+      "chiara"
     ],
     candidate: "hisui",
     games: 1,
-    avgPlacement: 3,
+    avgPlacement: 2,
     winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "eva",
+      "tsubame"
+    ],
+    candidate: "hisui",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
     top3Rate: 1,
     oneTrickRatio: 1
   },
@@ -6113,6 +6005,78 @@ export const rankerCompositionStats = [
     winRate: 1,
     top3Rate: 1,
     oneTrickRatio: 0.375
+  },
+  {
+    teammates: [
+      "bernice",
+      "luke"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "abigail",
+      "aya"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "coreline",
+      "hart"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "blair",
+      "mirka"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "adina",
+      "hart"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "adina",
+      "alonso"
+    ],
+    candidate: "theodore",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
   },
   {
     teammates: [
@@ -6404,42 +6368,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "cathy",
-      "chiara"
-    ],
-    candidate: "tsubame",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "bihyung",
-      "echion"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "lenore",
-      "yan"
-    ],
-    candidate: "william",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
       "emma",
       "isol"
     ],
@@ -6596,6 +6524,90 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "abigail",
+      "haze"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "alex",
+      "haze"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "bianca",
+      "li_dailin"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "blair",
+      "charlotte"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "bianca",
+      "tsubame"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "lucia",
+      "tsubame"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "markus",
+      "tsubame"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
       "luke",
       "mirka"
     ],
@@ -6645,278 +6657,146 @@ export const rankerCompositionStats = [
   {
     teammates: [
       "debi_marlene",
-      "tsubame"
+      "william"
     ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.634
-  },
-  {
-    teammates: [
-      "eleven",
-      "katja"
-    ],
-    candidate: "karla",
+    candidate: "yan",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.634
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
-      "haze",
-      "meissa"
+      "elena",
+      "yan"
     ],
-    candidate: "karla",
+    candidate: "craver",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.634
-  },
-  {
-    teammates: [
-      "luke",
-      "zahir"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.634
-  },
-  {
-    teammates: [
-      "cathy",
-      "fenrir"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.634
-  },
-  {
-    teammates: [
-      "abigail",
-      "sissela"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.634
-  },
-  {
-    teammates: [
-      "abigail",
-      "sua"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.634
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
       "debi_marlene",
-      "leon"
+      "eva"
     ],
-    candidate: "karla",
+    candidate: "craver",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.634
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
-      "isaac",
-      "martina"
+      "bernice",
+      "zahir"
     ],
-    candidate: "darko",
+    candidate: "magnus",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.662
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
-      "estelle",
-      "yumin"
+      "jackie",
+      "lucia"
     ],
-    candidate: "abigail",
+    candidate: "shirin",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.662
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
-      "chiara",
-      "fenrir"
-    ],
-    candidate: "abigail",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.662
-  },
-  {
-    teammates: [
-      "darko",
+      "abigail",
       "rio"
     ],
-    candidate: "abigail",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.662
-  },
-  {
-    teammates: [
-      "fenrir",
-      "yuki"
-    ],
-    candidate: "abigail",
+    candidate: "magnus",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.662
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
-      "adina",
+      "lenore",
+      "mirka"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.394
+  },
+  {
+    teammates: [
+      "eva",
       "fenrir"
     ],
-    candidate: "tazia",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "craver",
-      "seres"
-    ],
-    candidate: "tazia",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "craver",
-      "luke"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "henry",
-      "justina"
-    ],
-    candidate: "tazia",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "craver",
-      "tia"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "adela",
-      "daniel"
-    ],
-    candidate: "jenny",
+    candidate: "craver",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.523
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
-      "lenox",
-      "shoichi"
+      "eva",
+      "nia"
     ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.523
-  },
-  {
-    teammates: [
-      "felix",
-      "rio"
-    ],
-    candidate: "mai",
+    candidate: "priya",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.523
+    oneTrickRatio: 0.485
   },
   {
     teammates: [
-      "adina",
-      "echion"
+      "emma",
+      "garnet"
     ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.523
-  },
-  {
-    teammates: [
-      "luke",
-      "silvia"
-    ],
-    candidate: "rozzi",
+    candidate: "nia",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.523
+    oneTrickRatio: 0.485
+  },
+  {
+    teammates: [
+      "kenneth",
+      "meissa"
+    ],
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.485
+  },
+  {
+    teammates: [
+      "jackie",
+      "tia"
+    ],
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.485
   },
   {
     teammates: [
@@ -6992,231 +6872,75 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "abigail",
-      "rio"
+      "magnus",
+      "meissa"
     ],
-    candidate: "magnus",
+    candidate: "luke",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.368
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
-      "lenore",
-      "mirka"
+      "hyunwoo",
+      "jackie"
     ],
-    candidate: "craver",
+    candidate: "luke",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.368
-  },
-  {
-    teammates: [
-      "eva",
-      "fenrir"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.368
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
       "debi_marlene",
+      "haze"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.961
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "karla"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.961
+  },
+  {
+    teammates: [
+      "barbara",
       "yan"
     ],
-    candidate: "aiden",
+    candidate: "luke",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.368
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
-      "chiara",
-      "li_dailin"
+      "li_dailin",
+      "silvia"
     ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.368
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "estelle"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.368
-  },
-  {
-    teammates: [
-      "jenny",
-      "mai"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "adriana",
-      "lenore"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "adriana",
-      "nicky"
-    ],
-    candidate: "yuki",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "hart",
-      "yumin"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "craver",
-      "hart"
-    ],
-    candidate: "nathapon",
+    candidate: "luke",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "jackie",
-      "markus"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "abigail",
-      "mirka"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "fenrir",
-      "seres"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.807
-  },
-  {
-    teammates: [
-      "darko",
-      "sissela"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.807
-  },
-  {
-    teammates: [
-      "karla",
-      "tia"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.807
-  },
-  {
-    teammates: [
-      "elena",
-      "eva"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.807
-  },
-  {
-    teammates: [
-      "arda",
-      "hyunwoo"
-    ],
-    candidate: "kenneth",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.807
-  },
-  {
-    teammates: [
-      "craver",
-      "shoichi"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.807
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
@@ -7568,6 +7292,78 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "fenrir",
+      "seres"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "darko",
+      "sissela"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "karla",
+      "tia"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "elena",
+      "eva"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "arda",
+      "hyunwoo"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "craver",
+      "shoichi"
+    ],
+    candidate: "piolo",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
       "adela",
       "ian"
     ],
@@ -7652,51 +7448,399 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "li_dailin",
-      "silvia"
+      "abigail",
+      "fiora"
     ],
-    candidate: "luke",
+    candidate: "william",
     games: 1,
-    avgPlacement: 2,
-    winRate: 0,
+    avgPlacement: 1,
+    winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 0.42
   },
   {
     teammates: [
-      "rio",
+      "hisui",
+      "yan"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.42
+  },
+  {
+    teammates: [
+      "ian",
+      "shoichi"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.42
+  },
+  {
+    teammates: [
+      "daniel",
+      "ian"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.42
+  },
+  {
+    teammates: [
+      "eleven",
+      "sua"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.42
+  },
+  {
+    teammates: [
+      "karla",
+      "kenneth"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.42
+  },
+  {
+    teammates: [
+      "kenneth",
+      "leon"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.42
+  },
+  {
+    teammates: [
+      "daniel",
+      "sua"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.42
+  },
+  {
+    teammates: [
+      "craver",
       "tia"
     ],
-    candidate: "darko",
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "eleven",
+      "isol"
+    ],
+    candidate: "sua",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "meissa",
+      "chiara",
+      "eva"
+    ],
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "adina",
+      "lenox"
+    ],
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "daniel",
+      "yan"
+    ],
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "estelle",
+      "zahir"
+    ],
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "ian",
+      "rozzi"
+    ],
+    candidate: "tazia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "bianca",
+      "hyunwoo"
+    ],
+    candidate: "tazia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "abigail",
+      "li_dailin"
+    ],
+    candidate: "tazia",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "felix",
+      "nia"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "eleven",
+      "katja"
+    ],
+    candidate: "shirin",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "isaac",
+      "jackie"
+    ],
+    candidate: "shirin",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "alex",
+      "theodore"
+    ],
+    candidate: "tazia",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "jenny",
+      "mai"
+    ],
+    candidate: "nathapon",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "adriana",
+      "lenore"
+    ],
+    candidate: "nathapon",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "adriana",
+      "nicky"
+    ],
+    candidate: "yuki",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "hart",
+      "yumin"
+    ],
+    candidate: "nathapon",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "craver",
+      "hart"
+    ],
+    candidate: "nathapon",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "jackie",
+      "markus"
+    ],
+    candidate: "nathapon",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "abigail",
+      "mirka"
+    ],
+    candidate: "nathapon",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "abigail",
+      "zahir"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.389
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "kenneth"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.389
+  },
+  {
+    teammates: [
+      "leni",
+      "shoichi"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.389
+  },
+  {
+    teammates: [
+      "luke",
       "yuki"
     ],
-    candidate: "luke",
+    candidate: "karla",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
+    avgPlacement: 3,
+    winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 0.389
   },
   {
     teammates: [
-      "alonso",
-      "meissa"
+      "estelle",
+      "nadine"
     ],
-    candidate: "luke",
+    candidate: "justina",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
+    avgPlacement: 3,
+    winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 0.389
   },
   {
     teammates: [
@@ -7733,174 +7877,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.44
-  },
-  {
-    teammates: [
-      "bianca",
-      "tsubame"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "lucia",
-      "tsubame"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "markus",
-      "tsubame"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "craver",
-      "rozzi"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "abigail",
-      "istvan"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "haze",
-      "isaac"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "jackie",
-      "tia"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "celine",
-      "tia"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
-      "garnet",
-      "william"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
-      "garnet",
-      "nia"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
-      "estelle",
-      "isol"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
-      "adriana",
-      "eleven"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
-      "chiara",
-      "debi_marlene"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
-      "coreline",
-      "markus"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.587
   },
   {
     teammates: [
@@ -7985,6 +7961,54 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.368
+  },
+  {
+    teammates: [
+      "eva",
+      "jackie"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "eleven",
+      "leon"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "blair",
+      "fenrir"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "alonso",
+      "yumin"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.596
   },
   {
     teammates: [
@@ -8084,126 +8108,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "estelle",
-      "ian"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "isaac",
-      "silvia"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "blair",
-      "yan"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "piolo",
-      "sua"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "chloe",
-      "jackie"
-    ],
-    candidate: "elena",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "estelle",
-      "isaac"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "mirka",
-      "seres"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.579
-  },
-  {
-    teammates: [
-      "adina",
-      "estelle"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.579
-  },
-  {
-    teammates: [
-      "craver",
-      "kenneth"
-    ],
-    candidate: "istvan",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.579
-  },
-  {
-    teammates: [
-      "isaac",
-      "zahir"
-    ],
-    candidate: "istvan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.579
-  },
-  {
-    teammates: [
       "adina",
       "blair"
     ],
@@ -8288,27 +8192,63 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "luke",
-      "yumin"
+      "adina",
+      "isaac"
     ],
-    candidate: "aya",
+    candidate: "jackie",
     games: 1,
-    avgPlacement: 2,
+    avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.991
+    oneTrickRatio: 0.588
   },
   {
     teammates: [
-      "magnus",
-      "rozzi"
+      "fenrir",
+      "mirka"
     ],
-    candidate: "aya",
+    candidate: "jackie",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.991
+    oneTrickRatio: 0.588
+  },
+  {
+    teammates: [
+      "adriana",
+      "echion"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.588
+  },
+  {
+    teammates: [
+      "martina",
+      "nadine"
+    ],
+    candidate: "alex",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.588
+  },
+  {
+    teammates: [
+      "hyunwoo",
+      "leni"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.588
   },
   {
     teammates: [
@@ -8441,6 +8381,78 @@ export const rankerCompositionStats = [
     winRate: 1,
     top3Rate: 1,
     oneTrickRatio: 0.973
+  },
+  {
+    teammates: [
+      "alex",
+      "echion"
+    ],
+    candidate: "garnet",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "yan"
+    ],
+    candidate: "adriana",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "estelle",
+      "nicky"
+    ],
+    candidate: "celine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "leon",
+      "mirka"
+    ],
+    candidate: "adriana",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "chiara",
+      "emma"
+    ],
+    candidate: "adriana",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "emma",
+      "lucia"
+    ],
+    candidate: "sissela",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.648
   },
   {
     teammates: [
@@ -8613,62 +8625,98 @@ export const rankerCompositionStats = [
   {
     teammates: [
       "alonso",
-      "camilo"
+      "istvan"
     ],
-    candidate: "martina",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isol",
-      "yumin"
-    ],
-    candidate: "martina",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "lenore",
-      "yuki"
-    ],
-    candidate: "martina",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isol",
-      "lenox"
-    ],
-    candidate: "martina",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "alonso",
-      "lucia"
-    ],
-    candidate: "martina",
+    candidate: "nadine",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.598
+  },
+  {
+    teammates: [
+      "isaac",
+      "piolo"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.598
+  },
+  {
+    teammates: [
+      "celine",
+      "tia"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.598
+  },
+  {
+    teammates: [
+      "garnet",
+      "william"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.598
+  },
+  {
+    teammates: [
+      "garnet",
+      "nia"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.598
+  },
+  {
+    teammates: [
+      "estelle",
+      "isol"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.598
+  },
+  {
+    teammates: [
+      "adriana",
+      "eleven"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.598
+  },
+  {
+    teammates: [
+      "chiara",
+      "debi_marlene"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.598
   },
   {
     teammates: [
@@ -8741,66 +8789,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "luke",
-      "yuki"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.398
-  },
-  {
-    teammates: [
-      "estelle",
-      "nadine"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.398
-  },
-  {
-    teammates: [
-      "kenneth",
-      "william"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.398
-  },
-  {
-    teammates: [
-      "estelle",
-      "isol"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.398
-  },
-  {
-    teammates: [
-      "eleven",
-      "rio"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.398
   },
   {
     teammates: [
@@ -8972,99 +8960,159 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "debi_marlene",
-      "markus"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.393
-  },
-  {
-    teammates: [
-      "bianca",
-      "bihyung"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.393
-  },
-  {
-    teammates: [
-      "haze",
-      "kenneth"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.393
-  },
-  {
-    teammates: [
-      "bianca",
-      "luke"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.393
-  },
-  {
-    teammates: [
-      "fenrir",
-      "justina"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.393
-  },
-  {
-    teammates: [
-      "isaac",
-      "lenore"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.393
-  },
-  {
-    teammates: [
-      "echion",
-      "markus"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.393
-  },
-  {
-    teammates: [
       "li_dailin",
-      "tia"
+      "vanya"
     ],
-    candidate: "rozzi",
+    candidate: "aya",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.393
+    oneTrickRatio: 0.991
+  },
+  {
+    teammates: [
+      "adela",
+      "henry"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.991
+  },
+  {
+    teammates: [
+      "luke",
+      "yumin"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.991
+  },
+  {
+    teammates: [
+      "magnus",
+      "rozzi"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.991
+  },
+  {
+    teammates: [
+      "elena",
+      "fiora"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "istvan",
+      "nia"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "estelle",
+      "eva"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "alex",
+      "istvan"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "elena",
+      "yan"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "craver",
+      "debi_marlene"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "kenneth",
+      "william"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "craver",
+      "katja"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "estelle",
+      "zahir"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.49
   },
   {
     teammates: [
@@ -9176,51 +9224,99 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "alonso",
-      "istvan"
+      "craver",
+      "yan"
     ],
-    candidate: "shoichi",
+    candidate: "hart",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.667
+  },
+  {
+    teammates: [
+      "felix",
+      "luke"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.667
+  },
+  {
+    teammates: [
+      "craver",
+      "sissela"
+    ],
+    candidate: "hart",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.689
+    oneTrickRatio: 0.667
   },
   {
     teammates: [
-      "alex",
-      "nicky"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.689
-  },
-  {
-    teammates: [
-      "justina",
+      "aiden",
       "lenox"
     ],
-    candidate: "rio",
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.667
+  },
+  {
+    teammates: [
+      "adela",
+      "craver"
+    ],
+    candidate: "hart",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.689
+    oneTrickRatio: 0.667
   },
   {
     teammates: [
-      "estelle",
-      "vanya"
+      "sua",
+      "yan"
     ],
-    candidate: "rio",
+    candidate: "nadine",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.689
+    oneTrickRatio: 0.667
+  },
+  {
+    teammates: [
+      "darko",
+      "priya"
+    ],
+    candidate: "hart",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.667
+  },
+  {
+    teammates: [
+      "lucia",
+      "sho"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.667
   },
   {
     teammates: [
@@ -9332,66 +9428,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "craver",
-      "yumin"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
-      "blair",
-      "magnus"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
-      "craver",
-      "rio"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
-      "leni",
-      "li_dailin"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "william"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
       "aya",
       "karla"
     ],
@@ -9461,6 +9497,246 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.726
+  },
+  {
+    teammates: [
+      "ian",
+      "sua"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "garnet",
+      "rio"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "barbara",
+      "chloe"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "katja",
+      "yuki"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "daniel",
+      "katja"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "aya",
+      "luke"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "mirka",
+      "nia"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "adriana",
+      "tsubame"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "jackie",
+      "piolo"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "piolo"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "estelle",
+      "theodore"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "felix",
+      "laura"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "hyejin",
+      "li_dailin"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "luke",
+      "theodore"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "lucia"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "alex",
+      "mai"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "irem",
+      "leni"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "felix",
+      "lenox"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "fenrir",
+      "leni"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "kenneth",
+      "tia"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.945
   },
   {
     teammates: [
@@ -9536,267 +9812,171 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "lenox",
-      "rozzi"
+      "charlotte",
+      "darko"
+    ],
+    candidate: "jenny",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
+      "kenneth",
+      "sissela"
+    ],
+    candidate: "jenny",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
+      "blair",
+      "echion"
+    ],
+    candidate: "jenny",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
+      "eleven",
+      "nathapon"
     ],
     candidate: "lucia",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.664
+    oneTrickRatio: 0.654
   },
   {
     teammates: [
-      "alonso",
-      "kenneth"
+      "nathapon",
+      "sissela"
     ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.664
-  },
-  {
-    teammates: [
-      "emma",
-      "lucia"
-    ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.664
-  },
-  {
-    teammates: [
-      "yan",
-      "zahir"
-    ],
-    candidate: "jenny",
+    candidate: "rozzi",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.664
+    oneTrickRatio: 0.495
   },
   {
     teammates: [
-      "haze",
-      "mai"
+      "estelle",
+      "luke"
     ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.664
-  },
-  {
-    teammates: [
-      "blair",
-      "charlotte"
-    ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.664
-  },
-  {
-    teammates: [
-      "lucia",
-      "mirka"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "magnus",
-      "yumin"
-    ],
-    candidate: "fiora",
+    candidate: "rio",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "tia",
-      "yumin"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.495
   },
   {
     teammates: [
       "eleven",
-      "katja"
+      "meissa"
     ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "elena",
-      "yumin"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "fenrir",
-      "william"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "fenrir",
-      "piolo"
-    ],
-    candidate: "fiora",
+    candidate: "nadine",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isol",
-      "lucia"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "barbara",
-      "yan"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "ian",
-      "lucia"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.894
-  },
-  {
-    teammates: [
-      "craver",
-      "william"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.894
+    oneTrickRatio: 0.495
   },
   {
     teammates: [
       "luke",
-      "sissela"
+      "mirka"
     ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.894
-  },
-  {
-    teammates: [
-      "felix",
-      "hyunwoo"
-    ],
-    candidate: "charlotte",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.894
-  },
-  {
-    teammates: [
-      "chiara",
-      "lucia"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.894
-  },
-  {
-    teammates: [
-      "blair",
-      "nia"
-    ],
-    candidate: "alonso",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.894
-  },
-  {
-    teammates: [
-      "adriana",
-      "chloe"
-    ],
-    candidate: "alonso",
+    candidate: "nadine",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.894
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "nicky",
+      "rozzi"
+    ],
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "hyunwoo",
+      "nicky"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "bihyung",
+      "leon"
+    ],
+    candidate: "theodore",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "hart",
+      "isol"
+    ],
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "eleven",
+      "hyejin"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "craver",
+      "tia"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
   },
   {
     teammates: [
@@ -10076,6 +10256,42 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "alonso",
+      "istvan"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
+      "alex",
+      "nicky"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
+      "justina",
+      "lenox"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
       "jackie",
       "yan"
     ],
@@ -10172,6 +10388,90 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "fenrir",
+      "nicky"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "felix",
+      "fenrir"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "karla",
+      "nicky"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "craver",
+      "piolo"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "barbara",
+      "yan"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "adela",
+      "haze"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "haze",
+      "jenny"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
       "darko",
       "felix"
     ],
@@ -10232,63 +10532,39 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "barbara",
-      "piolo"
+      "alex",
+      "kenneth"
     ],
-    candidate: "emma",
+    candidate: "isol",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.863
+    oneTrickRatio: 0.685
   },
   {
     teammates: [
-      "seres",
-      "tazia"
+      "justina",
+      "leon"
     ],
-    candidate: "jenny",
+    candidate: "william",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.863
+    oneTrickRatio: 0.579
   },
   {
     teammates: [
-      "katja",
-      "silvia"
+      "mirka",
+      "seres"
     ],
-    candidate: "emma",
+    candidate: "shoichi",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
+    avgPlacement: 2,
+    winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.863
-  },
-  {
-    teammates: [
-      "daniel",
-      "hart"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.863
-  },
-  {
-    teammates: [
-      "adina",
-      "rio"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.863
+    oneTrickRatio: 0.579
   },
   {
     teammates: [
@@ -10352,6 +10628,18 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "elena",
+      "kenneth"
+    ],
+    candidate: "chiara",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.903
+  },
+  {
+    teammates: [
       "aiden",
       "vanya"
     ],
@@ -10388,123 +10676,99 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "istvan"
+      "rio",
+      "sissela"
     ],
-    candidate: "chiara",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.903
-  },
-  {
-    teammates: [
-      "hisui",
-      "yan"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.429
-  },
-  {
-    teammates: [
-      "adriana",
-      "shoichi"
-    ],
-    candidate: "kenneth",
+    candidate: "priya",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.429
+    oneTrickRatio: 0.857
   },
   {
     teammates: [
-      "ian",
-      "shoichi"
+      "markus",
+      "meissa"
     ],
-    candidate: "felix",
+    candidate: "priya",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
+    avgPlacement: 3,
+    winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.429
-  },
-  {
-    teammates: [
-      "daniel",
-      "ian"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.429
-  },
-  {
-    teammates: [
-      "eleven",
-      "sua"
-    ],
-    candidate: "william",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.429
+    oneTrickRatio: 0.857
   },
   {
     teammates: [
       "debi_marlene",
-      "magnus"
+      "william"
     ],
-    candidate: "william",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.429
-  },
-  {
-    teammates: [
-      "karla",
-      "kenneth"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.429
-  },
-  {
-    teammates: [
-      "kenneth",
-      "leon"
-    ],
-    candidate: "craver",
+    candidate: "eleven",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.429
+    oneTrickRatio: 0.857
   },
   {
     teammates: [
-      "daniel",
-      "sua"
+      "hisui",
+      "william"
     ],
-    candidate: "felix",
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.857
+  },
+  {
+    teammates: [
+      "adina",
+      "garnet"
+    ],
+    candidate: "priya",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.429
+    oneTrickRatio: 0.857
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "yumin"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.857
+  },
+  {
+    teammates: [
+      "darko",
+      "debi_marlene"
+    ],
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.857
+  },
+  {
+    teammates: [
+      "chloe",
+      "leon"
+    ],
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.857
   },
   {
     teammates: [
@@ -10544,27 +10808,87 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "chloe",
-      "isaac"
+      "hart",
+      "sissela"
     ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.987
-  },
-  {
-    teammates: [
-      "seres",
-      "yumin"
-    ],
-    candidate: "laura",
+    candidate: "garnet",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.987
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "katja",
+      "sua"
+    ],
+    candidate: "garnet",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "isaac",
+      "yan"
+    ],
+    candidate: "garnet",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "isaac",
+      "sissela"
+    ],
+    candidate: "garnet",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "lucia",
+      "rozzi"
+    ],
+    candidate: "garnet",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "lucia",
+      "silvia"
+    ],
+    candidate: "garnet",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "craver",
+      "debi_marlene"
+    ],
+    candidate: "garnet",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -10640,99 +10964,63 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "jenny",
-      "vanya"
+      "alex",
+      "hisui"
     ],
-    candidate: "charlotte",
+    candidate: "martina",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.461
+    oneTrickRatio: 1
   },
   {
     teammates: [
       "craver",
-      "magnus"
+      "emma"
     ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "istvan",
-      "lucia"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "craver",
-      "debi_marlene"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "markus",
-      "vanya"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "darko",
-      "sua"
-    ],
-    candidate: "craver",
+    candidate: "martina",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.463
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "fenrir",
-      "leon"
+      "debi_marlene",
+      "isaac"
     ],
-    candidate: "craver",
+    candidate: "martina",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.463
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "mirka",
-      "tia"
+      "lenox",
+      "yuki"
     ],
-    candidate: "craver",
+    candidate: "martina",
     games: 1,
-    avgPlacement: 2,
+    avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.463
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "felix",
+      "mirka"
+    ],
+    candidate: "martina",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -10880,246 +11168,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "leon",
-      "mirka"
-    ],
-    candidate: "adriana",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "chiara",
-      "emma"
-    ],
-    candidate: "adriana",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "emma",
-      "lucia"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "bihyung",
-      "lucia"
-    ],
-    candidate: "henry",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "cathy",
-      "karla"
-    ],
-    candidate: "henry",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "estelle",
-      "katja"
-    ],
-    candidate: "celine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "hart",
-      "sissela"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "katja",
-      "sua"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isaac",
-      "yan"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isaac",
-      "sissela"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "lucia",
-      "rozzi"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "lucia",
-      "silvia"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "craver",
-      "debi_marlene"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "yan"
-    ],
-    candidate: "nicky",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.448
-  },
-  {
-    teammates: [
-      "alonso",
-      "kenneth"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.448
-  },
-  {
-    teammates: [
-      "elena",
-      "kenneth"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.448
-  },
-  {
-    teammates: [
-      "karla",
-      "mirka"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.448
-  },
-  {
-    teammates: [
-      "isaac",
-      "rozzi"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.448
-  },
-  {
-    teammates: [
-      "leni",
-      "sua"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.448
-  },
-  {
-    teammates: [
-      "hisui",
-      "istvan"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.448
-  },
-  {
-    teammates: [
       "bianca",
       "yan"
     ],
@@ -11165,78 +11213,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.794
-  },
-  {
-    teammates: [
-      "estelle",
-      "zahir"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "blair",
-      "leni"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "camilo",
-      "nia"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "alex",
-      "debi_marlene"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "darko",
-      "vanya"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "abigail",
-      "lenox"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -11360,6 +11336,90 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "laura",
+      "markus"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "tia",
+      "yan"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "isol",
+      "luke"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "celine",
+      "craver"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "emma",
+      "fenrir"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "bernice",
+      "luke"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "isol",
+      "markus"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
       "alex",
       "eva"
     ],
@@ -11441,6 +11501,42 @@ export const rankerCompositionStats = [
     winRate: 1,
     top3Rate: 1,
     oneTrickRatio: 0.568
+  },
+  {
+    teammates: [
+      "rozzi",
+      "seres"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "mai",
+      "nia"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "blair",
+      "mai"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.952
   },
   {
     teammates: [
@@ -11528,6 +11624,90 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "estelle",
+      "nia"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
+      "alex",
+      "magnus"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
+      "eleven",
+      "rozzi"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
+      "aya",
+      "zahir"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
+      "daniel",
+      "rozzi"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
+      "isol",
+      "shirin"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
+      "markus",
+      "yumin"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
       "celine",
       "piolo"
     ],
@@ -11612,78 +11792,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "kenneth",
-      "tia"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "bihyung",
-      "tia"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "alex",
-      "estelle"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "estelle",
-      "yumin"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "leni",
-      "yan"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "charlotte",
-      "rozzi"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
       "cathy",
       "vanya"
     ],
@@ -11703,18 +11811,6 @@ export const rankerCompositionStats = [
     games: 1,
     avgPlacement: 2,
     winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.867
-  },
-  {
-    teammates: [
-      "estelle",
-      "rio"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
     top3Rate: 1,
     oneTrickRatio: 0.867
   },
@@ -11888,171 +11984,87 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "felix",
-      "laura"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.699
-  },
-  {
-    teammates: [
-      "hyejin",
-      "li_dailin"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.699
-  },
-  {
-    teammates: [
-      "aya",
-      "hyejin"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.699
-  },
-  {
-    teammates: [
-      "ian",
-      "sua"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "garnet",
-      "rio"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "barbara",
-      "chloe"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "katja",
-      "yuki"
-    ],
-    candidate: "hyejin",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "daniel",
-      "katja"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "aya",
-      "luke"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "estelle",
-      "tia"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "shoichi"
-    ],
-    candidate: "mai",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "fenrir",
-      "jenny"
+      "abigail",
+      "lucia"
     ],
     candidate: "estelle",
     games: 1,
-    avgPlacement: 3,
+    avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.461
+    oneTrickRatio: 0.788
   },
   {
     teammates: [
       "hyunwoo",
-      "shoichi"
+      "jackie"
     ],
     candidate: "leni",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.461
+    oneTrickRatio: 0.788
   },
   {
     teammates: [
-      "jackie",
-      "yuki"
+      "adela",
+      "alex"
     ],
-    candidate: "isol",
+    candidate: "cathy",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.461
+    oneTrickRatio: 0.788
+  },
+  {
+    teammates: [
+      "kenneth",
+      "nia"
+    ],
+    candidate: "cathy",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.788
+  },
+  {
+    teammates: [
+      "daniel",
+      "yuki"
+    ],
+    candidate: "cathy",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.788
+  },
+  {
+    teammates: [
+      "blair",
+      "jenny"
+    ],
+    candidate: "cathy",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.788
+  },
+  {
+    teammates: [
+      "adriana",
+      "debi_marlene"
+    ],
+    candidate: "estelle",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.788
   },
   {
     teammates: [
@@ -12236,135 +12248,195 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "isol",
-      "lucia"
+      "coreline",
+      "jackie"
     ],
-    candidate: "irem",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.976
-  },
-  {
-    teammates: [
-      "blair",
-      "luke"
-    ],
-    candidate: "irem",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.976
-  },
-  {
-    teammates: [
-      "elena",
-      "martina"
-    ],
-    candidate: "irem",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.976
-  },
-  {
-    teammates: [
-      "fiora",
-      "hyunwoo"
-    ],
-    candidate: "irem",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.976
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "shoichi"
-    ],
-    candidate: "irem",
+    candidate: "magnus",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.976
+    oneTrickRatio: 0.432
   },
   {
     teammates: [
-      "debi_marlene",
-      "piolo"
+      "nicky",
+      "zahir"
     ],
-    candidate: "irem",
+    candidate: "magnus",
     games: 1,
-    avgPlacement: 2,
-    winRate: 0,
+    avgPlacement: 1,
+    winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.976
-  },
-  {
-    teammates: [
-      "cathy",
-      "haze"
-    ],
-    candidate: "irem",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.976
-  },
-  {
-    teammates: [
-      "aiden",
-      "justina"
-    ],
-    candidate: "irem",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.976
-  },
-  {
-    teammates: [
-      "chloe",
-      "magnus"
-    ],
-    candidate: "irem",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.976
-  },
-  {
-    teammates: [
-      "vanya",
-      "yuki"
-    ],
-    candidate: "irem",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.976
+    oneTrickRatio: 0.432
   },
   {
     teammates: [
       "bianca",
-      "yuki"
+      "nadine"
     ],
-    candidate: "irem",
+    candidate: "magnus",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.976
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "barbara",
+      "isol"
+    ],
+    candidate: "magnus",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "meissa",
+      "shirin"
+    ],
+    candidate: "isol",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "rio",
+      "sissela"
+    ],
+    candidate: "magnus",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "jackie",
+      "karla"
+    ],
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "charlotte",
+      "luke"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "rozzi",
+      "theodore"
+    ],
+    candidate: "alonso",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "coreline",
+      "markus"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "isaac",
+      "sua"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "aiden",
+      "tia"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "elena",
+      "estelle"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "aya",
+      "shoichi"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "luke",
+      "martina"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "elena",
+      "leon"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.538
   },
   {
     teammates: [
@@ -12440,6 +12512,138 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "bianca",
+      "william"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "jackie",
+      "lenox"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "leon",
+      "luke"
+    ],
+    candidate: "celine",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "magnus",
+      "yan"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "jenny",
+      "vanya"
+    ],
+    candidate: "charlotte",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "craver",
+      "magnus"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "hisui",
+      "theodore"
+    ],
+    candidate: "bihyung",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.59
+  },
+  {
+    teammates: [
+      "blair",
+      "ian"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.59
+  },
+  {
+    teammates: [
+      "ian",
+      "rio"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.59
+  },
+  {
+    teammates: [
+      "adina",
+      "li_dailin"
+    ],
+    candidate: "bihyung",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.59
+  },
+  {
+    teammates: [
+      "emma",
+      "tazia"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.59
+  },
+  {
+    teammates: [
       "priya",
       "rio"
     ],
@@ -12512,63 +12716,255 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "haze",
-      "jenny"
+      "aiden",
+      "alex"
     ],
-    candidate: "emma",
+    candidate: "hyejin",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "haze",
+      "sho"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "camilo",
+      "li_dailin"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "lucia",
+      "vanya"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "lucia",
+      "vanya"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "garnet",
+      "jackie"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "jackie",
+      "leon"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "nicky",
+      "rozzi"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.507
+  },
+  {
+    teammates: [
+      "aiden",
+      "yumin"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.507
+  },
+  {
+    teammates: [
+      "craver",
+      "nathapon"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.507
+  },
+  {
+    teammates: [
+      "mai",
+      "nia"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.507
+  },
+  {
+    teammates: [
+      "eleven",
+      "nia"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.894
+  },
+  {
+    teammates: [
+      "eleven",
+      "karla"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.894
+  },
+  {
+    teammates: [
+      "craver",
+      "hyunwoo"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.894
+  },
+  {
+    teammates: [
+      "alonso",
+      "craver"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.894
+  },
+  {
+    teammates: [
+      "adriana",
+      "magnus"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.894
+  },
+  {
+    teammates: [
+      "fenrir",
+      "shirin"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.894
   },
   {
     teammates: [
       "echion",
-      "haze"
+      "karla"
     ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "blair",
-      "yumin"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "bihyung",
-      "sissela"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "kenneth",
-      "william"
-    ],
-    candidate: "emma",
+    candidate: "lucia",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.894
+  },
+  {
+    teammates: [
+      "hisui",
+      "yuki"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.894
+  },
+  {
+    teammates: [
+      "hisui",
+      "isol"
+    ],
+    candidate: "vanya",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.894
+  },
+  {
+    teammates: [
+      "fiora",
+      "yumin"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.894
   },
   {
     teammates: [
@@ -12668,99 +13064,195 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "aiden",
-      "lenox"
+      "garnet",
+      "william"
     ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.671
-  },
-  {
-    teammates: [
-      "adela",
-      "craver"
-    ],
-    candidate: "hart",
+    candidate: "fiora",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.671
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "sua",
-      "yan"
+      "estelle",
+      "zahir"
     ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.671
-  },
-  {
-    teammates: [
-      "darko",
-      "priya"
-    ],
-    candidate: "hart",
+    candidate: "fiora",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.671
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "lucia",
-      "sho"
+      "adriana",
+      "daniel"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "katja",
+      "mirka"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "darko",
+      "isol"
+    ],
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.392
+  },
+  {
+    teammates: [
+      "eleven",
+      "meissa"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.392
+  },
+  {
+    teammates: [
+      "daniel",
+      "nicky"
     ],
     candidate: "nadine",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.671
+    oneTrickRatio: 0.392
   },
   {
     teammates: [
-      "garnet",
-      "henry"
+      "elena",
+      "karla"
     ],
-    candidate: "nadine",
+    candidate: "adriana",
     games: 1,
-    avgPlacement: 3,
-    winRate: 0,
+    avgPlacement: 1,
+    winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.671
+    oneTrickRatio: 0.392
   },
   {
     teammates: [
       "alex",
-      "barbara"
+      "silvia"
     ],
-    candidate: "hart",
+    candidate: "rozzi",
     games: 1,
-    avgPlacement: 3,
+    avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.671
+    oneTrickRatio: 0.392
   },
   {
     teammates: [
-      "bernice",
-      "mirka"
+      "markus",
+      "rozzi"
     ],
-    candidate: "nadine",
+    candidate: "adriana",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.392
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "rio"
+    ],
+    candidate: "coreline",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.671
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "alex",
+      "bernice"
+    ],
+    candidate: "coreline",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "chiara",
+      "lucia"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "fiora",
+      "piolo"
+    ],
+    candidate: "coreline",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "kenneth"
+    ],
+    candidate: "coreline",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "mirka",
+      "nadine"
+    ],
+    candidate: "coreline",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.378
   },
   {
     teammates: [
@@ -12896,87 +13388,339 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "lucia",
-      "rio"
+      "adela",
+      "ian"
     ],
-    candidate: "lenox",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.602
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "william"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.602
-  },
-  {
-    teammates: [
-      "eva",
-      "katja"
-    ],
-    candidate: "lenox",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.602
-  },
-  {
-    teammates: [
-      "mirka",
-      "rozzi"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.602
-  },
-  {
-    teammates: [
-      "bianca",
-      "hyunwoo"
-    ],
-    candidate: "nathapon",
+    candidate: "estelle",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.602
+    oneTrickRatio: 0.518
   },
   {
     teammates: [
-      "li_dailin",
-      "mirka"
+      "hyunwoo",
+      "kenneth"
+    ],
+    candidate: "leni",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.518
+  },
+  {
+    teammates: [
+      "henry",
+      "rio"
+    ],
+    candidate: "seres",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.518
+  },
+  {
+    teammates: [
+      "priya",
+      "silvia"
+    ],
+    candidate: "markus",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.518
+  },
+  {
+    teammates: [
+      "meissa",
+      "yan"
+    ],
+    candidate: "estelle",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.518
+  },
+  {
+    teammates: [
+      "irem",
+      "luke"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.518
+  },
+  {
+    teammates: [
+      "alonso",
+      "nia"
+    ],
+    candidate: "piolo",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.518
+  },
+  {
+    teammates: [
+      "eleven",
+      "rio"
     ],
     candidate: "nathapon",
     games: 1,
-    avgPlacement: 3,
+    avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.602
+    oneTrickRatio: 0.518
   },
   {
     teammates: [
-      "celine",
-      "katja"
+      "alex",
+      "jenny"
     ],
-    candidate: "sissela",
+    candidate: "adela",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.602
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "fenrir",
+      "hisui"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "estelle",
+      "ian"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "alex",
+      "cathy"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "daniel",
+      "debi_marlene"
+    ],
+    candidate: "yuki",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "kenneth",
+      "meissa"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "abigail",
+      "emma"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "tia",
+      "zahir"
+    ],
+    candidate: "hart",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "echion",
+      "zahir"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "craver",
+      "istvan"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "eva",
+      "nathapon"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "adina",
+      "yan"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "craver",
+      "ian"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "rozzi"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "yan"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "aya",
+      "bianca"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "fenrir",
+      "li_dailin"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "estelle",
+      "sissela"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "hart",
+      "yumin"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "hart",
+      "haze"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -13160,75 +13904,123 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "daniel",
-      "shoichi"
+      "hart",
+      "istvan"
     ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "abigail",
-      "elena"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "bianca",
-      "nadine"
-    ],
-    candidate: "magnus",
+    candidate: "felix",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.426
+    oneTrickRatio: 0.456
   },
   {
     teammates: [
-      "barbara",
-      "isol"
+      "justina",
+      "yan"
     ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.426
-  },
-  {
-    teammates: [
-      "meissa",
-      "shirin"
-    ],
-    candidate: "isol",
+    candidate: "craver",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.426
+    oneTrickRatio: 0.456
   },
   {
     teammates: [
-      "rio",
-      "sissela"
+      "lenore",
+      "lenox"
     ],
-    candidate: "magnus",
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.456
+  },
+  {
+    teammates: [
+      "charlotte",
+      "lenore"
+    ],
+    candidate: "felix",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.426
+    oneTrickRatio: 0.456
+  },
+  {
+    teammates: [
+      "craver",
+      "piolo"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.456
+  },
+  {
+    teammates: [
+      "bihyung",
+      "leni"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.456
+  },
+  {
+    teammates: [
+      "craver",
+      "luke"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.456
+  },
+  {
+    teammates: [
+      "elena",
+      "felix"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.456
+  },
+  {
+    teammates: [
+      "arda",
+      "shoichi"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.456
+  },
+  {
+    teammates: [
+      "darko",
+      "karla"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.456
   },
   {
     teammates: [
@@ -13316,90 +14108,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "craver",
-      "nia"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isaac",
-      "istvan"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "barbara",
-      "shoichi"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "garnet",
-      "hart"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "celine",
-      "garnet"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "tsubame",
-      "yuki"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "daniel",
-      "sua"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
       "alex",
       "debi_marlene"
     ],
@@ -13460,6 +14168,246 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "isol",
+      "lucia"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "blair",
+      "luke"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "elena",
+      "martina"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "fiora",
+      "hyunwoo"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "shoichi"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "piolo"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "cathy",
+      "haze"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "aiden",
+      "justina"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "chloe",
+      "magnus"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "vanya",
+      "yuki"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "tia",
+      "yuki"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "mai"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "estelle"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "lucia",
+      "rozzi"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "blair",
+      "li_dailin"
+    ],
+    candidate: "tsubame",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "alex",
+      "shoichi"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.652
+  },
+  {
+    teammates: [
+      "aya",
+      "kenneth"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.652
+  },
+  {
+    teammates: [
+      "craver",
+      "kenneth"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.652
+  },
+  {
+    teammates: [
+      "ian",
+      "seres"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.652
+  },
+  {
+    teammates: [
+      "adina",
+      "chloe"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.652
+  },
+  {
+    teammates: [
       "chiara",
       "leon"
     ],
@@ -13493,6 +14441,54 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.849
+  },
+  {
+    teammates: [
+      "justina",
+      "markus"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "laura",
+      "shirin"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "blair",
+      "ian"
+    ],
+    candidate: "tsubame",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "justina",
+      "zahir"
+    ],
+    candidate: "coreline",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.386
   },
   {
     teammates: [
@@ -13544,279 +14540,63 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "craver",
-      "markus"
+      "henry",
+      "vanya"
     ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "isaac",
-      "nathapon"
-    ],
-    candidate: "jackie",
+    candidate: "karla",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.485
+    oneTrickRatio: 0.524
   },
   {
     teammates: [
-      "felix",
-      "rozzi"
+      "blair",
+      "piolo"
     ],
-    candidate: "charlotte",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "craver",
-      "laura"
-    ],
-    candidate: "jackie",
+    candidate: "emma",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.485
+    oneTrickRatio: 0.524
   },
   {
     teammates: [
-      "ian",
-      "shoichi"
+      "adina",
+      "elena"
     ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "hisui",
-      "leon"
-    ],
-    candidate: "katja",
+    candidate: "karla",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.481
+    oneTrickRatio: 0.524
   },
   {
     teammates: [
-      "eleven",
-      "meissa"
+      "adina",
+      "irem"
     ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "luke",
-      "mirka"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "nicky",
-      "rozzi"
-    ],
-    candidate: "haze",
+    candidate: "garnet",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.495
+    oneTrickRatio: 0.524
   },
   {
     teammates: [
-      "hyunwoo",
+      "blair",
       "nicky"
-    ],
-    candidate: "william",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "bihyung",
-      "leon"
-    ],
-    candidate: "theodore",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "hart",
-      "isol"
-    ],
-    candidate: "haze",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "eleven",
-      "hyejin"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "craver",
-      "tia"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "craver",
-      "nicky"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "eleven",
-      "magnus"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "adela",
-      "ian"
-    ],
-    candidate: "estelle",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.518
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "kenneth"
     ],
     candidate: "leni",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.518
-  },
-  {
-    teammates: [
-      "henry",
-      "rio"
-    ],
-    candidate: "seres",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.518
-  },
-  {
-    teammates: [
-      "priya",
-      "silvia"
-    ],
-    candidate: "markus",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.518
-  },
-  {
-    teammates: [
-      "meissa",
-      "yan"
-    ],
-    candidate: "estelle",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.518
-  },
-  {
-    teammates: [
-      "irem",
-      "luke"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.518
-  },
-  {
-    teammates: [
-      "alonso",
-      "nia"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.518
+    oneTrickRatio: 0.524
   },
   {
     teammates: [
@@ -13952,6 +14732,42 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "kenneth",
+      "yan"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "magnus",
+      "shoichi"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "adina",
+      "craver"
+    ],
+    candidate: "hart",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
       "felix",
       "piolo"
     ],
@@ -14033,174 +14849,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.864
-  },
-  {
-    teammates: [
-      "leon",
-      "tia"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.985
-  },
-  {
-    teammates: [
-      "craver",
-      "fiora"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.985
-  },
-  {
-    teammates: [
-      "eleven",
-      "rio"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.985
-  },
-  {
-    teammates: [
-      "adriana",
-      "magnus"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.985
-  },
-  {
-    teammates: [
-      "chiara",
-      "seres"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.985
-  },
-  {
-    teammates: [
-      "lenore",
-      "lenox"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.449
-  },
-  {
-    teammates: [
-      "charlotte",
-      "lenore"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.449
-  },
-  {
-    teammates: [
-      "craver",
-      "piolo"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.449
-  },
-  {
-    teammates: [
-      "bihyung",
-      "leni"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.449
-  },
-  {
-    teammates: [
-      "craver",
-      "luke"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.449
-  },
-  {
-    teammates: [
-      "elena",
-      "felix"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.449
-  },
-  {
-    teammates: [
-      "arda",
-      "shoichi"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.449
-  },
-  {
-    teammates: [
-      "darko",
-      "karla"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.449
-  },
-  {
-    teammates: [
-      "leni",
-      "markus"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.449
   },
   {
     teammates: [
@@ -14288,87 +14936,87 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "abigail",
-      "lucia"
+      "cathy",
+      "meissa"
     ],
-    candidate: "estelle",
+    candidate: "leon",
     games: 1,
-    avgPlacement: 2,
-    winRate: 0,
+    avgPlacement: 1,
+    winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.436
   },
   {
     teammates: [
-      "hyunwoo",
+      "fiora",
+      "luke"
+    ],
+    candidate: "leon",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.436
+  },
+  {
+    teammates: [
+      "jackie",
+      "leni"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.436
+  },
+  {
+    teammates: [
+      "bianca",
+      "estelle"
+    ],
+    candidate: "leon",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.436
+  },
+  {
+    teammates: [
+      "bihyung",
+      "theodore"
+    ],
+    candidate: "leon",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.436
+  },
+  {
+    teammates: [
+      "hyejin",
       "jackie"
     ],
-    candidate: "leni",
+    candidate: "leon",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "adela",
-      "alex"
-    ],
-    candidate: "cathy",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "kenneth",
-      "nia"
-    ],
-    candidate: "cathy",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "daniel",
-      "yuki"
-    ],
-    candidate: "cathy",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "blair",
-      "jenny"
-    ],
-    candidate: "cathy",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.436
   },
   {
     teammates: [
       "adriana",
-      "debi_marlene"
+      "laura"
     ],
-    candidate: "estelle",
+    candidate: "hyunwoo",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
+    avgPlacement: 3,
+    winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.436
   },
   {
     teammates: [
@@ -14552,6 +15200,66 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "jackie",
+      "markus"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "magnus",
+      "shoichi"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "lenox",
+      "lucia"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "fiora",
+      "shirin"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "hyunwoo",
+      "magnus"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
       "felix",
       "mai"
     ],
@@ -14633,6 +15341,126 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.906
+  },
+  {
+    teammates: [
+      "craver",
+      "hyunwoo"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "blair",
+      "emma"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "istvan",
+      "yan"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "daniel",
+      "emma"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "estelle",
+      "felix"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "karla",
+      "sissela"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "isol",
+      "rio"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "priya",
+      "sissela"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "isol",
+      "martina"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "adina",
+      "rozzi"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.531
   },
   {
     teammates: [
@@ -14729,66 +15557,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "camilo",
-      "fenrir"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.397
-  },
-  {
-    teammates: [
-      "elena",
-      "kenneth"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.397
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "hart"
-    ],
-    candidate: "yuki",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.397
-  },
-  {
-    teammates: [
-      "abigail",
-      "garnet"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.397
-  },
-  {
-    teammates: [
-      "daniel",
-      "luke"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.397
   },
   {
     teammates: [
@@ -15044,6 +15812,150 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "hyunwoo",
+      "shirin"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "william",
+      "yan"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "hart",
+      "ian"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "ian",
+      "lenox"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "alonso",
+      "yumin"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "blair",
+      "rozzi"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "zahir"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "daniel",
+      "rozzi"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "luke",
+      "silvia"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "chiara",
+      "felix"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "aya",
+      "debi_marlene"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "istvan",
+      "yumin"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
       "luke",
       "rozzi"
     ],
@@ -15062,6 +15974,18 @@ export const rankerCompositionStats = [
     candidate: "silvia",
     games: 1,
     avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.718
+  },
+  {
+    teammates: [
+      "bernice",
+      "coreline"
+    ],
+    candidate: "silvia",
+    games: 1,
+    avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.718
@@ -15101,150 +16025,6 @@ export const rankerCompositionStats = [
     winRate: 1,
     top3Rate: 1,
     oneTrickRatio: 0.718
-  },
-  {
-    teammates: [
-      "martina",
-      "nadine"
-    ],
-    candidate: "alex",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "leni"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "isaac",
-      "shoichi"
-    ],
-    candidate: "alex",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "lenore",
-      "martina"
-    ],
-    candidate: "alex",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "lucia",
-      "shoichi"
-    ],
-    candidate: "alex",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "coreline",
-      "lenox"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.46
-  },
-  {
-    teammates: [
-      "fenrir",
-      "nathapon"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.46
-  },
-  {
-    teammates: [
-      "kenneth",
-      "nia"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.46
-  },
-  {
-    teammates: [
-      "justina",
-      "seres"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.46
-  },
-  {
-    teammates: [
-      "kenneth",
-      "leon"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.46
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "felix"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.46
-  },
-  {
-    teammates: [
-      "craver",
-      "sissela"
-    ],
-    candidate: "hart",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.46
   },
   {
     teammates: [
@@ -15344,99 +16124,183 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "craver",
-      "li_dailin"
+      "hisui",
+      "zahir"
     ],
-    candidate: "debi_marlene",
+    candidate: "seres",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "abigail",
+      "bianca"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "leni"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "jenny"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "ian",
+      "piolo"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "estelle",
+      "rio"
+    ],
+    candidate: "yan",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.916
+    oneTrickRatio: 0.794
   },
   {
     teammates: [
-      "eleven",
+      "estelle",
+      "haze"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.794
+  },
+  {
+    teammates: [
+      "aiden",
+      "nathapon"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.794
+  },
+  {
+    teammates: [
+      "isol",
+      "karla"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.794
+  },
+  {
+    teammates: [
+      "piolo",
+      "william"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.794
+  },
+  {
+    teammates: [
+      "camilo",
+      "chloe"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.794
+  },
+  {
+    teammates: [
+      "alonso",
+      "katja"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.794
+  },
+  {
+    teammates: [
+      "silvia",
+      "tsubame"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.794
+  },
+  {
+    teammates: [
+      "alonso",
       "yumin"
     ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.916
-  },
-  {
-    teammates: [
-      "isaac",
-      "martina"
-    ],
-    candidate: "debi_marlene",
+    candidate: "yan",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.916
+    oneTrickRatio: 0.794
   },
   {
     teammates: [
-      "fiora",
-      "silvia"
+      "li_dailin",
+      "rio"
     ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.916
-  },
-  {
-    teammates: [
-      "daniel",
-      "sissela"
-    ],
-    candidate: "debi_marlene",
+    candidate: "markus",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.916
-  },
-  {
-    teammates: [
-      "daniel",
-      "isaac"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.916
-  },
-  {
-    teammates: [
-      "jackie",
-      "lenore"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.916
-  },
-  {
-    teammates: [
-      "meissa",
-      "nicky"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.916
+    oneTrickRatio: 0.794
   },
   {
     teammates: [
@@ -15500,12 +16364,120 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "mirka",
+      "tia"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.789
+  },
+  {
+    teammates: [
+      "william",
+      "yan"
+    ],
+    candidate: "sissela",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "li_dailin"
+    ],
+    candidate: "leni",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "meissa",
+      "mirka"
+    ],
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "estelle",
+      "william"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "alonso",
+      "emma"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "nicky",
+      "priya"
+    ],
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "darko",
+      "debi_marlene"
+    ],
+    candidate: "leni",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
       "eleven",
       "yan"
     ],
     candidate: "craver",
     games: 1,
     avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.535
+  },
+  {
+    teammates: [
+      "echion",
+      "rozzi"
+    ],
+    candidate: "shirin",
+    games: 1,
+    avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
     oneTrickRatio: 0.535
@@ -15656,471 +16628,279 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "tia",
-      "yumin"
+      "martina",
+      "shirin"
     ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.585
-  },
-  {
-    teammates: [
-      "elena",
-      "karla"
-    ],
-    candidate: "shirin",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.585
-  },
-  {
-    teammates: [
-      "bihyung",
-      "yumin"
-    ],
-    candidate: "shirin",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.585
-  },
-  {
-    teammates: [
-      "lucia",
-      "yan"
-    ],
-    candidate: "luke",
+    candidate: "debi_marlene",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.585
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "meissa",
+      "barbara",
+      "haze"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "aya",
+      "lucia"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "chiara",
+      "craver"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "jackie",
+      "zahir"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "nadine",
       "sissela"
     ],
-    candidate: "luke",
+    candidate: "debi_marlene",
     games: 1,
-    avgPlacement: 3,
-    winRate: 0,
+    avgPlacement: 1,
+    winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.585
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "alex",
-      "jenny"
+      "karla",
+      "katja"
     ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.815
-  },
-  {
-    teammates: [
-      "fenrir",
-      "hisui"
-    ],
-    candidate: "adela",
+    candidate: "sho",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.815
+    oneTrickRatio: 0.932
   },
   {
     teammates: [
-      "estelle",
-      "ian"
+      "vanya",
+      "yan"
     ],
-    candidate: "adela",
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "magnus",
+      "markus"
+    ],
+    candidate: "sho",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.815
+    oneTrickRatio: 0.932
   },
   {
     teammates: [
-      "alex",
-      "cathy"
+      "alonso",
+      "jackie"
     ],
-    candidate: "adela",
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "yumin"
+    ],
+    candidate: "sho",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.815
+    oneTrickRatio: 0.932
   },
   {
     teammates: [
-      "daniel",
-      "debi_marlene"
+      "adriana",
+      "jackie"
+    ],
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "piolo",
+      "yumin"
+    ],
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "isaac"
+    ],
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "aya",
+      "li_dailin"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "nicky",
+      "theodore"
+    ],
+    candidate: "darko",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "camilo",
+      "karla"
+    ],
+    candidate: "yuki",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "hisui",
+      "jenny"
+    ],
+    candidate: "yuki",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "hart",
+      "yan"
     ],
     candidate: "yuki",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.815
-  },
-  {
-    teammates: [
-      "kenneth",
-      "meissa"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.815
-  },
-  {
-    teammates: [
-      "abigail",
-      "emma"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.815
-  },
-  {
-    teammates: [
-      "isol",
-      "luke"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "celine",
-      "craver"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "emma",
-      "fenrir"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "bernice",
-      "luke"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "isol",
-      "markus"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "chloe",
-      "sissela"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "bianca",
-      "debi_marlene"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "aiden",
-      "irem"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "isol",
-      "laura"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "aya",
-      "haze"
-    ],
-    candidate: "markus",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "aiden",
-      "lucia"
-    ],
-    candidate: "markus",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "aya",
-      "kenneth"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "craver",
-      "kenneth"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "ian",
-      "seres"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "lucia",
-      "luke"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "leni",
-      "yuki"
-    ],
-    candidate: "markus",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.434
-  },
-  {
-    teammates: [
-      "aya",
-      "garnet"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.434
-  },
-  {
-    teammates: [
-      "rozzi",
-      "zahir"
-    ],
-    candidate: "markus",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.434
+    oneTrickRatio: 0.432
   },
   {
     teammates: [
       "adriana",
-      "hyejin"
+      "karla"
     ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.434
-  },
-  {
-    teammates: [
-      "justina",
-      "rio"
-    ],
-    candidate: "echion",
+    candidate: "li_dailin",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.434
+    oneTrickRatio: 0.733
   },
   {
     teammates: [
-      "elena",
-      "leon"
+      "haze",
+      "isol"
     ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.549
-  },
-  {
-    teammates: [
-      "craver",
-      "estelle"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.549
-  },
-  {
-    teammates: [
-      "aya",
-      "lenox"
-    ],
-    candidate: "justina",
+    candidate: "li_dailin",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.549
+    oneTrickRatio: 0.733
   },
   {
     teammates: [
-      "rio",
-      "rozzi"
+      "kenneth",
+      "martina"
     ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.549
-  },
-  {
-    teammates: [
-      "craver",
-      "felix"
-    ],
-    candidate: "nicky",
+    candidate: "li_dailin",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.549
+    oneTrickRatio: 0.733
   },
   {
     teammates: [
-      "fiora",
-      "rio"
+      "luke",
+      "theodore"
     ],
-    candidate: "nicky",
+    candidate: "li_dailin",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.549
-  },
-  {
-    teammates: [
-      "estelle",
-      "tsubame"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.549
+    oneTrickRatio: 0.733
   },
   {
     teammates: [
@@ -16256,186 +17036,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "nadine",
-      "rio"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "alex",
-      "sua"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "craver",
-      "markus"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "leni"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "nathapon",
-      "yuki"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "rio"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "luke",
-      "tia"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "haze",
-      "tia"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "aya",
-      "bihyung"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "hisui",
-      "ian"
-    ],
-    candidate: "hyejin",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
-      "ian",
-      "meissa"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
-      "lucia",
-      "vanya"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
-      "cathy",
-      "meissa"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
-      "lucia",
-      "sissela"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
-      "abigail",
-      "mirka"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
       "jackie",
       "lenore"
     ],
@@ -16532,243 +17132,75 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "estelle",
-      "piolo"
+      "alex",
+      "tsubame"
     ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.443
-  },
-  {
-    teammates: [
-      "adriana",
-      "mai"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.443
-  },
-  {
-    teammates: [
-      "daniel",
-      "luke"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.443
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "yuki"
-    ],
-    candidate: "lucia",
+    candidate: "debi_marlene",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.443
+    oneTrickRatio: 0.641
   },
   {
     teammates: [
-      "craver",
-      "emma"
+      "alex",
+      "shoichi"
     ],
-    candidate: "yuki",
+    candidate: "debi_marlene",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
+    avgPlacement: 2,
+    winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.443
+    oneTrickRatio: 0.641
   },
   {
     teammates: [
       "rozzi",
-      "yan"
+      "sissela"
     ],
-    candidate: "yuki",
+    candidate: "debi_marlene",
     games: 1,
-    avgPlacement: 1,
-    winRate: 1,
+    avgPlacement: 2,
+    winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.443
-  },
-  {
-    teammates: [
-      "isaac",
-      "yumin"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.641
   },
   {
     teammates: [
       "lucia",
       "mai"
     ],
-    candidate: "aiden",
+    candidate: "debi_marlene",
     games: 1,
-    avgPlacement: 3,
-    winRate: 0,
+    avgPlacement: 1,
+    winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.641
   },
   {
     teammates: [
-      "jackie",
-      "theodore"
+      "lucia",
+      "yuki"
     ],
-    candidate: "aiden",
+    candidate: "debi_marlene",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.641
   },
   {
     teammates: [
       "debi_marlene",
-      "hyunwoo"
+      "ian"
     ],
-    candidate: "aiden",
+    candidate: "lucia",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "daniel",
-      "rozzi"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "magnus",
-      "meissa"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "adriana",
-      "karla"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "echion",
-      "nicky"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "lenox",
-      "lucia"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "fiora",
-      "shirin"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "magnus"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "ian",
-      "nia"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "eleven",
-      "meissa"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "blair",
-      "nia"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
+    oneTrickRatio: 0.597
   },
   {
     teammates: [
@@ -16928,114 +17360,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "hart",
-      "ian"
-    ],
-    candidate: "li_dailin",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "ian",
-      "lenox"
-    ],
-    candidate: "li_dailin",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "alonso",
-      "yumin"
-    ],
-    candidate: "li_dailin",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "blair",
-      "rozzi"
-    ],
-    candidate: "kenneth",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "rio"
-    ],
-    candidate: "kenneth",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "abigail",
-      "henry"
-    ],
-    candidate: "li_dailin",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "camilo",
-      "istvan"
-    ],
-    candidate: "li_dailin",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "celine",
-      "rozzi"
-    ],
-    candidate: "li_dailin",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "daniel",
-      "hyunwoo"
-    ],
-    candidate: "li_dailin",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
       "debi_marlene",
       "meissa"
     ],
@@ -17120,6 +17444,66 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "adela",
+      "justina"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
+      "darko",
+      "eva"
+    ],
+    candidate: "chiara",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
+      "jackie",
+      "seres"
+    ],
+    candidate: "chiara",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
+      "seres",
+      "yuki"
+    ],
+    candidate: "chiara",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
+      "mirka",
+      "nadine"
+    ],
+    candidate: "chiara",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
       "alex",
       "silvia"
     ],
@@ -17180,111 +17564,111 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "estelle",
+      "chiara",
+      "shoichi"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.717
+  },
+  {
+    teammates: [
+      "adina",
       "haze"
     ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "aiden",
-      "nathapon"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "isol",
-      "karla"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "piolo",
-      "william"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "camilo",
-      "chloe"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "alonso",
-      "katja"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "silvia",
-      "tsubame"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "alonso",
-      "yumin"
-    ],
-    candidate: "yan",
+    candidate: "hyejin",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.717
+  },
+  {
+    teammates: [
+      "hart",
+      "karla"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.717
   },
   {
     teammates: [
       "li_dailin",
       "rio"
     ],
-    candidate: "markus",
+    candidate: "hyejin",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.717
+  },
+  {
+    teammates: [
+      "ian",
+      "yan"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.717
+  },
+  {
+    teammates: [
+      "estelle",
+      "rio"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.717
+  },
+  {
+    teammates: [
+      "henry",
+      "martina"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.717
+  },
+  {
+    teammates: [
+      "isaac",
+      "leon"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.717
+  },
+  {
+    teammates: [
+      "istvan",
+      "shirin"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.717
   },
   {
     teammates: [
@@ -17326,6 +17710,18 @@ export const rankerCompositionStats = [
     teammates: [
       "blair",
       "mai"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.63
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "isaac"
     ],
     candidate: "jackie",
     games: 1,
@@ -17420,6 +17816,174 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "blair",
+      "rozzi"
+    ],
+    candidate: "barbara",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "charlotte",
+      "irem"
+    ],
+    candidate: "shirin",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "aiden",
+      "mirka"
+    ],
+    candidate: "barbara",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "craver",
+      "hart"
+    ],
+    candidate: "sissela",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "alex",
+      "zahir"
+    ],
+    candidate: "barbara",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "alex",
+      "camilo"
+    ],
+    candidate: "tsubame",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "haze",
+      "tia"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "lenox",
+      "nathapon"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "lucia",
+      "meissa"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "chiara",
+      "shirin"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "estelle",
+      "tia"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "li_dailin",
+      "shoichi"
+    ],
+    candidate: "mai",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "fenrir",
+      "jenny"
+    ],
+    candidate: "estelle",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "hyunwoo",
+      "shoichi"
+    ],
+    candidate: "leni",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
       "emma",
       "meissa"
     ],
@@ -17468,18 +18032,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "nadine",
-      "nicky"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.366
-  },
-  {
-    teammates: [
       "seres",
       "shoichi"
     ],
@@ -17489,6 +18041,330 @@ export const rankerCompositionStats = [
     winRate: 1,
     top3Rate: 1,
     oneTrickRatio: 0.366
+  },
+  {
+    teammates: [
+      "nicky",
+      "sissela"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "tsubame",
+      "yuki"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "eleven",
+      "rozzi"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "blair",
+      "daniel"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "fiora",
+      "karla"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "chloe",
+      "craver"
+    ],
+    candidate: "istvan",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "isaac",
+      "mai"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "fiora",
+      "seres"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "aya",
+      "estelle"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "istvan",
+      "rozzi"
+    ],
+    candidate: "ian",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "craver",
+      "echion"
+    ],
+    candidate: "barbara",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "hisui",
+      "hyejin"
+    ],
+    candidate: "ian",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "emma",
+      "meissa"
+    ],
+    candidate: "ian",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "mirka",
+      "rozzi"
+    ],
+    candidate: "ian",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "li_dailin",
+      "mirka"
+    ],
+    candidate: "yumin",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "karla",
+      "rio"
+    ],
+    candidate: "estelle",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "craver",
+      "li_dailin"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "eleven",
+      "yumin"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "isaac",
+      "martina"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "fiora",
+      "silvia"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "daniel",
+      "sissela"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "daniel",
+      "isaac"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "camilo",
+      "estelle"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "estelle",
+      "laura"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "eleven",
+      "rozzi"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "felix",
+      "ian"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "camilo",
+      "chloe"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -17612,6 +18488,102 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "irem",
+      "luke"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.516
+  },
+  {
+    teammates: [
+      "leon",
+      "zahir"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.516
+  },
+  {
+    teammates: [
+      "hyejin",
+      "luke"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.516
+  },
+  {
+    teammates: [
+      "felix",
+      "fiora"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.516
+  },
+  {
+    teammates: [
+      "hyejin",
+      "lenore"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.449
+  },
+  {
+    teammates: [
+      "bianca",
+      "yuki"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.449
+  },
+  {
+    teammates: [
+      "estelle",
+      "isaac"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.449
+  },
+  {
+    teammates: [
+      "aiden",
+      "karla"
+    ],
+    candidate: "elena",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.449
+  },
+  {
+    teammates: [
       "nia",
       "yan"
     ],
@@ -17660,6 +18632,18 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "chiara",
+      "yan"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.697
+  },
+  {
+    teammates: [
       "priya",
       "vanya"
     ],
@@ -17672,111 +18656,75 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "chiara",
-      "yumin"
-    ],
-    candidate: "seres",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "craver",
-      "eleven"
-    ],
-    candidate: "tia",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "markus",
-      "yumin"
-    ],
-    candidate: "tia",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "celine",
-      "markus"
-    ],
-    candidate: "tia",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "kenneth",
+      "daniel",
       "shoichi"
     ],
-    candidate: "mai",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "aya",
-      "ian"
-    ],
-    candidate: "estelle",
+    candidate: "aiden",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.6
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "chloe",
-      "craver"
+      "abigail",
+      "elena"
     ],
-    candidate: "haze",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "yuki"
-    ],
-    candidate: "haze",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "camilo",
-      "ian"
-    ],
-    candidate: "leni",
+    candidate: "aiden",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.6
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "hisui",
+      "ian"
+    ],
+    candidate: "isaac",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.529
+  },
+  {
+    teammates: [
+      "adriana",
+      "li_dailin"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.529
+  },
+  {
+    teammates: [
+      "magnus",
+      "tsubame"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.529
+  },
+  {
+    teammates: [
+      "chiara",
+      "karla"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.529
   },
   {
     teammates: [
@@ -17864,186 +18812,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "katja"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "fenrir",
-      "yan"
-    ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "adriana",
-      "blair"
-    ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "luke"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "hart",
-      "sua"
-    ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "craver",
-      "debi_marlene"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "isol",
-      "li_dailin"
-    ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "lucia",
-      "mai"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "lucia",
-      "yuki"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "chiara",
-      "yan"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "hart",
-      "yuki"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "jackie"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "jackie",
-      "seres"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "craver",
-      "elena"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "jackie",
-      "leon"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
       "henry",
       "katja"
     ],
@@ -18128,6 +18896,42 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "adriana",
+      "yuki"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.987
+  },
+  {
+    teammates: [
+      "emma",
+      "luke"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.987
+  },
+  {
+    teammates: [
+      "hart",
+      "shoichi"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.987
+  },
+  {
+    teammates: [
       "kenneth",
       "rio"
     ],
@@ -18164,30 +18968,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "barbara",
-      "bihyung"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.476
-  },
-  {
-    teammates: [
-      "craver",
-      "yan"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.476
-  },
-  {
-    teammates: [
       "alex",
       "estelle"
     ],
@@ -18212,939 +18992,195 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "irem",
-      "luke"
-    ],
-    candidate: "nia",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.516
-  },
-  {
-    teammates: [
-      "leon",
-      "zahir"
-    ],
-    candidate: "nia",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.516
-  },
-  {
-    teammates: [
-      "hyejin",
-      "luke"
-    ],
-    candidate: "nia",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.516
-  },
-  {
-    teammates: [
-      "felix",
-      "fiora"
-    ],
-    candidate: "nia",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.516
-  },
-  {
-    teammates: [
-      "felix",
-      "li_dailin"
-    ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.861
-  },
-  {
-    teammates: [
       "debi_marlene",
-      "yumin"
+      "meissa"
     ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.861
-  },
-  {
-    teammates: [
-      "markus",
-      "silvia"
-    ],
-    candidate: "priya",
+    candidate: "yan",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.861
-  },
-  {
-    teammates: [
-      "celine",
-      "craver"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.861
-  },
-  {
-    teammates: [
-      "bihyung",
-      "haze"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.861
-  },
-  {
-    teammates: [
-      "hisui",
-      "jackie"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "chiara",
-      "hart"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "blair",
-      "yan"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "piolo",
-      "yuki"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "camilo",
-      "garnet"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "craver",
-      "haze"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.455
   },
   {
     teammates: [
       "justina",
-      "william"
+      "meissa"
     ],
-    candidate: "aya",
+    candidate: "markus",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "bianca",
-      "hart"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "hart",
-      "sissela"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "estelle",
-      "tia"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "laura",
-      "nicky"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "adriana",
-      "hart"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "adina",
-      "blair"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "emma",
-      "shoichi"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "blair",
-      "isol"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "felix",
-      "mirka"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "estelle",
-      "lenore"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "alex",
-      "yuki"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "estelle",
-      "piolo"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "fiora",
-      "yan"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "karla",
-      "william"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "elena",
-      "sua"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "adela",
-      "fiora"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "lucia",
-      "sissela"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "cathy",
-      "luke"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "blair",
-      "piolo"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isol",
-      "kenneth"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "camilo",
-      "ian"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "nathapon"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "meissa",
-      "nicky"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "lucia",
-      "yan"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "nia",
-      "shoichi"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "garnet",
-      "lucia"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.399
-  },
-  {
-    teammates: [
-      "craver",
-      "kenneth"
-    ],
-    candidate: "tsubame",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.399
-  },
-  {
-    teammates: [
-      "adina",
-      "emma"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.399
-  },
-  {
-    teammates: [
-      "cathy",
-      "vanya"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.399
-  },
-  {
-    teammates: [
-      "adina",
-      "karla"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.399
-  },
-  {
-    teammates: [
-      "karla",
-      "katja"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "vanya",
-      "yan"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "magnus",
-      "markus"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "alonso",
-      "jackie"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "yumin"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "adriana",
-      "jackie"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "piolo",
-      "yumin"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "isaac"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "daniel",
-      "rozzi"
-    ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.492
-  },
-  {
-    teammates: [
-      "luke",
-      "silvia"
-    ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.492
-  },
-  {
-    teammates: [
-      "chiara",
-      "felix"
-    ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.492
+    oneTrickRatio: 0.455
   },
   {
     teammates: [
       "aya",
-      "debi_marlene"
+      "isol"
     ],
-    candidate: "eleven",
+    candidate: "elena",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.492
+    oneTrickRatio: 0.919
   },
   {
     teammates: [
-      "istvan",
-      "yumin"
+      "eva",
+      "istvan"
     ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.492
-  },
-  {
-    teammates: [
-      "abigail",
-      "hyejin"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.439
-  },
-  {
-    teammates: [
-      "aiden",
-      "hyunwoo"
-    ],
-    candidate: "isaac",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.439
-  },
-  {
-    teammates: [
-      "craver",
-      "leon"
-    ],
-    candidate: "abigail",
+    candidate: "elena",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.439
+    oneTrickRatio: 0.919
   },
   {
     teammates: [
-      "shoichi",
-      "william"
+      "haze",
+      "lucia"
     ],
-    candidate: "hyunwoo",
+    candidate: "elena",
     games: 1,
-    avgPlacement: 2,
+    avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.439
+    oneTrickRatio: 0.919
   },
   {
     teammates: [
-      "chiara",
-      "kenneth"
+      "haze",
+      "rozzi"
     ],
-    candidate: "craver",
+    candidate: "elena",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.919
+  },
+  {
+    teammates: [
+      "haze",
+      "shoichi"
+    ],
+    candidate: "elena",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.919
+  },
+  {
+    teammates: [
+      "haze",
+      "katja"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 3,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.919
+  },
+  {
+    teammates: [
+      "aya",
+      "jenny"
+    ],
+    candidate: "elena",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.352
+    oneTrickRatio: 0.919
+  },
+  {
+    teammates: [
+      "haze",
+      "laura"
+    ],
+    candidate: "elena",
+    games: 1,
+    avgPlacement: 2,
+    winRate: 0,
+    top3Rate: 1,
+    oneTrickRatio: 0.919
   },
   {
     teammates: [
       "emma",
-      "irem"
+      "yan"
     ],
-    candidate: "hart",
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.413
+  },
+  {
+    teammates: [
+      "echion",
+      "nadine"
+    ],
+    candidate: "karla",
     games: 1,
     avgPlacement: 3,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.352
+    oneTrickRatio: 0.413
   },
   {
     teammates: [
-      "daniel",
-      "fenrir"
+      "craver",
+      "nadine"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 1,
+    winRate: 1,
+    top3Rate: 1,
+    oneTrickRatio: 0.413
+  },
+  {
+    teammates: [
+      "mai",
+      "shoichi"
     ],
     candidate: "nadine",
     games: 1,
     avgPlacement: 2,
     winRate: 0,
     top3Rate: 1,
-    oneTrickRatio: 0.352
+    oneTrickRatio: 0.413
   },
   {
     teammates: [
-      "jenny",
-      "piolo"
+      "adela",
+      "emma"
     ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "hart",
-      "mirka"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "blair",
-      "luke"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "isol",
-      "tsubame"
-    ],
-    candidate: "emma",
+    candidate: "lucia",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.767
+    oneTrickRatio: 0.413
   },
   {
     teammates: [
-      "hyejin",
-      "markus"
+      "barbara",
+      "fiora"
     ],
-    candidate: "sissela",
+    candidate: "nadine",
     games: 1,
     avgPlacement: 1,
     winRate: 1,
     top3Rate: 1,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "adina",
-      "bihyung"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 1,
-    winRate: 1,
-    top3Rate: 1,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "aiden",
-      "mai"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "estelle",
-      "jenny"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "leon",
-      "nicky"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "craver",
-      "kenneth"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "nicky"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 2,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "craver",
-      "estelle"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 3,
-    winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.52
+    oneTrickRatio: 0.413
   },
   {
     teammates: [
@@ -19184,6 +19220,66 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "charlotte",
+      "hart"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.547
+  },
+  {
+    teammates: [
+      "craver",
+      "william"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.547
+  },
+  {
+    teammates: [
+      "craver",
+      "darko"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.547
+  },
+  {
+    teammates: [
+      "estelle",
+      "meissa"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.547
+  },
+  {
+    teammates: [
+      "craver",
+      "leon"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.547
+  },
+  {
+    teammates: [
       "shoichi",
       "yan"
     ],
@@ -19192,151 +19288,151 @@ export const rankerCompositionStats = [
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.553
+    oneTrickRatio: 0.547
   },
   {
     teammates: [
-      "estelle",
-      "felix"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.553
-  },
-  {
-    teammates: [
-      "adriana",
-      "shoichi"
+      "adina",
+      "shirin"
     ],
     candidate: "debi_marlene",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.553
+    oneTrickRatio: 0.547
   },
   {
     teammates: [
-      "debi_marlene",
-      "seres"
-    ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.553
-  },
-  {
-    teammates: [
-      "fenrir",
-      "li_dailin"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.553
-  },
-  {
-    teammates: [
-      "elena",
-      "felix"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.553
-  },
-  {
-    teammates: [
-      "eva",
-      "hisui"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.934
-  },
-  {
-    teammates: [
-      "aya",
-      "sua"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.934
-  },
-  {
-    teammates: [
-      "aya",
-      "sua"
+      "hisui",
+      "nia"
     ],
     candidate: "blair",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.934
+    oneTrickRatio: 0.914
   },
   {
     teammates: [
-      "craver",
-      "lenox"
+      "emma",
+      "isaac"
     ],
-    candidate: "zahir",
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.914
+  },
+  {
+    teammates: [
+      "emma",
+      "felix"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.914
+  },
+  {
+    teammates: [
+      "eleven",
+      "martina"
+    ],
+    candidate: "craver",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.454
+    oneTrickRatio: 0.914
   },
   {
     teammates: [
-      "isol",
-      "lenox"
+      "eleven",
+      "isaac"
     ],
-    candidate: "katja",
+    candidate: "tsubame",
     games: 1,
-    avgPlacement: 5,
+    avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.454
+    oneTrickRatio: 0.45
   },
   {
     teammates: [
-      "garnet",
-      "istvan"
+      "nicky",
+      "tsubame"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.45
+  },
+  {
+    teammates: [
+      "estelle",
+      "shoichi"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.45
+  },
+  {
+    teammates: [
+      "priya",
+      "rio"
+    ],
+    candidate: "coreline",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.45
+  },
+  {
+    teammates: [
+      "aiden",
+      "estelle"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.45
+  },
+  {
+    teammates: [
+      "eva",
+      "zahir"
     ],
     candidate: "nia",
     games: 1,
-    avgPlacement: 5,
+    avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.454
+    oneTrickRatio: 0.45
   },
   {
     teammates: [
-      "camilo",
-      "hyunwoo"
+      "estelle",
+      "william"
     ],
-    candidate: "adriana",
+    candidate: "coreline",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.454
+    oneTrickRatio: 0.45
   },
   {
     teammates: [
@@ -19373,42 +19469,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.816
-  },
-  {
-    teammates: [
-      "felix",
-      "katja"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "blair",
-      "craver"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "estelle",
-      "shoichi"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -19472,6 +19532,42 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "barbara",
+      "mai"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "echion",
+      "mirka"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "chiara",
+      "leni"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
       "blair",
       "luke"
     ],
@@ -19508,255 +19604,375 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "haze",
-      "kenneth"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "haze",
-      "luke"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "daniel",
-      "rozzi"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "martina"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "fenrir",
-      "meissa"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "haze",
-      "hisui"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "seres"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "fenrir",
-      "tsubame"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.613
-  },
-  {
-    teammates: [
-      "felix",
-      "nia"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.404
-  },
-  {
-    teammates: [
       "hyejin",
-      "leon"
+      "isaac"
     ],
     candidate: "rio",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.404
+    oneTrickRatio: 0.402
   },
   {
     teammates: [
-      "estelle",
-      "isol"
+      "charlotte",
+      "rio"
     ],
-    candidate: "haze",
+    candidate: "justina",
     games: 1,
-    avgPlacement: 6,
+    avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.404
+    oneTrickRatio: 0.402
   },
   {
     teammates: [
-      "bihyung",
-      "luke"
-    ],
-    candidate: "leni",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.404
-  },
-  {
-    teammates: [
-      "estelle",
+      "eleven",
       "sissela"
     ],
     candidate: "rio",
     games: 1,
-    avgPlacement: 7,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.404
+    oneTrickRatio: 0.402
   },
   {
     teammates: [
-      "felix",
-      "luke"
+      "craver",
+      "li_dailin"
     ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.404
-  },
-  {
-    teammates: [
-      "echion",
-      "mirka"
-    ],
-    candidate: "zahir",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.479
-  },
-  {
-    teammates: [
-      "chiara",
-      "leni"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.479
-  },
-  {
-    teammates: [
-      "fiora",
-      "rozzi"
-    ],
-    candidate: "celine",
+    candidate: "adela",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.479
+    oneTrickRatio: 0.402
   },
   {
     teammates: [
-      "daniel",
-      "yuki"
+      "elena",
+      "isol"
     ],
-    candidate: "william",
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.402
+  },
+  {
+    teammates: [
+      "aya",
+      "nia"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "estelle",
+      "rozzi"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "blair",
+      "nia"
+    ],
+    candidate: "laura",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.479
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "blair",
+      "debi_marlene"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "blair",
+      "isaac"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "darko",
+      "isol"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "katja"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "arda",
+      "leon"
+    ],
+    candidate: "laura",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "blair",
+      "charlotte"
+    ],
+    candidate: "jenny",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.585
+  },
+  {
+    teammates: [
+      "abigail",
+      "blair"
+    ],
+    candidate: "tsubame",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.585
+  },
+  {
+    teammates: [
+      "eleven",
+      "piolo"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.585
   },
   {
     teammates: [
       "hisui",
       "hyunwoo"
     ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.585
+  },
+  {
+    teammates: [
+      "estelle",
+      "yan"
+    ],
     candidate: "nadine",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.57
+    oneTrickRatio: 0.585
   },
   {
     teammates: [
-      "debi_marlene",
-      "fenrir"
+      "charlotte",
+      "shirin"
     ],
-    candidate: "nadine",
+    candidate: "jenny",
     games: 1,
-    avgPlacement: 7,
+    avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.57
+    oneTrickRatio: 0.585
   },
   {
     teammates: [
-      "haze",
-      "istvan"
+      "hisui",
+      "lucia"
     ],
-    candidate: "nadine",
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.585
+  },
+  {
+    teammates: [
+      "markus",
+      "rio"
+    ],
+    candidate: "theodore",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.57
+    oneTrickRatio: 0.585
+  },
+  {
+    teammates: [
+      "camilo",
+      "isaac"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "haze",
+      "yan"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "estelle",
+      "lenore"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "craver",
+      "piolo"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "istvan",
+      "nia"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "aiden",
+      "isaac"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "estelle",
+      "yumin"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.655
+  },
+  {
+    teammates: [
+      "elena",
+      "emma"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "elena",
+      "leni"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.878
+  },
+  {
+    teammates: [
+      "karla",
+      "markus"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.878
   },
   {
     teammates: [
@@ -19832,159 +20048,63 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "alonso",
-      "yan"
+      "chloe",
+      "henry"
     ],
-    candidate: "zahir",
+    candidate: "coreline",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.486
+  },
+  {
+    teammates: [
+      "blair",
+      "craver"
+    ],
+    candidate: "fenrir",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.836
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
-      "craver",
-      "eleven"
+      "blair",
+      "seres"
     ],
-    candidate: "zahir",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.836
-  },
-  {
-    teammates: [
-      "bianca",
-      "mirka"
-    ],
-    candidate: "zahir",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.836
-  },
-  {
-    teammates: [
-      "estelle",
-      "isaac"
-    ],
-    candidate: "zahir",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.836
-  },
-  {
-    teammates: [
-      "isaac",
-      "markus"
-    ],
-    candidate: "zahir",
+    candidate: "fenrir",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.836
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
-      "debi_marlene",
+      "felix",
       "fenrir"
     ],
-    candidate: "zahir",
+    candidate: "daniel",
     games: 1,
-    avgPlacement: 8,
+    avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.836
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
-      "hisui",
-      "lenox"
+      "abigail",
+      "elena"
     ],
-    candidate: "zahir",
+    candidate: "fenrir",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.836
-  },
-  {
-    teammates: [
-      "hart",
-      "sissela"
-    ],
-    candidate: "zahir",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.836
-  },
-  {
-    teammates: [
-      "cathy",
-      "hisui"
-    ],
-    candidate: "zahir",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.836
-  },
-  {
-    teammates: [
-      "karla",
-      "markus"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.875
-  },
-  {
-    teammates: [
-      "alonso",
-      "yan"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.875
-  },
-  {
-    teammates: [
-      "isol",
-      "rio"
-    ],
-    candidate: "lenox",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.875
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "sua"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.875
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
@@ -19996,7 +20116,7 @@ export const rankerCompositionStats = [
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.493
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
@@ -20008,120 +20128,252 @@ export const rankerCompositionStats = [
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.493
+    oneTrickRatio: 0.486
   },
   {
     teammates: [
-      "daniel",
-      "estelle"
+      "debi_marlene",
+      "seres"
     ],
-    candidate: "fenrir",
+    candidate: "yumin",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.493
-  },
-  {
-    teammates: [
-      "aiden",
-      "bianca"
-    ],
-    candidate: "fenrir",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.493
-  },
-  {
-    teammates: [
-      "isaac",
-      "yuki"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.493
-  },
-  {
-    teammates: [
-      "aiden",
-      "chiara"
-    ],
-    candidate: "daniel",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.493
-  },
-  {
-    teammates: [
-      "charlotte",
-      "jenny"
-    ],
-    candidate: "daniel",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.493
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "tia"
-    ],
-    candidate: "hisui",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isaac",
-      "lucia"
-    ],
-    candidate: "hisui",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "chiara",
-      "lucia"
-    ],
-    candidate: "hisui",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "kenneth",
-      "rio"
-    ],
-    candidate: "hisui",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.665
   },
   {
     teammates: [
       "echion",
+      "yumin"
+    ],
+    candidate: "darko",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.665
+  },
+  {
+    teammates: [
+      "eleven",
+      "yuki"
+    ],
+    candidate: "yumin",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.665
+  },
+  {
+    teammates: [
+      "echion",
+      "rozzi"
+    ],
+    candidate: "abigail",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.665
+  },
+  {
+    teammates: [
+      "fenrir",
+      "hyunwoo"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.665
+  },
+  {
+    teammates: [
+      "luke",
+      "yumin"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.665
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "estelle"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "charlotte",
+      "lucia"
+    ],
+    candidate: "isol",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "seres",
+      "yumin"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "adela",
+      "lenox"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "magnus",
+      "yumin"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "isaac",
+      "isol"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "barbara",
+      "shoichi"
+    ],
+    candidate: "abigail",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "fenrir",
+      "rio"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.532
+  },
+  {
+    teammates: [
+      "estelle",
+      "lucia"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "alonso",
       "nia"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "hart",
+      "yumin"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "nia",
+      "nicky"
+    ],
+    candidate: "istvan",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "nicky",
+      "zahir"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "hart",
+      "meissa"
+    ],
+    candidate: "jenny",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.515
+  },
+  {
+    teammates: [
+      "seres",
+      "theodore"
     ],
     candidate: "hisui",
     games: 1,
@@ -20133,11 +20385,71 @@ export const rankerCompositionStats = [
   {
     teammates: [
       "barbara",
-      "isaac"
+      "yan"
+    ],
+    candidate: "hisui",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "eva",
+      "kenneth"
     ],
     candidate: "hisui",
     games: 1,
     avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "aya",
+      "luke"
+    ],
+    candidate: "hisui",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "aya",
+      "craver"
+    ],
+    candidate: "hisui",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "adriana",
+      "garnet"
+    ],
+    candidate: "hisui",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "emma",
+      "isaac"
+    ],
+    candidate: "hisui",
+    games: 1,
+    avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 1
@@ -20225,6 +20537,78 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.375
+  },
+  {
+    teammates: [
+      "estelle",
+      "hisui"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "blair",
+      "istvan"
+    ],
+    candidate: "theodore",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "luke",
+      "mirka"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "echion",
+      "haze"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "echion",
+      "tsubame"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "hart",
+      "haze"
+    ],
+    candidate: "zahir",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.839
   },
   {
     teammates: [
@@ -20372,114 +20756,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "seres",
-      "yumin"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "adela",
-      "lenox"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "magnus",
-      "yumin"
-    ],
-    candidate: "william",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "isaac",
-      "isol"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "barbara",
-      "shoichi"
-    ],
-    candidate: "abigail",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "fenrir",
-      "rio"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "karla",
-      "magnus"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "sissela",
-      "yuki"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
-      "bihyung",
-      "debi_marlene"
-    ],
-    candidate: "tsubame",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.526
-  },
-  {
-    teammates: [
       "fenrir",
       "vanya"
     ],
@@ -20612,6 +20888,66 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "haze",
+      "isaac"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "isaac",
+      "priya"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "adriana",
+      "darko"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "rio",
+      "yumin"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
+      "mai",
+      "shoichi"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.908
+  },
+  {
+    teammates: [
       "luke",
       "yumin"
     ],
@@ -20672,6 +21008,18 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "craver",
+      "piolo"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.936
+  },
+  {
+    teammates: [
       "cathy",
       "hisui"
     ],
@@ -20696,303 +21044,135 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "shoichi",
-      "yumin"
+      "alex",
+      "debi_marlene"
     ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.634
-  },
-  {
-    teammates: [
-      "fenrir",
-      "li_dailin"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.634
-  },
-  {
-    teammates: [
-      "fiora",
-      "leon"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.634
-  },
-  {
-    teammates: [
-      "irem",
-      "istvan"
-    ],
-    candidate: "karla",
+    candidate: "craver",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.634
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
-      "echion",
-      "yumin"
+      "rio",
+      "zahir"
     ],
-    candidate: "darko",
+    candidate: "magnus",
     games: 1,
-    avgPlacement: 4,
+    avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.662
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
       "eleven",
-      "yuki"
+      "silvia"
     ],
-    candidate: "yumin",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.662
-  },
-  {
-    teammates: [
-      "echion",
-      "rozzi"
-    ],
-    candidate: "abigail",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.662
-  },
-  {
-    teammates: [
-      "fenrir",
-      "hyunwoo"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.662
-  },
-  {
-    teammates: [
-      "luke",
-      "yumin"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.662
-  },
-  {
-    teammates: [
-      "luke",
-      "nathapon"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.662
-  },
-  {
-    teammates: [
-      "emma",
-      "lenox"
-    ],
-    candidate: "yumin",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.662
-  },
-  {
-    teammates: [
-      "charlotte",
-      "irem"
-    ],
-    candidate: "tazia",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "adriana",
-      "blair"
-    ],
-    candidate: "tazia",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "barbara",
-      "luke"
-    ],
-    candidate: "tazia",
+    candidate: "craver",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "bihyung",
-      "hisui"
-    ],
-    candidate: "nia",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "tia"
-    ],
-    candidate: "tazia",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "justina",
-      "kenneth"
-    ],
-    candidate: "tazia",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "jackie",
-      "rio"
-    ],
-    candidate: "abigail",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.467
-  },
-  {
-    teammates: [
-      "hart",
-      "meissa"
-    ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.523
-  },
-  {
-    teammates: [
-      "sho",
-      "yan"
-    ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.523
-  },
-  {
-    teammates: [
-      "adina",
-      "istvan"
-    ],
-    candidate: "nicky",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.523
-  },
-  {
-    teammates: [
-      "seres",
-      "zahir"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.523
-  },
-  {
-    teammates: [
-      "ian",
-      "katja"
-    ],
-    candidate: "lenox",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.523
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
       "estelle",
-      "justina"
+      "eva"
     ],
-    candidate: "rozzi",
+    candidate: "laura",
     games: 1,
-    avgPlacement: 4,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.523
+    oneTrickRatio: 0.394
   },
   {
     teammates: [
-      "bianca",
-      "ian"
+      "piolo",
+      "yan"
     ],
-    candidate: "rozzi",
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.485
+  },
+  {
+    teammates: [
+      "echion",
+      "hisui"
+    ],
+    candidate: "cathy",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.523
+    oneTrickRatio: 0.485
+  },
+  {
+    teammates: [
+      "felix",
+      "hyunwoo"
+    ],
+    candidate: "leni",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.485
+  },
+  {
+    teammates: [
+      "jackie",
+      "kenneth"
+    ],
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.485
+  },
+  {
+    teammates: [
+      "blair",
+      "debi_marlene"
+    ],
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.485
+  },
+  {
+    teammates: [
+      "camilo",
+      "debi_marlene"
+    ],
+    candidate: "leni",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.485
+  },
+  {
+    teammates: [
+      "darko",
+      "mai"
+    ],
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.485
   },
   {
     teammates: [
@@ -21068,207 +21248,75 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "estelle",
-      "eva"
+      "lenore",
+      "piolo"
     ],
-    candidate: "laura",
+    candidate: "luke",
     games: 1,
-    avgPlacement: 5,
+    avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.368
-  },
-  {
-    teammates: [
-      "mai",
-      "nadine"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.368
-  },
-  {
-    teammates: [
-      "irem",
-      "kenneth"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.368
-  },
-  {
-    teammates: [
-      "craver",
-      "luke"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.368
-  },
-  {
-    teammates: [
-      "lucia",
-      "silvia"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.368
-  },
-  {
-    teammates: [
-      "barbara",
-      "daniel"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.368
-  },
-  {
-    teammates: [
-      "elena",
-      "lucia"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "adriana",
-      "chiara"
-    ],
-    candidate: "yuki",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "garnet",
-      "yumin"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.838
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
       "blair",
-      "lucia"
+      "nia"
     ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "hart",
-      "sissela"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.838
-  },
-  {
-    teammates: [
-      "leon",
-      "seres"
-    ],
-    candidate: "jackie",
+    candidate: "luke",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.807
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
-      "craver",
-      "eleven"
+      "haze",
+      "markus"
     ],
-    candidate: "jackie",
+    candidate: "luke",
     games: 1,
-    avgPlacement: 7,
+    avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.807
-  },
-  {
-    teammates: [
-      "piolo",
-      "rio"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.807
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
       "bianca",
-      "estelle"
+      "blair"
     ],
-    candidate: "jackie",
+    candidate: "luke",
     games: 1,
-    avgPlacement: 4,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.807
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
-      "alonso",
-      "isaac"
+      "cathy",
+      "nicky"
     ],
-    candidate: "jackie",
+    candidate: "luke",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.807
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
       "blair",
-      "katja"
+      "martina"
     ],
-    candidate: "sho",
+    candidate: "luke",
     games: 1,
-    avgPlacement: 7,
+    avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.807
+    oneTrickRatio: 0.961
   },
   {
     teammates: [
@@ -21476,6 +21524,78 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "estelle",
+      "katja"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "bihyung",
+      "mai"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "leon",
+      "seres"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "craver",
+      "eleven"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "piolo",
+      "rio"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
+      "bianca",
+      "estelle"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.81
+  },
+  {
+    teammates: [
       "leni",
       "shoichi"
     ],
@@ -21536,87 +21656,267 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "martina"
+      "elena",
+      "meissa"
     ],
-    candidate: "luke",
+    candidate: "william",
     games: 1,
-    avgPlacement: 8,
+    avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 0.42
   },
   {
     teammates: [
-      "camilo",
-      "cathy"
+      "fenrir",
+      "lenox"
     ],
-    candidate: "luke",
+    candidate: "theodore",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 0.42
   },
   {
     teammates: [
-      "lenore",
-      "magnus"
+      "debi_marlene",
+      "isaac"
     ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.959
-  },
-  {
-    teammates: [
-      "darko",
-      "seres"
-    ],
-    candidate: "kenneth",
+    candidate: "sua",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "mirka",
-      "rio"
+      "isol",
+      "yan"
     ],
-    candidate: "darko",
+    candidate: "sua",
     games: 1,
-    avgPlacement: 7,
+    avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "nia",
+      "rozzi"
+    ],
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "karla",
+      "lenox"
+    ],
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "ian",
+      "martina"
+    ],
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "rio",
+      "shirin"
+    ],
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "abigail",
+      "vanya"
+    ],
+    candidate: "shirin",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "emma",
+      "istvan"
+    ],
+    candidate: "shirin",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.474
+  },
+  {
+    teammates: [
+      "emma",
+      "fenrir"
+    ],
+    candidate: "abigail",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.474
   },
   {
     teammates: [
       "elena",
-      "isol"
+      "lucia"
     ],
-    candidate: "luke",
+    candidate: "nathapon",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 0.839
   },
   {
     teammates: [
-      "li_dailin",
-      "lucia"
+      "adriana",
+      "chiara"
     ],
-    candidate: "luke",
+    candidate: "yuki",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "garnet",
+      "yumin"
+    ],
+    candidate: "nathapon",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.959
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "blair",
+      "lucia"
+    ],
+    candidate: "nathapon",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "hart",
+      "sissela"
+    ],
+    candidate: "nathapon",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.839
+  },
+  {
+    teammates: [
+      "craver",
+      "isaac"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.389
+  },
+  {
+    teammates: [
+      "blair",
+      "shoichi"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.389
+  },
+  {
+    teammates: [
+      "estelle",
+      "isaac"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.389
+  },
+  {
+    teammates: [
+      "isaac",
+      "magnus"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.389
+  },
+  {
+    teammates: [
+      "shoichi",
+      "sua"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.389
+  },
+  {
+    teammates: [
+      "lenore",
+      "luke"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.389
   },
   {
     teammates: [
@@ -21716,234 +22016,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "rio",
-      "yumin"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "mai",
-      "shoichi"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "lucia",
-      "magnus"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "isaac",
-      "nia"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "adina",
-      "mirka"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "arda",
-      "fenrir"
-    ],
-    candidate: "hyunwoo",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.905
-  },
-  {
-    teammates: [
-      "piolo",
-      "yan"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "echion",
-      "hisui"
-    ],
-    candidate: "cathy",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "felix",
-      "hyunwoo"
-    ],
-    candidate: "leni",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "jackie",
-      "kenneth"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "blair",
-      "debi_marlene"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "camilo",
-      "debi_marlene"
-    ],
-    candidate: "leni",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "darko",
-      "mai"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "fenrir",
-      "li_dailin"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "karla",
-      "yuki"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.488
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "jackie"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
-      "alex",
-      "lenox"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
-      "aya",
-      "hart"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
-      "estelle",
-      "felix"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.587
-  },
-  {
-    teammates: [
       "tia",
       "yuki"
     ],
@@ -22004,6 +22076,102 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "luke",
+      "william"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "shirin",
+      "zahir"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "lenox",
+      "shirin"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "chiara",
+      "estelle"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "mirka",
+      "tsubame"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "felix",
+      "fiora"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "alonso",
+      "jackie"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
+      "echion",
+      "li_dailin"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.596
+  },
+  {
+    teammates: [
       "blair",
       "estelle"
     ],
@@ -22037,150 +22205,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.925
-  },
-  {
-    teammates: [
-      "darko",
-      "sissela"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "sua",
-      "william"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "elena",
-      "fenrir"
-    ],
-    candidate: "isol",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "adriana",
-      "henry"
-    ],
-    candidate: "isol",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "fenrir",
-      "li_dailin"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "lucia",
-      "nicky"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "chiara",
-      "markus"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.579
-  },
-  {
-    teammates: [
-      "lucia",
-      "sho"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.579
-  },
-  {
-    teammates: [
-      "hisui",
-      "katja"
-    ],
-    candidate: "isaac",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.579
-  },
-  {
-    teammates: [
-      "estelle",
-      "kenneth"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.579
-  },
-  {
-    teammates: [
-      "darko",
-      "priya"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.579
-  },
-  {
-    teammates: [
-      "lucia",
-      "seres"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.579
   },
   {
     teammates: [
@@ -22245,122 +22269,86 @@ export const rankerCompositionStats = [
   {
     teammates: [
       "luke",
-      "william"
+      "yuki"
     ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.991
-  },
-  {
-    teammates: [
-      "bianca",
-      "hyunwoo"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.991
-  },
-  {
-    teammates: [
-      "alex",
-      "craver"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.991
-  },
-  {
-    teammates: [
-      "abigail",
-      "martina"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.991
-  },
-  {
-    teammates: [
-      "martina",
-      "seres"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.991
-  },
-  {
-    teammates: [
-      "adina",
-      "alonso"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.991
-  },
-  {
-    teammates: [
-      "adina",
-      "magnus"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.991
-  },
-  {
-    teammates: [
-      "fenrir",
-      "leon"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.991
-  },
-  {
-    teammates: [
-      "elena",
-      "lucia"
-    ],
-    candidate: "aya",
+    candidate: "jackie",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.991
+    oneTrickRatio: 0.588
   },
   {
     teammates: [
-      "eleven",
-      "meissa"
+      "camilo",
+      "estelle"
     ],
-    candidate: "aya",
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.588
+  },
+  {
+    teammates: [
+      "felix",
+      "markus"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.588
+  },
+  {
+    teammates: [
+      "isaac",
+      "martina"
+    ],
+    candidate: "alex",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.588
+  },
+  {
+    teammates: [
+      "craver",
+      "shoichi"
+    ],
+    candidate: "alex",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.991
+    oneTrickRatio: 0.588
+  },
+  {
+    teammates: [
+      "garnet",
+      "silvia"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.588
+  },
+  {
+    teammates: [
+      "aiden",
+      "meissa"
+    ],
+    candidate: "alex",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.588
   },
   {
     teammates: [
@@ -22520,6 +22508,78 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "fenrir",
+      "fiora"
+    ],
+    candidate: "lenore",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "echion",
+      "shirin"
+    ],
+    candidate: "adriana",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "blair",
+      "isaac"
+    ],
+    candidate: "adriana",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "mirka",
+      "vanya"
+    ],
+    candidate: "lenore",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "blair",
+      "istvan"
+    ],
+    candidate: "adriana",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
+      "darko",
+      "lenore"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.648
+  },
+  {
+    teammates: [
       "markus",
       "meissa"
     ],
@@ -22628,87 +22688,51 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "darko",
-      "yan"
+      "blair",
+      "debi_marlene"
     ],
-    candidate: "martina",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "estelle"
-    ],
-    candidate: "martina",
+    candidate: "nadine",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.598
   },
   {
     teammates: [
-      "craver",
-      "elena"
-    ],
-    candidate: "martina",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "craver",
-      "katja"
-    ],
-    candidate: "martina",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isol",
+      "jackie",
       "mirka"
     ],
-    candidate: "martina",
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.598
+  },
+  {
+    teammates: [
+      "darko",
+      "istvan"
+    ],
+    candidate: "nadine",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.598
   },
   {
     teammates: [
-      "estelle",
-      "jackie"
+      "darko",
+      "li_dailin"
     ],
-    candidate: "martina",
+    candidate: "nadine",
     games: 1,
-    avgPlacement: 8,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "eleven",
-      "meissa"
-    ],
-    candidate: "martina",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.598
   },
   {
     teammates: [
@@ -22781,78 +22805,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.433
-  },
-  {
-    teammates: [
-      "estelle",
-      "isaac"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.398
-  },
-  {
-    teammates: [
-      "isaac",
-      "magnus"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.398
-  },
-  {
-    teammates: [
-      "shoichi",
-      "sua"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.398
-  },
-  {
-    teammates: [
-      "lenore",
-      "luke"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.398
-  },
-  {
-    teammates: [
-      "hisui",
-      "vanya"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.398
-  },
-  {
-    teammates: [
-      "emma",
-      "jackie"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.398
   },
   {
     teammates: [
@@ -22976,51 +22928,147 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "debi_marlene",
-      "nathapon"
+      "katja",
+      "sissela"
     ],
-    candidate: "rozzi",
+    candidate: "aya",
     games: 1,
-    avgPlacement: 6,
+    avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.393
+    oneTrickRatio: 0.991
   },
   {
     teammates: [
-      "aiden",
-      "piolo"
+      "chloe",
+      "kenneth"
     ],
-    candidate: "karla",
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.991
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "mai"
+    ],
+    candidate: "aya",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.393
+    oneTrickRatio: 0.991
   },
   {
     teammates: [
       "blair",
-      "luke"
+      "darko"
     ],
-    candidate: "rozzi",
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.991
+  },
+  {
+    teammates: [
+      "luke",
+      "william"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.991
+  },
+  {
+    teammates: [
+      "bianca",
+      "hyunwoo"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.991
+  },
+  {
+    teammates: [
+      "alex",
+      "craver"
+    ],
+    candidate: "aya",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.393
+    oneTrickRatio: 0.991
   },
   {
     teammates: [
-      "blair",
-      "seres"
+      "abigail",
+      "martina"
     ],
-    candidate: "rozzi",
+    candidate: "aya",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.393
+    oneTrickRatio: 0.991
+  },
+  {
+    teammates: [
+      "elena",
+      "isaac"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "istvan",
+      "jackie"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "echion",
+      "magnus"
+    ],
+    candidate: "abigail",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.865
+  },
+  {
+    teammates: [
+      "hyunwoo",
+      "nadine"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.865
   },
   {
     teammates: [
@@ -23192,87 +23240,51 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "rozzi"
+      "katja",
+      "lucia"
     ],
-    candidate: "piolo",
+    candidate: "hart",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.689
+    oneTrickRatio: 0.667
   },
   {
     teammates: [
-      "kenneth",
-      "leni"
+      "abigail",
+      "blair"
     ],
-    candidate: "hisui",
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.667
+  },
+  {
+    teammates: [
+      "henry",
+      "lenox"
+    ],
+    candidate: "nadine",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.689
+    oneTrickRatio: 0.667
   },
   {
     teammates: [
-      "aiden",
-      "alex"
+      "craver",
+      "tsubame"
     ],
-    candidate: "debi_marlene",
+    candidate: "nadine",
     games: 1,
-    avgPlacement: 5,
+    avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.689
-  },
-  {
-    teammates: [
-      "bianca",
-      "jenny"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.689
-  },
-  {
-    teammates: [
-      "chloe",
-      "felix"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.689
-  },
-  {
-    teammates: [
-      "mirka",
-      "yuki"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.689
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "vanya"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.689
+    oneTrickRatio: 0.667
   },
   {
     teammates: [
@@ -23309,78 +23321,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.646
-  },
-  {
-    teammates: [
-      "craver",
-      "daniel"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
-      "estelle",
-      "istvan"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
-      "barbara",
-      "leon"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
-      "martina",
-      "yumin"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
-      "martina",
-      "yan"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.705
-  },
-  {
-    teammates: [
-      "bianca",
-      "tsubame"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.705
   },
   {
     teammates: [
@@ -23456,6 +23396,198 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "aya",
+      "irem"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "isaac",
+      "sissela"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "seres"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "yan"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "seres",
+      "yan"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "nadine",
+      "seres"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.869
+  },
+  {
+    teammates: [
+      "istvan",
+      "rozzi"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "laura",
+      "silvia"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "haze",
+      "li_dailin"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "craver",
+      "lucia"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "aya",
+      "seres"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.706
+  },
+  {
+    teammates: [
+      "adina",
+      "eleven"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "mai",
+      "yumin"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "hyunwoo",
+      "leni"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "aya",
+      "craver"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
+      "justina",
+      "tia"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.945
+  },
+  {
+    teammates: [
       "eleven",
       "hisui"
     ],
@@ -23504,6 +23636,90 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "craver",
+      "sissela"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
+      "charlotte",
+      "hart"
+    ],
+    candidate: "jenny",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
+      "charlotte",
+      "jenny"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
+      "cathy",
+      "rozzi"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
+      "darko",
+      "karla"
+    ],
+    candidate: "jenny",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
+      "meissa",
+      "yumin"
+    ],
+    candidate: "seres",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
+      "fiora",
+      "tsubame"
+    ],
+    candidate: "seres",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.654
+  },
+  {
+    teammates: [
       "adriana",
       "charlotte"
     ],
@@ -23512,139 +23728,19 @@ export const rankerCompositionStats = [
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.664
+    oneTrickRatio: 0.654
   },
   {
     teammates: [
-      "alonso",
-      "haze"
+      "nathapon",
+      "sissela"
     ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.664
-  },
-  {
-    teammates: [
-      "karla",
-      "nicky"
-    ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.664
-  },
-  {
-    teammates: [
-      "charlotte",
-      "debi_marlene"
-    ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.664
-  },
-  {
-    teammates: [
-      "camilo",
-      "sho"
-    ],
-    candidate: "jenny",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.664
-  },
-  {
-    teammates: [
-      "cathy",
-      "yan"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.664
-  },
-  {
-    teammates: [
-      "camilo",
-      "justina"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "bernice",
-      "debi_marlene"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "jenny",
-      "martina"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "martina",
-      "william"
-    ],
-    candidate: "sho",
+    candidate: "hart",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.894
-  },
-  {
-    teammates: [
-      "blair",
-      "estelle"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.894
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "li_dailin"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.894
+    oneTrickRatio: 0.495
   },
   {
     teammates: [
@@ -23936,6 +24032,102 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "leon",
+      "nia"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
+      "blair",
+      "rozzi"
+    ],
+    candidate: "piolo",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
+      "kenneth",
+      "leni"
+    ],
+    candidate: "hisui",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
+      "aiden",
+      "alex"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
+      "bianca",
+      "jenny"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
+      "chloe",
+      "felix"
+    ],
+    candidate: "piolo",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
+      "mirka",
+      "yuki"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "vanya"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.689
+  },
+  {
+    teammates: [
       "haze",
       "markus"
     ],
@@ -23981,6 +24173,66 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.5
+  },
+  {
+    teammates: [
+      "blair",
+      "eva"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "blair",
+      "yumin"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "irem",
+      "yumin"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "darko",
+      "piolo"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "luke"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -24056,75 +24308,123 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "magnus",
-      "william"
+      "fiora",
+      "yumin"
     ],
-    candidate: "emma",
+    candidate: "shoichi",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.863
+    oneTrickRatio: 0.579
   },
   {
     teammates: [
-      "lenore",
+      "bernice",
+      "estelle"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "cathy",
+      "shoichi"
+    ],
+    candidate: "daniel",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "echion",
+      "fenrir"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "arda",
       "mirka"
     ],
-    candidate: "emma",
+    candidate: "william",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.863
+    oneTrickRatio: 0.579
   },
   {
     teammates: [
-      "fiora",
-      "markus"
+      "estelle",
+      "justina"
     ],
-    candidate: "emma",
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "felix",
+      "nathapon"
+    ],
+    candidate: "istvan",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.863
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "seres"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
   },
   {
     teammates: [
       "blair",
-      "felix"
+      "craver"
     ],
-    candidate: "emma",
+    candidate: "katja",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.863
+    oneTrickRatio: 0.579
   },
   {
     teammates: [
-      "aya",
-      "jackie"
+      "chiara",
+      "markus"
     ],
-    candidate: "emma",
+    candidate: "nadine",
     games: 1,
-    avgPlacement: 5,
+    avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.863
-  },
-  {
-    teammates: [
-      "isaac",
-      "sua"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.863
+    oneTrickRatio: 0.579
   },
   {
     teammates: [
@@ -24308,39 +24608,51 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "elena",
-      "meissa"
+      "blair",
+      "rozzi"
     ],
-    candidate: "william",
+    candidate: "priya",
     games: 1,
-    avgPlacement: 4,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.429
+    oneTrickRatio: 0.857
   },
   {
     teammates: [
-      "fenrir",
+      "karla",
+      "mirka"
+    ],
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.857
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "nadine"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.857
+  },
+  {
+    teammates: [
+      "isaac",
       "lenox"
     ],
-    candidate: "theodore",
+    candidate: "priya",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.429
-  },
-  {
-    teammates: [
-      "meissa",
-      "seres"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.429
+    oneTrickRatio: 0.857
   },
   {
     teammates: [
@@ -24452,123 +24764,51 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "jackie",
-      "yumin"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.987
-  },
-  {
-    teammates: [
       "blair",
-      "luke"
+      "chiara"
     ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.987
-  },
-  {
-    teammates: [
-      "estelle",
-      "hisui"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.987
-  },
-  {
-    teammates: [
-      "eva",
-      "shoichi"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.987
-  },
-  {
-    teammates: [
-      "craver",
-      "silvia"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.987
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "karla"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.987
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "martina"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.987
-  },
-  {
-    teammates: [
-      "alex",
-      "yumin"
-    ],
-    candidate: "laura",
+    candidate: "garnet",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.987
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "eleven",
-      "yumin"
+      "luke",
+      "rio"
     ],
-    candidate: "laura",
+    candidate: "garnet",
     games: 1,
-    avgPlacement: 7,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.987
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "lenore",
-      "magnus"
+      "felix",
+      "luke"
     ],
-    candidate: "laura",
+    candidate: "garnet",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.987
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "blair",
+      "karla"
+    ],
+    candidate: "garnet",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -24644,351 +24884,87 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "rio",
-      "vanya"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "magnus",
-      "yuki"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "blair",
-      "seres"
-    ],
-    candidate: "nia",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "katja",
-      "shoichi"
-    ],
-    candidate: "alex",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "felix",
-      "lucia"
-    ],
-    candidate: "mai",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "irem",
-      "rio"
-    ],
-    candidate: "mai",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "martina",
-      "zahir"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "hisui"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.463
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "karla"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.463
-  },
-  {
-    teammates: [
-      "elena",
-      "karla"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.463
-  },
-  {
-    teammates: [
-      "estelle",
-      "fenrir"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.463
-  },
-  {
-    teammates: [
       "darko",
-      "eva"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.463
-  },
-  {
-    teammates: [
-      "coreline",
-      "william"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.463
-  },
-  {
-    teammates: [
-      "lucia",
-      "silvia"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.463
-  },
-  {
-    teammates: [
-      "celine",
-      "luke"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.463
-  },
-  {
-    teammates: [
-      "blair",
-      "isaac"
-    ],
-    candidate: "adriana",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "mirka",
-      "vanya"
-    ],
-    candidate: "lenore",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "blair",
-      "istvan"
-    ],
-    candidate: "adriana",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "darko",
-      "lenore"
-    ],
-    candidate: "nia",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "chloe",
-      "lenox"
-    ],
-    candidate: "celine",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.648
-  },
-  {
-    teammates: [
-      "luke",
-      "rio"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "felix",
-      "luke"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "blair",
-      "karla"
-    ],
-    candidate: "garnet",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "karla",
       "piolo"
     ],
-    candidate: "garnet",
+    candidate: "martina",
     games: 1,
-    avgPlacement: 6,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 1
   },
   {
     teammates: [
-      "aiden",
-      "theodore"
+      "aya",
+      "markus"
     ],
-    candidate: "garnet",
+    candidate: "martina",
     games: 1,
-    avgPlacement: 6,
+    avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 1
   },
   {
     teammates: [
-      "estelle",
-      "william"
+      "eleven",
+      "yumin"
     ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.448
-  },
-  {
-    teammates: [
-      "estelle",
-      "william"
-    ],
-    candidate: "nicky",
+    candidate: "martina",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.448
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "abigail",
+      "eleven",
       "lucia"
     ],
-    candidate: "yan",
+    candidate: "martina",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.448
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "abigail",
-      "fenrir"
+      "eleven",
+      "nadine"
     ],
-    candidate: "nicky",
+    candidate: "martina",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "shoichi",
+      "yuki"
+    ],
+    candidate: "martina",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "eva",
+      "seres"
+    ],
+    candidate: "martina",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.448
+    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -25073,78 +25049,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.794
-  },
-  {
-    teammates: [
-      "haze",
-      "jackie"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "alex",
-      "meissa"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "abigail",
-      "istvan"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "leni",
-      "luke"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "estelle",
-      "kenneth"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "bianca",
-      "shirin"
-    ],
-    candidate: "sua",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -25304,6 +25208,66 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "adela",
+      "yan"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "alex",
+      "isaac"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "bihyung",
+      "li_dailin"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "markus",
+      "tsubame"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
+      "bernice",
+      "fiora"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.953
+  },
+  {
+    teammates: [
       "estelle",
       "yan"
     ],
@@ -25349,6 +25313,126 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.568
+  },
+  {
+    teammates: [
+      "alonso",
+      "katja"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.568
+  },
+  {
+    teammates: [
+      "craver",
+      "magnus"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "elena",
+      "vanya"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "emma",
+      "mai"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "leni",
+      "rozzi"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "coreline",
+      "seres"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "eleven",
+      "yuki"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "felix",
+      "nicky"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "estelle",
+      "nia"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.952
+  },
+  {
+    teammates: [
+      "nia",
+      "seres"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.952
   },
   {
     teammates: [
@@ -25412,6 +25496,54 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "aya",
+      "garnet"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
+      "fenrir",
+      "zahir"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
+      "magnus",
+      "nadine"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
+      "blair",
+      "tsubame"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.525
+  },
+  {
+    teammates: [
       "debi_marlene",
       "yuki"
     ],
@@ -25472,78 +25604,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "justina",
-      "tia"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "hisui",
-      "kenneth"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "estelle",
-      "tsubame"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "craver",
-      "yuki"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "leni",
-      "sua"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
-      "craver",
-      "debi_marlene"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.933
-  },
-  {
-    teammates: [
       "garnet",
       "isol"
     ],
@@ -25562,6 +25622,18 @@ export const rankerCompositionStats = [
     candidate: "meissa",
     games: 1,
     avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.867
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "nicky"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.867
@@ -25736,255 +25808,63 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "istvan",
-      "rozzi"
+      "blair",
+      "tia"
     ],
-    candidate: "luke",
+    candidate: "cathy",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.699
+    oneTrickRatio: 0.788
   },
   {
     teammates: [
-      "laura",
-      "silvia"
+      "emma",
+      "vanya"
     ],
-    candidate: "craver",
+    candidate: "cathy",
     games: 1,
-    avgPlacement: 4,
+    avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.699
+    oneTrickRatio: 0.788
   },
   {
     teammates: [
-      "haze",
-      "li_dailin"
+      "meissa",
+      "yuki"
     ],
-    candidate: "luke",
+    candidate: "cathy",
     games: 1,
-    avgPlacement: 6,
+    avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.699
+    oneTrickRatio: 0.788
   },
   {
     teammates: [
-      "craver",
-      "lucia"
+      "aiden",
+      "rio"
     ],
-    candidate: "luke",
+    candidate: "estelle",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.699
-  },
-  {
-    teammates: [
-      "aya",
-      "seres"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.699
-  },
-  {
-    teammates: [
-      "sua",
-      "tsubame"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.699
-  },
-  {
-    teammates: [
-      "felix",
-      "katja"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.699
-  },
-  {
-    teammates: [
-      "isaac",
-      "priya"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.699
-  },
-  {
-    teammates: [
-      "aya",
-      "irem"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "isaac",
-      "sissela"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "seres"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "yan"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "seres",
-      "yan"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "nadine",
-      "seres"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.868
-  },
-  {
-    teammates: [
-      "magnus",
-      "yan"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "garnet",
-      "silvia"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "bihyung",
-      "hyunwoo"
-    ],
-    candidate: "leni",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "blair",
-      "lucia"
-    ],
-    candidate: "leni",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
+    oneTrickRatio: 0.788
   },
   {
     teammates: [
       "barbara",
-      "katja"
+      "blair"
     ],
-    candidate: "arda",
+    candidate: "estelle",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "blair",
-      "hisui"
-    ],
-    candidate: "leni",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
-  },
-  {
-    teammates: [
-      "barbara",
-      "shirin"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.461
+    oneTrickRatio: 0.788
   },
   {
     teammates: [
@@ -26072,18 +25952,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "craver",
-      "sissela"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.385
-  },
-  {
-    teammates: [
       "bianca",
       "kenneth"
     ],
@@ -26096,15 +25964,219 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "li_dailin",
+      "haze",
+      "william"
+    ],
+    candidate: "isol",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "daniel",
+      "sua"
+    ],
+    candidate: "isol",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "daniel",
+      "debi_marlene"
+    ],
+    candidate: "isol",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "leni"
+    ],
+    candidate: "magnus",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "meissa",
+      "nadine"
+    ],
+    candidate: "magnus",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "nia",
+      "yan"
+    ],
+    candidate: "magnus",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "lucia",
+      "piolo"
+    ],
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "elena",
+      "isol"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "garnet",
+      "rio"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "kenneth",
+      "yumin"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "nia",
+      "shirin"
+    ],
+    candidate: "alonso",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.891
+  },
+  {
+    teammates: [
+      "abigail",
+      "rozzi"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "fiora",
+      "tia"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "alonso",
       "nia"
     ],
-    candidate: "irem",
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "isaac",
+      "istvan"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "felix",
+      "isaac"
+    ],
+    candidate: "bianca",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.976
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "luke",
+      "seres"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.538
+  },
+  {
+    teammates: [
+      "kenneth",
+      "nicky"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.538
   },
   {
     teammates: [
@@ -26177,6 +26249,282 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.993
+  },
+  {
+    teammates: [
+      "alex",
+      "elena"
+    ],
+    candidate: "isol",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "hisui",
+      "lenox"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "irem",
+      "istvan"
+    ],
+    candidate: "elena",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "laura",
+      "luke"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "hisui",
+      "luke"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "shoichi",
+      "vanya"
+    ],
+    candidate: "mai",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "lenox",
+      "lucia"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "kenneth",
+      "shoichi"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "estelle",
+      "yumin"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "estelle",
+      "rio"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.433
+  },
+  {
+    teammates: [
+      "chiara",
+      "lenox"
+    ],
+    candidate: "celine",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "luke",
+      "yumin"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "ian",
+      "yumin"
+    ],
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "luke",
+      "yan"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "istvan",
+      "luke"
+    ],
+    candidate: "celine",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "rio",
+      "vanya"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "magnus",
+      "yuki"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "blair",
+      "seres"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.457
+  },
+  {
+    teammates: [
+      "ian",
+      "luke"
+    ],
+    candidate: "justina",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.59
+  },
+  {
+    teammates: [
+      "yan",
+      "yumin"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.59
+  },
+  {
+    teammates: [
+      "darko",
+      "mirka"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.59
+  },
+  {
+    teammates: [
+      "lucia",
+      "mai"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.59
+  },
+  {
+    teammates: [
+      "markus",
+      "william"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.59
   },
   {
     teammates: [
@@ -26253,86 +26601,158 @@ export const rankerCompositionStats = [
   {
     teammates: [
       "lenox",
-      "shoichi"
+      "lucia"
     ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "bianca",
-      "blair"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "hart",
-      "karla"
-    ],
-    candidate: "emma",
+    candidate: "karla",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.367
   },
   {
     teammates: [
-      "adriana",
-      "zahir"
+      "bianca",
+      "nadine"
     ],
-    candidate: "emma",
+    candidate: "hyejin",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.367
   },
   {
     teammates: [
-      "darko",
+      "echion",
+      "istvan"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "estelle",
+      "katja"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "alex",
+      "ian"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.367
+  },
+  {
+    teammates: [
+      "adina",
       "william"
     ],
-    candidate: "emma",
+    candidate: "mai",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.507
   },
   {
     teammates: [
-      "adriana",
-      "william"
+      "craver",
+      "shirin"
     ],
-    candidate: "emma",
+    candidate: "jackie",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.507
+  },
+  {
+    teammates: [
+      "luke",
+      "tia"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.507
+  },
+  {
+    teammates: [
+      "isol",
+      "seres"
+    ],
+    candidate: "blair",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.507
+  },
+  {
+    teammates: [
+      "piolo",
+      "tia"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.507
+  },
+  {
+    teammates: [
+      "jackie",
+      "mirka"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.507
+  },
+  {
+    teammates: [
+      "darko",
+      "nicky"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.507
   },
   {
     teammates: [
       "hyunwoo",
-      "isaac"
+      "lenox"
     ],
-    candidate: "emma",
+    candidate: "lucia",
     games: 1,
-    avgPlacement: 4,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.894
   },
   {
     teammates: [
@@ -26360,51 +26780,231 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "henry",
-      "lenox"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.671
-  },
-  {
-    teammates: [
       "craver",
-      "tsubame"
+      "laura"
     ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.671
-  },
-  {
-    teammates: [
-      "justina",
-      "yuki"
-    ],
-    candidate: "hart",
+    candidate: "fiora",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.671
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "alex",
+      "felix",
+      "lucia"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "echion",
       "sua"
     ],
-    candidate: "hart",
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "adina",
+      "debi_marlene"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "felix",
+      "yumin"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "felix",
+      "sissela"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "craver",
+      "magnus"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "bernice",
+      "estelle"
+    ],
+    candidate: "fiora",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.671
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "ian",
+      "laura"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.392
+  },
+  {
+    teammates: [
+      "fenrir",
+      "magnus"
+    ],
+    candidate: "hart",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.392
+  },
+  {
+    teammates: [
+      "isaac",
+      "tsubame"
+    ],
+    candidate: "adriana",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.392
+  },
+  {
+    teammates: [
+      "markus",
+      "shirin"
+    ],
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.392
+  },
+  {
+    teammates: [
+      "estelle",
+      "yumin"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.392
+  },
+  {
+    teammates: [
+      "hyejin",
+      "zahir"
+    ],
+    candidate: "hart",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "shoichi",
+      "yan"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "eva",
+      "li_dailin"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "craver",
+      "nicky"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "elena",
+      "fenrir"
+    ],
+    candidate: "priya",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.378
+  },
+  {
+    teammates: [
+      "barbara",
+      "markus"
+    ],
+    candidate: "coreline",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.378
   },
   {
     teammates: [
@@ -26448,18 +27048,6 @@ export const rankerCompositionStats = [
       "sissela"
     ],
     candidate: "kenneth",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.437
-  },
-  {
-    teammates: [
-      "aya",
-      "sissela"
-    ],
-    candidate: "hart",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
@@ -26564,51 +27152,243 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "aiden",
-      "luke"
+      "lucia",
+      "yan"
     ],
-    candidate: "nathapon",
+    candidate: "estelle",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.518
+  },
+  {
+    teammates: [
+      "bihyung",
+      "rozzi"
+    ],
+    candidate: "bianca",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.602
+    oneTrickRatio: 0.518
   },
   {
     teammates: [
-      "hart",
-      "henry"
+      "craver",
+      "piolo"
     ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.602
-  },
-  {
-    teammates: [
-      "ian",
-      "tia"
-    ],
-    candidate: "nathapon",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.602
-  },
-  {
-    teammates: [
-      "tia",
-      "tsubame"
-    ],
-    candidate: "sissela",
+    candidate: "estelle",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.602
+    oneTrickRatio: 0.518
+  },
+  {
+    teammates: [
+      "cathy",
+      "felix"
+    ],
+    candidate: "bianca",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.518
+  },
+  {
+    teammates: [
+      "chloe",
+      "katja"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "bianca",
+      "magnus"
+    ],
+    candidate: "echion",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "hart",
+      "hisui"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "lenore",
+      "nicky"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "hyejin",
+      "magnus"
+    ],
+    candidate: "echion",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.816
+  },
+  {
+    teammates: [
+      "shoichi",
+      "zahir"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "adina",
+      "haze"
+    ],
+    candidate: "hart",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "estelle",
+      "nathapon"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "eva",
+      "jackie"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "fenrir",
+      "tsubame"
+    ],
+    candidate: "camilo",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "hart",
+      "sissela"
+    ],
+    candidate: "fenrir",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "aiden",
+      "lucia"
+    ],
+    candidate: "camilo",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.803
+  },
+  {
+    teammates: [
+      "fenrir",
+      "meissa"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "irem",
+      "sissela"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "estelle",
+      "irem"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "garnet",
+      "yumin"
+    ],
+    candidate: "adela",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -26720,219 +27500,15 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "seres"
+      "jackie",
+      "yuki"
     ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "alex",
-      "camilo"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "adriana",
-      "jackie"
-    ],
-    candidate: "aiden",
+    candidate: "felix",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "bianca",
-      "debi_marlene"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "craver",
-      "leon"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "arda",
-      "istvan"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "adina",
-      "nadine"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "bianca",
-      "estelle"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isol",
-      "yumin"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "luke",
-      "shoichi"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "haze",
-      "william"
-    ],
-    candidate: "isol",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.426
-  },
-  {
-    teammates: [
-      "daniel",
-      "sua"
-    ],
-    candidate: "isol",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.426
-  },
-  {
-    teammates: [
-      "daniel",
-      "debi_marlene"
-    ],
-    candidate: "isol",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.426
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "leni"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.426
-  },
-  {
-    teammates: [
-      "meissa",
-      "nadine"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.426
-  },
-  {
-    teammates: [
-      "nia",
-      "yan"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.426
-  },
-  {
-    teammates: [
-      "shirin",
-      "silvia"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.426
-  },
-  {
-    teammates: [
-      "martina",
-      "meissa"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.426
+    oneTrickRatio: 0.456
   },
   {
     teammates: [
@@ -26993,66 +27569,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.451
-  },
-  {
-    teammates: [
-      "abigail",
-      "barbara"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "alex",
-      "theodore"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "hart",
-      "sissela"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "isol",
-      "sissela"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "mirka",
-      "rio"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
   },
   {
     teammates: [
@@ -27137,6 +27653,174 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "lucia",
+      "markus"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "li_dailin",
+      "nia"
+    ],
+    candidate: "irem",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.976
+  },
+  {
+    teammates: [
+      "alonso",
+      "theodore"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "camilo",
+      "leni"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "rio",
+      "yumin"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "emma",
+      "katja"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "abigail",
+      "adriana"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "li_dailin",
+      "tazia"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "irem",
+      "seres"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "aya",
+      "yumin"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.652
+  },
+  {
+    teammates: [
+      "adela",
+      "craver"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.652
+  },
+  {
+    teammates: [
+      "emma",
+      "sua"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.652
+  },
+  {
+    teammates: [
+      "blair",
+      "estelle"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.652
+  },
+  {
+    teammates: [
+      "eleven",
+      "lucia"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.652
   },
   {
     teammates: [
@@ -27248,6 +27932,102 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "chiara",
+      "debi_marlene"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "laura",
+      "luke"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "coreline",
+      "markus"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "echion",
+      "lucia"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "barbara",
+      "li_dailin"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "blair",
+      "hart"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "estelle",
+      "yuki"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
+      "isaac",
+      "nia"
+    ],
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.386
+  },
+  {
+    teammates: [
       "eleven",
       "nathapon"
     ],
@@ -27332,243 +28112,87 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "haze",
-      "seres"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "darko",
-      "yumin"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "luke",
-      "silvia"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "aiden",
-      "luke"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "lucia",
-      "tia"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "eleven",
-      "karla"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "jackie",
-      "yan"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.485
-  },
-  {
-    teammates: [
-      "estelle",
-      "silvia"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.481
-  },
-  {
-    teammates: [
-      "leon",
-      "tia"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.481
-  },
-  {
-    teammates: [
-      "estelle",
-      "rozzi"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.481
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "shirin"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.481
-  },
-  {
-    teammates: [
-      "mirka",
-      "rozzi"
+      "daniel",
+      "kenneth"
     ],
     candidate: "nadine",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.481
+    oneTrickRatio: 0.812
   },
   {
     teammates: [
-      "adela",
-      "daniel"
+      "irem",
+      "sissela"
     ],
-    candidate: "nadine",
+    candidate: "garnet",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.481
+    oneTrickRatio: 0.524
   },
   {
     teammates: [
-      "adela",
-      "celine"
+      "emma",
+      "fenrir"
     ],
-    candidate: "hart",
+    candidate: "nicky",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.481
-  },
-  {
-    teammates: [
-      "garnet",
-      "nia"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.481
-  },
-  {
-    teammates: [
-      "blair",
-      "celine"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "mirka",
-      "yan"
-    ],
-    candidate: "theodore",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.495
-  },
-  {
-    teammates: [
-      "lucia",
-      "yan"
-    ],
-    candidate: "estelle",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.518
+    oneTrickRatio: 0.524
   },
   {
     teammates: [
       "craver",
-      "piolo"
+      "emma"
     ],
-    candidate: "estelle",
+    candidate: "nicky",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.518
+    oneTrickRatio: 0.524
   },
   {
     teammates: [
-      "cathy",
-      "felix"
+      "adela",
+      "tazia"
     ],
-    candidate: "bianca",
+    candidate: "nicky",
     games: 1,
-    avgPlacement: 6,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.518
+    oneTrickRatio: 0.524
+  },
+  {
+    teammates: [
+      "justina",
+      "mai"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.524
+  },
+  {
+    teammates: [
+      "luke",
+      "yan"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.524
   },
   {
     teammates: [
@@ -27692,6 +28316,114 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "blair",
+      "priya"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "arda",
+      "lenox"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "irem",
+      "kenneth"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "markus",
+      "sissela"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "chiara",
+      "meissa"
+    ],
+    candidate: "rozzi",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "craver",
+      "lenox"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "craver",
+      "darko"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "hart",
+      "haze"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
+      "haze",
+      "kenneth"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.381
+  },
+  {
+    teammates: [
       "coreline",
       "garnet"
     ],
@@ -27749,66 +28481,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.864
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "tia"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.985
-  },
-  {
-    teammates: [
-      "felix",
-      "hyejin"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.985
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "seres"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.985
-  },
-  {
-    teammates: [
-      "isol",
-      "shoichi"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.985
-  },
-  {
-    teammates: [
-      "jackie",
-      "yuki"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.449
   },
   {
     teammates: [
@@ -27872,63 +28544,63 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "tia"
+      "estelle",
+      "hisui"
     ],
-    candidate: "cathy",
+    candidate: "hyunwoo",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.436
   },
   {
     teammates: [
-      "emma",
-      "vanya"
+      "eleven",
+      "sua"
     ],
-    candidate: "cathy",
+    candidate: "hyunwoo",
     games: 1,
-    avgPlacement: 7,
+    avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.436
   },
   {
     teammates: [
-      "meissa",
-      "yuki"
+      "hyejin",
+      "nadine"
     ],
-    candidate: "cathy",
+    candidate: "kenneth",
     games: 1,
-    avgPlacement: 7,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.436
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "yan"
+    ],
+    candidate: "hyunwoo",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.436
   },
   {
     teammates: [
       "aiden",
-      "rio"
+      "henry"
     ],
-    candidate: "estelle",
+    candidate: "hyunwoo",
     games: 1,
-    avgPlacement: 8,
+    avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "barbara",
-      "blair"
-    ],
-    candidate: "estelle",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.436
   },
   {
     teammates: [
@@ -28040,6 +28712,90 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "haze",
+      "magnus"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "coreline",
+      "haze"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "blair",
+      "leon"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "bernice",
+      "rio"
+    ],
+    candidate: "mai",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "chiara",
+      "silvia"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "bernice",
+      "isol"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
+      "magnus",
+      "mirka"
+    ],
+    candidate: "chloe",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.934
+  },
+  {
+    teammates: [
       "hyejin",
       "yuki"
     ],
@@ -28100,6 +28856,30 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "adina",
+      "lenox"
+    ],
+    candidate: "aya",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
+      "blair",
+      "katja"
+    ],
+    candidate: "emma",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.531
+  },
+  {
+    teammates: [
       "garnet",
       "sissela"
     ],
@@ -28133,90 +28913,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "seres"
-    ],
-    candidate: "blair",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "shirin",
-      "yan"
-    ],
-    candidate: "yuki",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.397
-  },
-  {
-    teammates: [
-      "aya",
-      "haze"
-    ],
-    candidate: "henry",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.397
-  },
-  {
-    teammates: [
-      "darko",
-      "jenny"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.397
-  },
-  {
-    teammates: [
-      "isaac",
-      "isol"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.397
-  },
-  {
-    teammates: [
-      "abigail",
-      "li_dailin"
-    ],
-    candidate: "yuki",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.397
-  },
-  {
-    teammates: [
-      "nathapon",
-      "yuki"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.397
   },
   {
     teammates: [
@@ -28298,6 +28994,18 @@ export const rankerCompositionStats = [
     candidate: "haze",
     games: 1,
     avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.533
+  },
+  {
+    teammates: [
+      "blair",
+      "nia"
+    ],
+    candidate: "estelle",
+    games: 1,
+    avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.533
@@ -28388,6 +29096,150 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "nathapon",
+      "shirin"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "adriana",
+      "hyunwoo"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "arda",
+      "craver"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "hyejin",
+      "shirin"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.437
+  },
+  {
+    teammates: [
+      "eleven",
+      "nadine"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "adela",
+      "hyejin"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "echion",
+      "theodore"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "jackie",
+      "lucia"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "chloe",
+      "jackie"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "chloe",
+      "lucia"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.495
+  },
+  {
+    teammates: [
+      "bernice",
+      "chiara"
+    ],
+    candidate: "silvia",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.718
+  },
+  {
+    teammates: [
+      "rio",
+      "sua"
+    ],
+    candidate: "fenrir",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.718
+  },
+  {
+    teammates: [
       "alex",
       "celine"
     ],
@@ -28424,135 +29276,15 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "camilo",
-      "estelle"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "felix",
-      "markus"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "isaac",
-      "martina"
-    ],
-    candidate: "alex",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "craver",
+      "aiden",
       "shoichi"
     ],
-    candidate: "alex",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "garnet",
-      "silvia"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "aiden",
-      "meissa"
-    ],
-    candidate: "alex",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "craver",
-      "yan"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.581
-  },
-  {
-    teammates: [
-      "lucia",
-      "yan"
-    ],
-    candidate: "nadine",
+    candidate: "istvan",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.46
-  },
-  {
-    teammates: [
-      "aiden",
-      "kenneth"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.46
-  },
-  {
-    teammates: [
-      "haze",
-      "tazia"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.46
-  },
-  {
-    teammates: [
-      "felix",
-      "luke"
-    ],
-    candidate: "nadine",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.46
+    oneTrickRatio: 0.718
   },
   {
     teammates: [
@@ -28604,51 +29336,111 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "markus",
-      "nathapon"
+      "craver",
+      "tsubame"
     ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.916
-  },
-  {
-    teammates: [
-      "alex",
-      "felix"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.916
-  },
-  {
-    teammates: [
-      "leni",
-      "shoichi"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.916
-  },
-  {
-    teammates: [
-      "adriana",
-      "yan"
-    ],
-    candidate: "debi_marlene",
+    candidate: "seres",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.916
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "chiara",
+      "nadine"
+    ],
+    candidate: "seres",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "abigail",
+      "chloe"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "aya",
+      "eleven"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "nicky",
+      "vanya"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "bihyung",
+      "priya"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "garnet",
+      "nathapon"
+    ],
+    candidate: "luke",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.579
+  },
+  {
+    teammates: [
+      "jackie",
+      "martina"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.794
+  },
+  {
+    teammates: [
+      "adina",
+      "kenneth"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.794
   },
   {
     teammates: [
@@ -28724,12 +29516,84 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "alonso",
+      "craver"
+    ],
+    candidate: "nia",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "garnet",
+      "ian"
+    ],
+    candidate: "sissela",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "hyunwoo",
+      "lucia"
+    ],
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "garnet",
+      "haze"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "nicky"
+    ],
+    candidate: "leni",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.369
+  },
+  {
+    teammates: [
       "laura",
       "martina"
     ],
     candidate: "craver",
     games: 1,
     avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.535
+  },
+  {
+    teammates: [
+      "blair",
+      "coreline"
+    ],
+    candidate: "shirin",
+    games: 1,
+    avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.535
@@ -28808,483 +29672,303 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "isaac",
-      "sissela"
+      "haze",
+      "isol"
     ],
-    candidate: "shirin",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.585
-  },
-  {
-    teammates: [
-      "meissa",
-      "nathapon"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.585
-  },
-  {
-    teammates: [
-      "elena",
-      "leon"
-    ],
-    candidate: "craver",
+    candidate: "debi_marlene",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.585
-  },
-  {
-    teammates: [
-      "barbara",
-      "chiara"
-    ],
-    candidate: "bihyung",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.585
-  },
-  {
-    teammates: [
-      "hart",
-      "isaac"
-    ],
-    candidate: "laura",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.585
-  },
-  {
-    teammates: [
-      "barbara",
-      "istvan"
-    ],
-    candidate: "luke",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.585
-  },
-  {
-    teammates: [
-      "chloe",
-      "katja"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.815
-  },
-  {
-    teammates: [
-      "bianca",
-      "magnus"
-    ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.815
-  },
-  {
-    teammates: [
-      "hart",
-      "hisui"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.815
-  },
-  {
-    teammates: [
-      "lenore",
-      "nicky"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.815
-  },
-  {
-    teammates: [
-      "hyejin",
-      "magnus"
-    ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.815
-  },
-  {
-    teammates: [
-      "adela",
-      "yan"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "alex",
-      "isaac"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "bihyung",
-      "li_dailin"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "bernice",
-      "fiora"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "blair",
-      "eva"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.952
-  },
-  {
-    teammates: [
-      "craver",
-      "tazia"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "luke",
-      "zahir"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "arda",
-      "echion"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "blair",
-      "garnet"
-    ],
-    candidate: "tsubame",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "justina",
-      "vanya"
-    ],
-    candidate: "kenneth",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "ian",
-      "lucia"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "abigail",
-      "hart"
-    ],
-    candidate: "piolo",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.81
-  },
-  {
-    teammates: [
-      "aya",
-      "yumin"
-    ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "adela",
-      "craver"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "emma",
-      "sua"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "blair",
-      "estelle"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "eleven",
-      "lucia"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "chloe",
-      "eleven"
-    ],
-    candidate: "jackie",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.653
-  },
-  {
-    teammates: [
-      "shoichi",
-      "tsubame"
-    ],
-    candidate: "markus",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.434
-  },
-  {
-    teammates: [
-      "nia",
-      "tia"
-    ],
-    candidate: "markus",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.434
-  },
-  {
-    teammates: [
-      "lenox",
-      "meissa"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.434
-  },
-  {
-    teammates: [
-      "aiden",
-      "barbara"
-    ],
-    candidate: "darko",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.434
-  },
-  {
-    teammates: [
-      "barbara",
-      "lucia"
-    ],
-    candidate: "nicky",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.434
+    oneTrickRatio: 1
   },
   {
     teammates: [
       "fenrir",
       "shirin"
     ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.434
-  },
-  {
-    teammates: [
-      "craver",
-      "sua"
-    ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.434
-  },
-  {
-    teammates: [
-      "luke",
-      "seres"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.549
-  },
-  {
-    teammates: [
-      "kenneth",
-      "nicky"
-    ],
-    candidate: "justina",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.549
-  },
-  {
-    teammates: [
-      "estelle",
-      "haze"
-    ],
-    candidate: "lucia",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.549
-  },
-  {
-    teammates: [
-      "alex",
-      "debi_marlene"
-    ],
-    candidate: "justina",
+    candidate: "debi_marlene",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.549
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "eleven",
+      "emma"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "magnus",
+      "meissa"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "adela",
+      "chloe"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "barbara",
+      "jackie"
+    ],
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "coreline",
+      "felix"
+    ],
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "lenox",
+      "theodore"
+    ],
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "chloe",
+      "haze"
+    ],
+    candidate: "sho",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.932
+  },
+  {
+    teammates: [
+      "luke",
+      "zahir"
+    ],
+    candidate: "yuki",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "elena",
+      "hisui"
+    ],
+    candidate: "lucia",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "bianca",
+      "li_dailin"
+    ],
+    candidate: "magnus",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "chiara",
+      "lucia"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "li_dailin",
+      "meissa"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "kenneth",
+      "nia"
+    ],
+    candidate: "yuki",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "estelle",
+      "yumin"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.432
+  },
+  {
+    teammates: [
+      "craver",
+      "fenrir"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.733
+  },
+  {
+    teammates: [
+      "eva",
+      "seres"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.733
+  },
+  {
+    teammates: [
+      "alex",
+      "theodore"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.733
+  },
+  {
+    teammates: [
+      "daniel",
+      "tazia"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.733
+  },
+  {
+    teammates: [
+      "blair",
+      "mai"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.733
+  },
+  {
+    teammates: [
+      "barbara",
+      "rozzi"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.733
+  },
+  {
+    teammates: [
+      "craver",
+      "nicky"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.733
+  },
+  {
+    teammates: [
+      "haze",
+      "zahir"
+    ],
+    candidate: "li_dailin",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.733
+  },
+  {
+    teammates: [
+      "estelle",
+      "rio"
+    ],
+    candidate: "haze",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.5
   },
   {
     teammates: [
@@ -29432,102 +30116,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "aiden",
-      "debi_marlene"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "alex",
-      "li_dailin"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "istvan",
-      "yumin"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.757
-  },
-  {
-    teammates: [
-      "camilo",
-      "craver"
-    ],
-    candidate: "fenrir",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
-      "eleven",
-      "theodore"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
-      "shoichi",
-      "yuki"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
-      "aya",
-      "eva"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
-      "barbara",
-      "karla"
-    ],
-    candidate: "emma",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.458
-  },
-  {
-    teammates: [
       "jackie",
       "rio"
     ],
@@ -29576,183 +30164,87 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "bihyung",
-      "yumin"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.443
-  },
-  {
-    teammates: [
-      "aya",
-      "eleven"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.443
-  },
-  {
-    teammates: [
-      "fenrir",
-      "hyunwoo"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.443
-  },
-  {
-    teammates: [
-      "bihyung",
-      "magnus"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.443
-  },
-  {
-    teammates: [
-      "echion",
-      "rozzi"
+      "barbara",
+      "shoichi"
     ],
     candidate: "debi_marlene",
     games: 1,
-    avgPlacement: 5,
+    avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.443
+    oneTrickRatio: 0.641
+  },
+  {
+    teammates: [
+      "eva",
+      "luke"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.641
+  },
+  {
+    teammates: [
+      "craver",
+      "lenox"
+    ],
+    candidate: "meissa",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.641
+  },
+  {
+    teammates: [
+      "alonso",
+      "nia"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.641
+  },
+  {
+    teammates: [
+      "eva",
+      "kenneth"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.641
+  },
+  {
+    teammates: [
+      "arda",
+      "cathy"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.641
   },
   {
     teammates: [
       "isaac",
-      "katja"
+      "yuki"
     ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "abigail",
-      "yumin"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "camilo",
-      "mai"
-    ],
-    candidate: "aiden",
+    candidate: "debi_marlene",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "echion",
-      "lenox"
-    ],
-    candidate: "aiden",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "coreline",
-      "haze"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "blair",
-      "leon"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "bernice",
-      "rio"
-    ],
-    candidate: "mai",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "chiara",
-      "silvia"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "bernice",
-      "isol"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "magnus",
-      "mirka"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.932
+    oneTrickRatio: 0.641
   },
   {
     teammates: [
@@ -29796,18 +30288,6 @@ export const rankerCompositionStats = [
       "isaac"
     ],
     candidate: "lucia",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.597
-  },
-  {
-    teammates: [
-      "bianca",
-      "nadine"
-    ],
-    candidate: "markus",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
@@ -29876,42 +30356,6 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "hyejin",
-      "shirin"
-    ],
-    candidate: "kenneth",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "katja",
-      "vanya"
-    ],
-    candidate: "kenneth",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
-      "felix",
-      "piolo"
-    ],
-    candidate: "kenneth",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.425
-  },
-  {
-    teammates: [
       "craver",
       "sua"
     ],
@@ -29969,6 +30413,78 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.694
+  },
+  {
+    teammates: [
+      "daniel",
+      "ian"
+    ],
+    candidate: "chiara",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
+      "arda",
+      "fenrir"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
+      "chloe",
+      "craver"
+    ],
+    candidate: "chiara",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
+      "shoichi",
+      "tazia"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
+      "camilo",
+      "william"
+    ],
+    candidate: "chiara",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.583
+  },
+  {
+    teammates: [
+      "isol",
+      "william"
+    ],
+    candidate: "chiara",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.583
   },
   {
     teammates: [
@@ -30056,39 +30572,39 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "jackie",
-      "martina"
+      "aiden",
+      "li_dailin"
     ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "adina",
-      "kenneth"
-    ],
-    candidate: "yan",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.793
-  },
-  {
-    teammates: [
-      "craver",
-      "jackie"
-    ],
-    candidate: "yan",
+    candidate: "hyejin",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.793
+    oneTrickRatio: 0.717
+  },
+  {
+    teammates: [
+      "fenrir",
+      "lucia"
+    ],
+    candidate: "hyejin",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.717
+  },
+  {
+    teammates: [
+      "chiara",
+      "rio"
+    ],
+    candidate: "tazia",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.717
   },
   {
     teammates: [
@@ -30236,6 +30752,258 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "mai",
+      "shoichi"
+    ],
+    candidate: "barbara",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "adina",
+      "tia"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "nadine",
+      "sissela"
+    ],
+    candidate: "mai",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "adina",
+      "shirin"
+    ],
+    candidate: "mai",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "chloe",
+      "mirka"
+    ],
+    candidate: "sissela",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "daniel",
+      "magnus"
+    ],
+    candidate: "sissela",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.51
+  },
+  {
+    teammates: [
+      "adina",
+      "lenox"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "alex",
+      "isaac"
+    ],
+    candidate: "tsubame",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "sissela",
+      "william"
+    ],
+    candidate: "garnet",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "craver",
+      "mirka"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "darko",
+      "luke"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "kenneth",
+      "lucia"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "haze"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.669
+  },
+  {
+    teammates: [
+      "aya",
+      "camilo"
+    ],
+    candidate: "katja",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "adina",
+      "felix"
+    ],
+    candidate: "estelle",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "coreline",
+      "estelle"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "daniel",
+      "jackie"
+    ],
+    candidate: "estelle",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "magnus",
+      "yan"
+    ],
+    candidate: "rio",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "garnet",
+      "silvia"
+    ],
+    candidate: "nadine",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "bihyung",
+      "hyunwoo"
+    ],
+    candidate: "leni",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
+      "blair",
+      "lucia"
+    ],
+    candidate: "leni",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.453
+  },
+  {
+    teammates: [
       "alonso",
       "blair"
     ],
@@ -30284,6 +31052,246 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
+      "arda",
+      "rozzi"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "adela",
+      "fenrir"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "alonso",
+      "meissa"
+    ],
+    candidate: "shoichi",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.902
+  },
+  {
+    teammates: [
+      "craver",
+      "kenneth"
+    ],
+    candidate: "ian",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "estelle",
+      "haze"
+    ],
+    candidate: "ian",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "markus",
+      "yan"
+    ],
+    candidate: "barbara",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "garnet",
+      "sissela"
+    ],
+    candidate: "ian",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "aya",
+      "emma"
+    ],
+    candidate: "ian",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.37
+  },
+  {
+    teammates: [
+      "eleven",
+      "lucia"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "chiara",
+      "luke"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "fenrir",
+      "tazia"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "lenox",
+      "zahir"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "markus",
+      "nathapon"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "alex",
+      "felix"
+    ],
+    candidate: "debi_marlene",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.917
+  },
+  {
+    teammates: [
+      "sissela",
+      "sua"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "alex",
+      "rio"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "bianca",
+      "hyunwoo"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "garnet",
+      "sissela"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "shoichi"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "seres",
+      "shoichi"
+    ],
+    candidate: "william",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
       "debi_marlene",
       "isaac"
     ],
@@ -30305,642 +31313,6 @@ export const rankerCompositionStats = [
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 0.896
-  },
-  {
-    teammates: [
-      "fiora",
-      "jenny"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.697
-  },
-  {
-    teammates: [
-      "istvan",
-      "yumin"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.697
-  },
-  {
-    teammates: [
-      "adriana",
-      "debi_marlene"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.697
-  },
-  {
-    teammates: [
-      "mirka",
-      "william"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.697
-  },
-  {
-    teammates: [
-      "darko",
-      "tia"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.697
-  },
-  {
-    teammates: [
-      "adriana",
-      "estelle"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.697
-  },
-  {
-    teammates: [
-      "chloe",
-      "eleven"
-    ],
-    candidate: "tia",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "echion",
-      "jenny"
-    ],
-    candidate: "tia",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "adriana",
-      "justina"
-    ],
-    candidate: "estelle",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "luke",
-      "yumin"
-    ],
-    candidate: "seres",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "felix",
-      "magnus"
-    ],
-    candidate: "tia",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "seres",
-      "shoichi"
-    ],
-    candidate: "katja",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "charlotte",
-      "jenny"
-    ],
-    candidate: "tia",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "isaac",
-      "mirka"
-    ],
-    candidate: "tia",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.87
-  },
-  {
-    teammates: [
-      "blair",
-      "lucia"
-    ],
-    candidate: "yuki",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "emma",
-      "sissela"
-    ],
-    candidate: "hart",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "haze",
-      "yan"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "haze",
-      "magnus"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "bianca",
-      "rozzi"
-    ],
-    candidate: "fenrir",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "chiara",
-      "luke"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "adriana",
-      "yuki"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "hisui",
-      "kenneth"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "barbara",
-      "hisui"
-    ],
-    candidate: "estelle",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "alonso",
-      "meissa"
-    ],
-    candidate: "haze",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "eleven",
-      "sissela"
-    ],
-    candidate: "bihyung",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "chloe",
-      "kenneth"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "hyunwoo",
-      "shoichi"
-    ],
-    candidate: "mai",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "craver",
-      "darko"
-    ],
-    candidate: "bernice",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "craver",
-      "fenrir"
-    ],
-    candidate: "magnus",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "haze",
-      "shoichi"
-    ],
-    candidate: "mai",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.6
-  },
-  {
-    teammates: [
-      "blair",
-      "nia"
-    ],
-    candidate: "kenneth",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.646
-  },
-  {
-    teammates: [
-      "celine",
-      "markus"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.646
-  },
-  {
-    teammates: [
-      "kenneth",
-      "shoichi"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.646
-  },
-  {
-    teammates: [
-      "estelle",
-      "lucia"
-    ],
-    candidate: "kenneth",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.646
-  },
-  {
-    teammates: [
-      "irem",
-      "shoichi"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.646
-  },
-  {
-    teammates: [
-      "echion",
-      "ian"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "irem",
-      "laura"
-    ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "fiora",
-      "hyunwoo"
-    ],
-    candidate: "echion",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "kenneth"
-    ],
-    candidate: "theodore",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "felix",
-      "theodore"
-    ],
-    candidate: "shirin",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.835
-  },
-  {
-    teammates: [
-      "isaac",
-      "yuki"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "alonso",
-      "nia"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "leni",
-      "luke"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "alex",
-      "yumin"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.631
-  },
-  {
-    teammates: [
-      "lenox",
-      "meissa"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.459
-  },
-  {
-    teammates: [
-      "darko",
-      "jackie"
-    ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.459
-  },
-  {
-    teammates: [
-      "cathy",
-      "meissa"
-    ],
-    candidate: "markus",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.459
-  },
-  {
-    teammates: [
-      "cathy",
-      "yuki"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.459
-  },
-  {
-    teammates: [
-      "cathy",
-      "yan"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.476
-  },
-  {
-    teammates: [
-      "coreline",
-      "magnus"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.476
-  },
-  {
-    teammates: [
-      "garnet",
-      "yan"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.476
-  },
-  {
-    teammates: [
-      "haze",
-      "yuki"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.476
-  },
-  {
-    teammates: [
-      "hart",
-      "katja"
-    ],
-    candidate: "karla",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.476
   },
   {
     teammates: [
@@ -31040,264 +31412,192 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "rio",
-      "silvia"
+      "blair",
+      "craver"
     ],
-    candidate: "priya",
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.449
+  },
+  {
+    teammates: [
+      "blair",
+      "yuki"
+    ],
+    candidate: "karla",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.861
+    oneTrickRatio: 0.449
   },
   {
     teammates: [
-      "isol",
+      "abigail",
       "sissela"
     ],
-    candidate: "priya",
+    candidate: "elena",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.861
+    oneTrickRatio: 0.449
   },
   {
     teammates: [
-      "craver",
-      "ian"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.861
-  },
-  {
-    teammates: [
-      "hyejin",
-      "rozzi"
-    ],
-    candidate: "bihyung",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.861
-  },
-  {
-    teammates: [
-      "hyejin",
-      "martina"
-    ],
-    candidate: "bihyung",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.861
-  },
-  {
-    teammates: [
-      "bernice",
-      "william"
-    ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.861
-  },
-  {
-    teammates: [
-      "barbara",
-      "lenox"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "fenrir",
-      "martina"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "fenrir",
-      "hart"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "lenore",
-      "magnus"
-    ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.951
-  },
-  {
-    teammates: [
-      "barbara",
-      "lenore"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "debi_marlene",
+      "blair",
       "vanya"
     ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "daniel",
-      "meissa"
-    ],
-    candidate: "aya",
+    candidate: "seres",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.449
   },
   {
     teammates: [
-      "alex",
-      "sua"
+      "luke",
+      "magnus"
     ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "haze",
-      "sho"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "estelle",
-      "shoichi"
-    ],
-    candidate: "chloe",
+    candidate: "rozzi",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.968
+    oneTrickRatio: 0.449
   },
   {
     teammates: [
-      "adina",
-      "hisui"
+      "aya",
+      "ian"
     ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "eleven",
-      "nia"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "alex",
-      "justina"
-    ],
-    candidate: "chloe",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.968
-  },
-  {
-    teammates: [
-      "justina",
-      "lucia"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "craver",
-      "karla"
-    ],
-    candidate: "debi_marlene",
+    candidate: "seres",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 1
+    oneTrickRatio: 0.449
+  },
+  {
+    teammates: [
+      "bihyung",
+      "rio"
+    ],
+    candidate: "sua",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.449
+  },
+  {
+    teammates: [
+      "fiora",
+      "jenny"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.697
   },
   {
     teammates: [
       "istvan",
-      "luke"
+      "yumin"
     ],
-    candidate: "debi_marlene",
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.697
+  },
+  {
+    teammates: [
+      "adriana",
+      "debi_marlene"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.697
+  },
+  {
+    teammates: [
+      "mirka",
+      "william"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.697
+  },
+  {
+    teammates: [
+      "darko",
+      "tia"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.697
+  },
+  {
+    teammates: [
+      "adriana",
+      "estelle"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.697
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "yumin"
+    ],
+    candidate: "aiden",
     games: 1,
     avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "blair",
+      "seres"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "alex",
+      "camilo"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 1
@@ -31305,201 +31605,9 @@ export const rankerCompositionStats = [
   {
     teammates: [
       "adriana",
-      "craver"
+      "jackie"
     ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "luke",
-      "shoichi"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "li_dailin",
-      "yan"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "barbara",
-      "rio"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "felix",
-      "karla"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "celine",
-      "shirin"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "chiara",
-      "darko"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "nicky",
-      "rio"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "cathy",
-      "leon"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "eva"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "kenneth",
-      "william"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "blair",
-      "garnet"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "abigail",
-      "lucia"
-    ],
-    candidate: "adela",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "luke",
-      "tsubame"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "barbara",
-      "felix"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "cathy",
-      "craver"
-    ],
-    candidate: "bianca",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 1
-  },
-  {
-    teammates: [
-      "karla",
-      "markus"
-    ],
-    candidate: "bianca",
+    candidate: "aiden",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
@@ -31508,10 +31616,10 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "blair",
-      "nia"
+      "bianca",
+      "debi_marlene"
     ],
-    candidate: "bianca",
+    candidate: "aiden",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
@@ -31520,12 +31628,48 @@ export const rankerCompositionStats = [
   },
   {
     teammates: [
-      "abigail",
-      "rio"
+      "craver",
+      "leon"
     ],
-    candidate: "bianca",
+    candidate: "aiden",
     games: 1,
-    avgPlacement: 7,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "arda",
+      "istvan"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "adina",
+      "nadine"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 1
+  },
+  {
+    teammates: [
+      "bianca",
+      "estelle"
+    ],
+    candidate: "aiden",
+    games: 1,
+    avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
     oneTrickRatio: 1
@@ -31535,940 +31679,964 @@ export const rankerCompositionStats = [
       "isol",
       "yumin"
     ],
-    candidate: "nadine",
+    candidate: "aiden",
     games: 1,
-    avgPlacement: 8,
+    avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.399
+    oneTrickRatio: 1
   },
   {
     teammates: [
-      "isol",
-      "william"
+      "ian",
+      "silvia"
     ],
     candidate: "isaac",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.399
+    oneTrickRatio: 0.529
   },
   {
     teammates: [
-      "daniel",
-      "debi_marlene"
+      "camilo",
+      "craver"
     ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.399
-  },
-  {
-    teammates: [
-      "haze",
-      "li_dailin"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.399
-  },
-  {
-    teammates: [
-      "eleven",
-      "istvan"
-    ],
-    candidate: "isol",
+    candidate: "isaac",
     games: 1,
     avgPlacement: 7,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.399
+    oneTrickRatio: 0.529
   },
   {
     teammates: [
-      "karla",
-      "kenneth"
+      "kenneth",
+      "william"
     ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.399
-  },
-  {
-    teammates: [
-      "darko",
-      "karla"
-    ],
-    candidate: "felix",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.399
-  },
-  {
-    teammates: [
-      "barbara",
-      "jackie"
-    ],
-    candidate: "sho",
+    candidate: "laura",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.932
+    oneTrickRatio: 0.529
   },
   {
     teammates: [
-      "coreline",
-      "felix"
+      "estelle",
+      "theodore"
     ],
-    candidate: "sho",
+    candidate: "felix",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.529
+  },
+  {
+    teammates: [
+      "estelle",
+      "nadine"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.529
+  },
+  {
+    teammates: [
+      "aiden",
+      "isol"
+    ],
+    candidate: "isaac",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.529
+  },
+  {
+    teammates: [
+      "abigail",
+      "silvia"
+    ],
+    candidate: "yan",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.932
+    oneTrickRatio: 0.529
+  },
+  {
+    teammates: [
+      "blair",
+      "nia"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.646
+  },
+  {
+    teammates: [
+      "celine",
+      "markus"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.646
+  },
+  {
+    teammates: [
+      "kenneth",
+      "shoichi"
+    ],
+    candidate: "craver",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.646
+  },
+  {
+    teammates: [
+      "estelle",
+      "lucia"
+    ],
+    candidate: "kenneth",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.646
+  },
+  {
+    teammates: [
+      "irem",
+      "shoichi"
+    ],
+    candidate: "sissela",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.646
   },
   {
     teammates: [
       "lenox",
-      "theodore"
+      "meissa"
     ],
-    candidate: "sho",
+    candidate: "karla",
     games: 1,
-    avgPlacement: 6,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.932
+    oneTrickRatio: 0.459
   },
   {
     teammates: [
-      "chloe",
-      "haze"
-    ],
-    candidate: "sho",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.932
-  },
-  {
-    teammates: [
-      "eleven",
-      "nadine"
-    ],
-    candidate: "nicky",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.492
-  },
-  {
-    teammates: [
-      "adela",
-      "hyejin"
-    ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.492
-  },
-  {
-    teammates: [
-      "echion",
-      "theodore"
-    ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.492
-  },
-  {
-    teammates: [
-      "jackie",
-      "lucia"
-    ],
-    candidate: "eleven",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.492
-  },
-  {
-    teammates: [
-      "chloe",
+      "darko",
       "jackie"
     ],
-    candidate: "eleven",
+    candidate: "rio",
     games: 1,
-    avgPlacement: 4,
+    avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.492
+    oneTrickRatio: 0.459
   },
   {
     teammates: [
-      "chloe",
-      "lucia"
+      "cathy",
+      "meissa"
     ],
-    candidate: "eleven",
+    candidate: "markus",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.459
+  },
+  {
+    teammates: [
+      "cathy",
+      "yuki"
+    ],
+    candidate: "aya",
     games: 1,
     avgPlacement: 8,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.492
+    oneTrickRatio: 0.459
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "rozzi"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.987
+  },
+  {
+    teammates: [
+      "chiara",
+      "lucia"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.987
   },
   {
     teammates: [
       "aya",
-      "bernice"
+      "piolo"
     ],
-    candidate: "eleven",
+    candidate: "jackie",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.492
+    oneTrickRatio: 0.987
   },
   {
     teammates: [
-      "felix",
-      "sua"
-    ],
-    candidate: "fiora",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.439
-  },
-  {
-    teammates: [
-      "adela",
+      "aiden",
       "craver"
     ],
-    candidate: "istvan",
+    candidate: "jackie",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.439
+    oneTrickRatio: 0.987
   },
   {
     teammates: [
-      "laura",
+      "cathy",
+      "debi_marlene"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.987
+  },
+  {
+    teammates: [
+      "emma",
+      "nia"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.987
+  },
+  {
+    teammates: [
+      "coreline",
       "yumin"
+    ],
+    candidate: "jackie",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.987
+  },
+  {
+    teammates: [
+      "cathy",
+      "yan"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.476
+  },
+  {
+    teammates: [
+      "coreline",
+      "magnus"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.476
+  },
+  {
+    teammates: [
+      "garnet",
+      "yan"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.476
+  },
+  {
+    teammates: [
+      "haze",
+      "yuki"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.476
+  },
+  {
+    teammates: [
+      "hart",
+      "katja"
+    ],
+    candidate: "karla",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.476
+  },
+  {
+    teammates: [
+      "ian",
+      "leni"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.455
+  },
+  {
+    teammates: [
+      "craver",
+      "magnus"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.455
+  },
+  {
+    teammates: [
+      "luke",
+      "rozzi"
+    ],
+    candidate: "nicky",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.455
+  },
+  {
+    teammates: [
+      "blair",
+      "garnet"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.455
+  },
+  {
+    teammates: [
+      "emma",
+      "vanya"
+    ],
+    candidate: "markus",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.455
+  },
+  {
+    teammates: [
+      "adina",
+      "shoichi"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.455
+  },
+  {
+    teammates: [
+      "debi_marlene",
+      "fenrir"
+    ],
+    candidate: "echion",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.455
+  },
+  {
+    teammates: [
+      "jackie",
+      "justina"
+    ],
+    candidate: "echion",
+    games: 1,
+    avgPlacement: 7,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.455
+  },
+  {
+    teammates: [
+      "estelle",
+      "william"
+    ],
+    candidate: "yan",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.455
+  },
+  {
+    teammates: [
+      "aya",
+      "haze"
+    ],
+    candidate: "elena",
+    games: 1,
+    avgPlacement: 5,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.919
+  },
+  {
+    teammates: [
+      "jenny",
+      "yuki"
+    ],
+    candidate: "elena",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.919
+  },
+  {
+    teammates: [
+      "katja",
+      "vanya"
+    ],
+    candidate: "elena",
+    games: 1,
+    avgPlacement: 4,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.919
+  },
+  {
+    teammates: [
+      "karla",
+      "rio"
+    ],
+    candidate: "eleven",
+    games: 1,
+    avgPlacement: 6,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.919
+  },
+  {
+    teammates: [
+      "adriana",
+      "kenneth"
+    ],
+    candidate: "fiora",
+    games: 1,
+    avgPlacement: 8,
+    winRate: 0,
+    top3Rate: 0,
+    oneTrickRatio: 0.413
+  },
+  {
+    teammates: [
+      "darko",
+      "hisui"
     ],
     candidate: "craver",
     games: 1,
     avgPlacement: 4,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.439
+    oneTrickRatio: 0.413
   },
   {
     teammates: [
-      "leon",
-      "nia"
+      "alex",
+      "leon"
     ],
-    candidate: "rio",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.439
-  },
-  {
-    teammates: [
-      "cathy",
-      "isaac"
-    ],
-    candidate: "shoichi",
+    candidate: "haze",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.439
+    oneTrickRatio: 0.413
   },
   {
     teammates: [
-      "craver",
-      "kenneth"
+      "adela",
+      "li_dailin"
     ],
-    candidate: "meissa",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.439
-  },
-  {
-    teammates: [
-      "katja",
-      "lenore"
-    ],
-    candidate: "lucia",
+    candidate: "nadine",
     games: 1,
     avgPlacement: 5,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.439
+    oneTrickRatio: 0.413
   },
   {
     teammates: [
-      "kenneth",
-      "theodore"
-    ],
-    candidate: "abigail",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.439
-  },
-  {
-    teammates: [
-      "darko",
-      "justina"
+      "alonso",
+      "craver"
     ],
     candidate: "nadine",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.352
+    oneTrickRatio: 0.413
   },
   {
     teammates: [
-      "estelle",
-      "istvan"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "isaac",
-      "karla"
-    ],
-    candidate: "hart",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "daniel",
-      "debi_marlene"
-    ],
-    candidate: "craver",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "bianca",
-      "fiora"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "echion",
-      "felix"
-    ],
-    candidate: "cathy",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "cathy",
-      "isaac"
-    ],
-    candidate: "rozzi",
-    games: 1,
-    avgPlacement: 4,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "katja",
-      "magnus"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.352
-  },
-  {
-    teammates: [
-      "haze",
-      "henry"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "ian",
-      "katja"
-    ],
-    candidate: "priya",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "debi_marlene",
-      "li_dailin"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "bianca",
-      "sua"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 8,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "mai",
-      "william"
-    ],
-    candidate: "aya",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "mai",
-      "rozzi"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "darko",
-      "shoichi"
-    ],
-    candidate: "sissela",
-    games: 1,
-    avgPlacement: 6,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.767
-  },
-  {
-    teammates: [
-      "sissela",
-      "vanya"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "hyejin",
-      "rio"
-    ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "mai",
+      "yuki",
       "yumin"
     ],
-    candidate: "debi_marlene",
-    games: 1,
-    avgPlacement: 5,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "alex",
-      "justina"
-    ],
-    candidate: "debi_marlene",
+    candidate: "haze",
     games: 1,
     avgPlacement: 6,
     winRate: 0,
     top3Rate: 0,
-    oneTrickRatio: 0.52
-  },
-  {
-    teammates: [
-      "camilo",
-      "piolo"
-    ],
-    candidate: "shoichi",
-    games: 1,
-    avgPlacement: 7,
-    winRate: 0,
-    top3Rate: 0,
-    oneTrickRatio: 0.52
+    oneTrickRatio: 0.413
   }
 ];
 
 export const rankerCandidateStats = {
   debi_marlene: {
-    games: 130,
-    avgPlacement: 3.97,
-    winRate: 0.192,
-    top3Rate: 0.462,
-    oneTrickRatio: 0.69
-  },
-  nadine: {
-    games: 94,
-    avgPlacement: 3.85,
-    winRate: 0.181,
-    top3Rate: 0.511,
-    oneTrickRatio: 0.517
-  },
-  jackie: {
-    games: 84,
-    avgPlacement: 3.95,
-    winRate: 0.262,
-    top3Rate: 0.464,
-    oneTrickRatio: 0.733
+    games: 101,
+    avgPlacement: 4.03,
+    winRate: 0.178,
+    top3Rate: 0.446,
+    oneTrickRatio: 0.724
   },
   craver: {
-    games: 79,
+    games: 85,
     avgPlacement: 3.71,
-    winRate: 0.177,
-    top3Rate: 0.544,
-    oneTrickRatio: 0.549
+    winRate: 0.224,
+    top3Rate: 0.518,
+    oneTrickRatio: 0.561
   },
-  yan: {
+  jackie: {
+    games: 85,
+    avgPlacement: 3.88,
+    winRate: 0.247,
+    top3Rate: 0.482,
+    oneTrickRatio: 0.744
+  },
+  nadine: {
     games: 75,
-    avgPlacement: 3.49,
-    winRate: 0.24,
-    top3Rate: 0.587,
-    oneTrickRatio: 0.75
+    avgPlacement: 3.87,
+    winRate: 0.227,
+    top3Rate: 0.48,
+    oneTrickRatio: 0.542
   },
   blair: {
-    games: 62,
-    avgPlacement: 3.39,
-    winRate: 0.274,
-    top3Rate: 0.597,
-    oneTrickRatio: 0.844
+    games: 59,
+    avgPlacement: 3.46,
+    winRate: 0.237,
+    top3Rate: 0.593,
+    oneTrickRatio: 0.854
+  },
+  yan: {
+    games: 59,
+    avgPlacement: 3.59,
+    winRate: 0.186,
+    top3Rate: 0.559,
+    oneTrickRatio: 0.721
   },
   estelle: {
-    games: 56,
-    avgPlacement: 3.59,
-    winRate: 0.214,
-    top3Rate: 0.589,
-    oneTrickRatio: 0.579
+    games: 55,
+    avgPlacement: 3.55,
+    winRate: 0.218,
+    top3Rate: 0.6,
+    oneTrickRatio: 0.573
   },
-  emma: {
+  lucia: {
     games: 54,
-    avgPlacement: 3.39,
-    winRate: 0.296,
+    avgPlacement: 3.5,
+    winRate: 0.259,
     top3Rate: 0.537,
-    oneTrickRatio: 0.712
+    oneTrickRatio: 0.652
+  },
+  kenneth: {
+    games: 54,
+    avgPlacement: 3.59,
+    winRate: 0.352,
+    top3Rate: 0.519,
+    oneTrickRatio: 0.709
   },
   irem: {
     games: 51,
-    avgPlacement: 3.51,
+    avgPlacement: 3.61,
     winRate: 0.157,
-    top3Rate: 0.588,
+    top3Rate: 0.569,
     oneTrickRatio: 0.96
   },
   silvia: {
-    games: 49,
+    games: 51,
     avgPlacement: 3.31,
-    winRate: 0.306,
-    top3Rate: 0.592,
-    oneTrickRatio: 0.871
+    winRate: 0.294,
+    top3Rate: 0.588,
+    oneTrickRatio: 0.865
   },
-  yuki: {
+  emma: {
+    games: 50,
+    avgPlacement: 2.98,
+    winRate: 0.26,
+    top3Rate: 0.68,
+    oneTrickRatio: 0.738
+  },
+  karla: {
+    games: 49,
+    avgPlacement: 3.84,
+    winRate: 0.143,
+    top3Rate: 0.469,
+    oneTrickRatio: 0.541
+  },
+  william: {
     games: 48,
-    avgPlacement: 3.13,
-    winRate: 0.229,
-    top3Rate: 0.646,
-    oneTrickRatio: 0.793
+    avgPlacement: 3.9,
+    winRate: 0.167,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.758
   },
-  rozzi: {
-    games: 47,
-    avgPlacement: 3.36,
-    winRate: 0.213,
-    top3Rate: 0.617,
-    oneTrickRatio: 0.536
+  shoichi: {
+    games: 48,
+    avgPlacement: 4.08,
+    winRate: 0.188,
+    top3Rate: 0.417,
+    oneTrickRatio: 0.776
   },
   rio: {
-    games: 45,
-    avgPlacement: 4.02,
-    winRate: 0.244,
-    top3Rate: 0.467,
-    oneTrickRatio: 0.494
+    games: 47,
+    avgPlacement: 4.43,
+    winRate: 0.213,
+    top3Rate: 0.383,
+    oneTrickRatio: 0.481
   },
-  alex: {
-    games: 44,
-    avgPlacement: 3.23,
-    winRate: 0.25,
-    top3Rate: 0.659,
-    oneTrickRatio: 0.919
+  yuki: {
+    games: 47,
+    avgPlacement: 3.15,
+    winRate: 0.191,
+    top3Rate: 0.66,
+    oneTrickRatio: 0.804
+  },
+  nia: {
+    games: 41,
+    avgPlacement: 4.12,
+    winRate: 0.171,
+    top3Rate: 0.39,
+    oneTrickRatio: 0.541
   },
   meissa: {
     games: 41,
-    avgPlacement: 3.37,
-    winRate: 0.268,
+    avgPlacement: 3.24,
+    winRate: 0.293,
     top3Rate: 0.585,
-    oneTrickRatio: 0.765
+    oneTrickRatio: 0.664
   },
   daniel: {
     games: 40,
-    avgPlacement: 3.6,
+    avgPlacement: 3.55,
     winRate: 0.175,
     top3Rate: 0.575,
-    oneTrickRatio: 0.945
+    oneTrickRatio: 0.947
   },
-  lucia: {
+  alex: {
     games: 40,
-    avgPlacement: 3.48,
-    winRate: 0.275,
-    top3Rate: 0.55,
-    oneTrickRatio: 0.602
-  },
-  nia: {
-    games: 39,
-    avgPlacement: 4.28,
-    winRate: 0.128,
-    top3Rate: 0.359,
-    oneTrickRatio: 0.547
-  },
-  karla: {
-    games: 39,
-    avgPlacement: 3.85,
-    winRate: 0.154,
-    top3Rate: 0.487,
-    oneTrickRatio: 0.55
+    avgPlacement: 3.23,
+    winRate: 0.25,
+    top3Rate: 0.65,
+    oneTrickRatio: 0.957
   },
   felix: {
+    games: 39,
+    avgPlacement: 3.46,
+    winRate: 0.128,
+    top3Rate: 0.564,
+    oneTrickRatio: 0.696
+  },
+  hyejin: {
     games: 38,
-    avgPlacement: 3.53,
-    winRate: 0.184,
-    top3Rate: 0.526,
-    oneTrickRatio: 0.692
-  },
-  aiden: {
-    games: 36,
-    avgPlacement: 4.44,
-    winRate: 0.111,
-    top3Rate: 0.389,
-    oneTrickRatio: 0.851
-  },
-  shoichi: {
-    games: 35,
-    avgPlacement: 4.06,
-    winRate: 0.2,
-    top3Rate: 0.486,
-    oneTrickRatio: 0.621
-  },
-  laura: {
-    games: 34,
-    avgPlacement: 3.97,
-    winRate: 0.206,
-    top3Rate: 0.5,
-    oneTrickRatio: 0.859
-  },
-  kenneth: {
-    games: 34,
-    avgPlacement: 3.94,
-    winRate: 0.294,
-    top3Rate: 0.471,
-    oneTrickRatio: 0.691
+    avgPlacement: 2.92,
+    winRate: 0.368,
+    top3Rate: 0.711,
+    oneTrickRatio: 0.616
   },
   fiora: {
+    games: 36,
+    avgPlacement: 3.94,
+    winRate: 0.167,
+    top3Rate: 0.444,
+    oneTrickRatio: 0.729
+  },
+  rozzi: {
+    games: 35,
+    avgPlacement: 3.89,
+    winRate: 0.2,
+    top3Rate: 0.543,
+    oneTrickRatio: 0.568
+  },
+  luke: {
     games: 34,
-    avgPlacement: 3.71,
+    avgPlacement: 4.06,
     winRate: 0.118,
-    top3Rate: 0.559,
-    oneTrickRatio: 0.736
+    top3Rate: 0.5,
+    oneTrickRatio: 0.754
+  },
+  adela: {
+    games: 33,
+    avgPlacement: 3.12,
+    winRate: 0.242,
+    top3Rate: 0.636,
+    oneTrickRatio: 0.72
+  },
+  shirin: {
+    games: 33,
+    avgPlacement: 3.48,
+    winRate: 0.242,
+    top3Rate: 0.545,
+    oneTrickRatio: 0.842
   },
   justina: {
     games: 32,
-    avgPlacement: 3.69,
+    avgPlacement: 3.84,
     winRate: 0.125,
-    top3Rate: 0.469,
-    oneTrickRatio: 0.474
-  },
-  aya: {
-    games: 32,
-    avgPlacement: 4.16,
-    winRate: 0.219,
-    top3Rate: 0.469,
-    oneTrickRatio: 0.899
-  },
-  adela: {
-    games: 32,
-    avgPlacement: 3.41,
-    winRate: 0.25,
-    top3Rate: 0.563,
-    oneTrickRatio: 0.73
+    top3Rate: 0.438,
+    oneTrickRatio: 0.463
   },
   eleven: {
-    games: 30,
-    avgPlacement: 3.57,
-    winRate: 0.267,
-    top3Rate: 0.567,
-    oneTrickRatio: 0.675
+    games: 32,
+    avgPlacement: 3.5,
+    winRate: 0.25,
+    top3Rate: 0.594,
+    oneTrickRatio: 0.691
   },
-  sissela: {
-    games: 30,
-    avgPlacement: 4.1,
-    winRate: 0.233,
-    top3Rate: 0.433,
-    oneTrickRatio: 0.573
-  },
-  shirin: {
-    games: 29,
-    avgPlacement: 3.55,
-    winRate: 0.276,
-    top3Rate: 0.517,
-    oneTrickRatio: 0.913
-  },
-  luke: {
-    games: 28,
-    avgPlacement: 4.64,
-    winRate: 0.143,
-    top3Rate: 0.393,
-    oneTrickRatio: 0.746
-  },
-  bianca: {
-    games: 28,
-    avgPlacement: 3.93,
-    winRate: 0.179,
-    top3Rate: 0.464,
-    oneTrickRatio: 0.908
+  haze: {
+    games: 31,
+    avgPlacement: 3.71,
+    winRate: 0.194,
+    top3Rate: 0.516,
+    oneTrickRatio: 0.47
   },
   katja: {
-    games: 27,
-    avgPlacement: 4,
-    winRate: 0.296,
-    top3Rate: 0.444,
-    oneTrickRatio: 0.473
-  },
-  william: {
-    games: 27,
-    avgPlacement: 3.52,
-    winRate: 0.185,
-    top3Rate: 0.519,
-    oneTrickRatio: 0.678
+    games: 29,
+    avgPlacement: 3.76,
+    winRate: 0.31,
+    top3Rate: 0.517,
+    oneTrickRatio: 0.456
   },
   hisui: {
     games: 27,
-    avgPlacement: 3.48,
-    winRate: 0.222,
-    top3Rate: 0.593,
+    avgPlacement: 4.04,
+    winRate: 0.185,
+    top3Rate: 0.519,
     oneTrickRatio: 0.703
   },
-  haze: {
-    games: 25,
-    avgPlacement: 3.68,
-    winRate: 0.24,
-    top3Rate: 0.56,
-    oneTrickRatio: 0.518
+  aiden: {
+    games: 26,
+    avgPlacement: 5,
+    winRate: 0.077,
+    top3Rate: 0.192,
+    oneTrickRatio: 0.742
   },
   hart: {
-    games: 24,
-    avgPlacement: 4,
-    winRate: 0.208,
+    games: 26,
+    avgPlacement: 3.5,
+    winRate: 0.346,
+    top3Rate: 0.538,
+    oneTrickRatio: 0.502
+  },
+  garnet: {
+    games: 26,
+    avgPlacement: 3.5,
+    winRate: 0.192,
+    top3Rate: 0.577,
+    oneTrickRatio: 0.767
+  },
+  hyunwoo: {
+    games: 26,
+    avgPlacement: 3.92,
+    winRate: 0.077,
     top3Rate: 0.5,
-    oneTrickRatio: 0.493
+    oneTrickRatio: 0.688
   },
   sua: {
-    games: 24,
-    avgPlacement: 3.13,
-    winRate: 0.292,
-    top3Rate: 0.625,
-    oneTrickRatio: 0.763
+    games: 25,
+    avgPlacement: 3.24,
+    winRate: 0.36,
+    top3Rate: 0.6,
+    oneTrickRatio: 0.751
   },
-  markus: {
+  aya: {
     games: 24,
-    avgPlacement: 2.79,
-    winRate: 0.333,
-    top3Rate: 0.708,
-    oneTrickRatio: 0.629
+    avgPlacement: 3.67,
+    winRate: 0.25,
+    top3Rate: 0.542,
+    oneTrickRatio: 0.768
   },
   fenrir: {
-    games: 23,
+    games: 24,
     avgPlacement: 4.04,
-    winRate: 0.087,
-    top3Rate: 0.478,
-    oneTrickRatio: 0.767
+    winRate: 0.125,
+    top3Rate: 0.458,
+    oneTrickRatio: 0.783
+  },
+  li_dailin: {
+    games: 24,
+    avgPlacement: 3.71,
+    winRate: 0.167,
+    top3Rate: 0.542,
+    oneTrickRatio: 0.623
+  },
+  sissela: {
+    games: 23,
+    avgPlacement: 3.7,
+    winRate: 0.391,
+    top3Rate: 0.435,
+    oneTrickRatio: 0.479
+  },
+  isaac: {
+    games: 23,
+    avgPlacement: 3.52,
+    winRate: 0.391,
+    top3Rate: 0.565,
+    oneTrickRatio: 0.802
   },
   martina: {
     games: 23,
-    avgPlacement: 4.22,
+    avgPlacement: 3.91,
     winRate: 0.13,
     top3Rate: 0.478,
     oneTrickRatio: 0.988
   },
-  hyunwoo: {
-    games: 23,
-    avgPlacement: 3.52,
-    winRate: 0.174,
-    top3Rate: 0.565,
-    oneTrickRatio: 0.747
-  },
-  chloe: {
-    games: 23,
-    avgPlacement: 4.04,
-    winRate: 0.13,
-    top3Rate: 0.522,
-    oneTrickRatio: 0.951
-  },
-  isaac: {
-    games: 22,
-    avgPlacement: 3.41,
-    winRate: 0.409,
-    top3Rate: 0.591,
-    oneTrickRatio: 0.807
-  },
-  magnus: {
-    games: 22,
-    avgPlacement: 3.91,
-    winRate: 0.136,
-    top3Rate: 0.5,
-    oneTrickRatio: 0.59
-  },
-  garnet: {
+  istvan: {
     games: 21,
-    avgPlacement: 3.62,
-    winRate: 0.238,
-    top3Rate: 0.524,
-    oneTrickRatio: 0.812
-  },
-  isol: {
-    games: 21,
-    avgPlacement: 3.95,
-    winRate: 0.19,
-    top3Rate: 0.476,
-    oneTrickRatio: 0.556
-  },
-  nathapon: {
-    games: 20,
-    avgPlacement: 3.35,
-    winRate: 0.3,
-    top3Rate: 0.65,
-    oneTrickRatio: 0.683
+    avgPlacement: 4.19,
+    winRate: 0.095,
+    top3Rate: 0.429,
+    oneTrickRatio: 0.828
   },
   priya: {
-    games: 20,
-    avgPlacement: 4.05,
-    winRate: 0.15,
-    top3Rate: 0.4,
-    oneTrickRatio: 0.638
+    games: 21,
+    avgPlacement: 3.57,
+    winRate: 0.19,
+    top3Rate: 0.524,
+    oneTrickRatio: 0.645
   },
-  istvan: {
-    games: 20,
-    avgPlacement: 3.7,
-    winRate: 0.15,
-    top3Rate: 0.5,
-    oneTrickRatio: 0.814
+  nicky: {
+    games: 21,
+    avgPlacement: 3.76,
+    winRate: 0.238,
+    top3Rate: 0.429,
+    oneTrickRatio: 0.578
   },
-  hyejin: {
+  chiara: {
+    games: 21,
+    avgPlacement: 4.1,
+    winRate: 0.19,
+    top3Rate: 0.429,
+    oneTrickRatio: 0.783
+  },
+  laura: {
     games: 19,
-    avgPlacement: 2.68,
+    avgPlacement: 3.58,
     winRate: 0.263,
+    top3Rate: 0.421,
+    oneTrickRatio: 0.831
+  },
+  markus: {
+    games: 19,
+    avgPlacement: 2.58,
+    winRate: 0.368,
     top3Rate: 0.737,
-    oneTrickRatio: 0.667
+    oneTrickRatio: 0.635
+  },
+  tsubame: {
+    games: 18,
+    avgPlacement: 2.67,
+    winRate: 0.389,
+    top3Rate: 0.722,
+    oneTrickRatio: 0.507
   },
   bernice: {
-    games: 19,
-    avgPlacement: 3.79,
-    winRate: 0.211,
-    top3Rate: 0.579,
-    oneTrickRatio: 0.8
+    games: 18,
+    avgPlacement: 3.67,
+    winRate: 0.222,
+    top3Rate: 0.611,
+    oneTrickRatio: 0.811
   },
-  cathy: {
-    games: 19,
-    avgPlacement: 3.74,
-    winRate: 0.211,
-    top3Rate: 0.526,
-    oneTrickRatio: 0.641
+  isol: {
+    games: 18,
+    avgPlacement: 4.22,
+    winRate: 0.167,
+    top3Rate: 0.444,
+    oneTrickRatio: 0.588
   },
   mai: {
-    games: 19,
-    avgPlacement: 3.89,
-    winRate: 0.263,
-    top3Rate: 0.526,
-    oneTrickRatio: 0.522
+    games: 18,
+    avgPlacement: 4.28,
+    winRate: 0.167,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.508
+  },
+  cathy: {
+    games: 18,
+    avgPlacement: 3.56,
+    winRate: 0.222,
+    top3Rate: 0.556,
+    oneTrickRatio: 0.655
   },
   adina: {
     games: 18,
@@ -32477,61 +32645,47 @@ export const rankerCandidateStats = {
     top3Rate: 0.833,
     oneTrickRatio: 0.751
   },
-  jenny: {
-    games: 17,
-    avgPlacement: 3.47,
-    winRate: 0.235,
-    top3Rate: 0.529,
-    oneTrickRatio: 0.633
+  bianca: {
+    games: 18,
+    avgPlacement: 3.67,
+    winRate: 0.222,
+    top3Rate: 0.556,
+    oneTrickRatio: 0.805
   },
-  sho: {
-    games: 17,
-    avgPlacement: 3.53,
-    winRate: 0.294,
-    top3Rate: 0.647,
-    oneTrickRatio: 0.916
-  },
-  tsubame: {
+  coreline: {
     games: 16,
-    avgPlacement: 2.69,
-    winRate: 0.438,
-    top3Rate: 0.75,
-    oneTrickRatio: 0.483
-  },
-  nicky: {
-    games: 16,
-    avgPlacement: 3.88,
-    winRate: 0.375,
-    top3Rate: 0.5,
-    oneTrickRatio: 0.497
+    avgPlacement: 3.56,
+    winRate: 0.25,
+    top3Rate: 0.563,
+    oneTrickRatio: 0.541
   },
   zahir: {
-    games: 15,
-    avgPlacement: 4.87,
-    winRate: 0.133,
-    top3Rate: 0.267,
-    oneTrickRatio: 0.763
+    games: 16,
+    avgPlacement: 3.31,
+    winRate: 0.25,
+    top3Rate: 0.563,
+    oneTrickRatio: 0.702
   },
-  echion: {
+  celine: {
     games: 15,
-    avgPlacement: 3.93,
-    winRate: 0.133,
-    top3Rate: 0.533,
-    oneTrickRatio: 0.646
+    avgPlacement: 2.07,
+    winRate: 0.6,
+    top3Rate: 0.8,
+    oneTrickRatio: 0.456
   },
-  arda: {
+  leni: {
     games: 14,
-    avgPlacement: 3.36,
-    winRate: 0.214,
+    avgPlacement: 3.29,
+    winRate: 0.429,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.502
+  },
+  nathapon: {
+    games: 14,
+    avgPlacement: 3.21,
+    winRate: 0.357,
     top3Rate: 0.643,
-    oneTrickRatio: 0.741
-  },
-  piolo: {
-    games: 14,
-    avgPlacement: 4.43,
-    winRate: 0.071,
-    top3Rate: 0.429,
-    oneTrickRatio: 0.714
+    oneTrickRatio: 0.719
   },
   eva: {
     games: 14,
@@ -32540,61 +32694,89 @@ export const rankerCandidateStats = {
     top3Rate: 0.571,
     oneTrickRatio: 0.933
   },
-  leni: {
-    games: 13,
-    avgPlacement: 3.85,
-    winRate: 0.385,
-    top3Rate: 0.385,
-    oneTrickRatio: 0.531
+  sho: {
+    games: 14,
+    avgPlacement: 3.36,
+    winRate: 0.286,
+    top3Rate: 0.643,
+    oneTrickRatio: 0.927
   },
-  chiara: {
-    games: 13,
-    avgPlacement: 4.08,
-    winRate: 0.231,
-    top3Rate: 0.385,
-    oneTrickRatio: 0.907
+  elena: {
+    games: 14,
+    avgPlacement: 4.07,
+    winRate: 0.143,
+    top3Rate: 0.571,
+    oneTrickRatio: 0.787
   },
-  celine: {
+  jenny: {
     games: 12,
-    avgPlacement: 2.58,
-    winRate: 0.5,
-    top3Rate: 0.75,
-    oneTrickRatio: 0.471
+    avgPlacement: 3.42,
+    winRate: 0.333,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.605
   },
-  li_dailin: {
+  adriana: {
+    games: 12,
+    avgPlacement: 2.75,
+    winRate: 0.25,
+    top3Rate: 0.667,
+    oneTrickRatio: 0.525
+  },
+  magnus: {
+    games: 12,
+    avgPlacement: 3.5,
+    winRate: 0.167,
+    top3Rate: 0.583,
+    oneTrickRatio: 0.422
+  },
+  arda: {
+    games: 12,
+    avgPlacement: 3.17,
+    winRate: 0.25,
+    top3Rate: 0.667,
+    oneTrickRatio: 0.793
+  },
+  seres: {
     games: 11,
-    avgPlacement: 2,
-    winRate: 0.273,
-    top3Rate: 0.909,
-    oneTrickRatio: 0.512
+    avgPlacement: 4.82,
+    winRate: 0.182,
+    top3Rate: 0.182,
+    oneTrickRatio: 0.61
   },
-  abigail: {
+  chloe: {
     games: 11,
     avgPlacement: 4,
-    winRate: 0.182,
-    top3Rate: 0.545,
-    oneTrickRatio: 0.545
+    winRate: 0,
+    top3Rate: 0.455,
+    oneTrickRatio: 0.934
   },
-  coreline: {
+  abigail: {
     games: 10,
-    avgPlacement: 2.7,
-    winRate: 0.5,
-    top3Rate: 0.7,
-    oneTrickRatio: 0.643
+    avgPlacement: 4,
+    winRate: 0.2,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.601
   },
   theodore: {
-    games: 10,
-    avgPlacement: 3.5,
-    winRate: 0.4,
-    top3Rate: 0.5,
-    oneTrickRatio: 0.578
+    games: 9,
+    avgPlacement: 3.78,
+    winRate: 0.222,
+    top3Rate: 0.444,
+    oneTrickRatio: 0.638
+  },
+  yumin: {
+    games: 9,
+    avgPlacement: 3.33,
+    winRate: 0.222,
+    top3Rate: 0.556,
+    oneTrickRatio: 0.435
   },
   tazia: {
-    games: 10,
-    avgPlacement: 4.1,
-    winRate: 0.2,
-    top3Rate: 0.4,
-    oneTrickRatio: 0.487
+    games: 9,
+    avgPlacement: 3,
+    winRate: 0.333,
+    top3Rate: 0.667,
+    oneTrickRatio: 0.522
   },
   mirka: {
     games: 9,
@@ -32603,75 +32785,75 @@ export const rankerCandidateStats = {
     top3Rate: 0.889,
     oneTrickRatio: 0.824
   },
-  adriana: {
-    games: 8,
-    avgPlacement: 3.13,
-    winRate: 0.25,
-    top3Rate: 0.625,
-    oneTrickRatio: 0.536
-  },
-  yumin: {
+  ian: {
     games: 8,
     avgPlacement: 3.38,
     winRate: 0.125,
     top3Rate: 0.5,
-    oneTrickRatio: 0.442
+    oneTrickRatio: 0.37
+  },
+  echion: {
+    games: 7,
+    avgPlacement: 4.71,
+    winRate: 0.143,
+    top3Rate: 0.286,
+    oneTrickRatio: 0.551
   },
   bihyung: {
-    games: 8,
-    avgPlacement: 3.88,
-    winRate: 0.25,
-    top3Rate: 0.375,
-    oneTrickRatio: 0.604
-  },
-  tia: {
-    games: 8,
-    avgPlacement: 4.63,
-    winRate: 0.125,
-    top3Rate: 0.375,
-    oneTrickRatio: 0.87
-  },
-  lenox: {
-    games: 7,
-    avgPlacement: 4.57,
-    winRate: 0.143,
-    top3Rate: 0.429,
-    oneTrickRatio: 0.705
-  },
-  seres: {
     games: 6,
-    avgPlacement: 4.67,
-    winRate: 0.333,
-    top3Rate: 0.333,
-    oneTrickRatio: 0.752
+    avgPlacement: 2.17,
+    winRate: 0.667,
+    top3Rate: 0.833,
+    oneTrickRatio: 0.518
   },
-  henry: {
+  piolo: {
+    games: 6,
+    avgPlacement: 4.83,
+    winRate: 0,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.587
+  },
+  barbara: {
+    games: 6,
+    avgPlacement: 3.33,
+    winRate: 0.333,
+    top3Rate: 0.667,
+    oneTrickRatio: 0.464
+  },
+  leon: {
     games: 5,
-    avgPlacement: 2.8,
-    winRate: 0.4,
-    top3Rate: 0.6,
-    oneTrickRatio: 0.519
+    avgPlacement: 1.8,
+    winRate: 0.6,
+    top3Rate: 1,
+    oneTrickRatio: 0.436
   },
   darko: {
-    games: 5,
-    avgPlacement: 4.2,
+    games: 4,
+    avgPlacement: 2.5,
+    winRate: 0.25,
+    top3Rate: 0.75,
+    oneTrickRatio: 0.607
+  },
+  lenore: {
+    games: 4,
+    avgPlacement: 5.25,
     winRate: 0,
-    top3Rate: 0.4,
-    oneTrickRatio: 0.736
+    top3Rate: 0.25,
+    oneTrickRatio: 0.589
   },
   charlotte: {
     games: 4,
-    avgPlacement: 2,
+    avgPlacement: 2.5,
     winRate: 0.5,
-    top3Rate: 0.75,
-    oneTrickRatio: 0.563
+    top3Rate: 0.5,
+    oneTrickRatio: 0.663
   },
-  lenore: {
+  lenox: {
     games: 3,
-    avgPlacement: 4.67,
-    winRate: 0,
+    avgPlacement: 5,
+    winRate: 0.333,
     top3Rate: 0.333,
-    oneTrickRatio: 0.569
+    oneTrickRatio: 0.777
   },
   johann: {
     games: 2,
@@ -32680,19 +32862,26 @@ export const rankerCandidateStats = {
     top3Rate: 0.5,
     oneTrickRatio: 0.539
   },
-  elena: {
+  henry: {
     games: 2,
-    avgPlacement: 5,
-    winRate: 0,
+    avgPlacement: 2.5,
+    winRate: 0.5,
     top3Rate: 0.5,
-    oneTrickRatio: 0.464
+    oneTrickRatio: 0.447
   },
   alonso: {
     games: 2,
-    avgPlacement: 2.5,
+    avgPlacement: 3,
+    winRate: 0.5,
+    top3Rate: 0.5,
+    oneTrickRatio: 0.891
+  },
+  camilo: {
+    games: 2,
+    avgPlacement: 4.5,
     winRate: 0,
-    top3Rate: 1,
-    oneTrickRatio: 0.894
+    top3Rate: 0,
+    oneTrickRatio: 0.803
   }
 };
 
