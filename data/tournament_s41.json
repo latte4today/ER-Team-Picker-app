@@ -57790,5 +57790,1381 @@
         "assists": 0
       }
     ]
+  },
+  {
+    "gameId": 8438,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:16:31.031+0900",
+    "teamNumber": 4,
+    "placement": 1,
+    "win": 1,
+    "top3": 1,
+    "characterNums": [
+      6,
+      43,
+      68
+    ],
+    "rankScore": 10,
+    "killScore": 10,
+    "players": [
+      {
+        "nickname": "JNE_JINho",
+        "characterNum": 6,
+        "weaponCode": 8,
+        "core": 7000601,
+        "kills": 4,
+        "assists": 5
+      },
+      {
+        "nickname": "JNE_JUMO",
+        "characterNum": 68,
+        "weaponCode": 1,
+        "core": 7000201,
+        "kills": 2,
+        "assists": 6
+      },
+      {
+        "nickname": "JNE_Siko",
+        "characterNum": 43,
+        "weaponCode": 5,
+        "core": 7000501,
+        "kills": 4,
+        "assists": 4
+      }
+    ]
+  },
+  {
+    "gameId": 8438,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:16:31.031+0900",
+    "teamNumber": 2,
+    "placement": 2,
+    "win": 0,
+    "top3": 1,
+    "characterNums": [
+      18,
+      45,
+      69
+    ],
+    "rankScore": 7,
+    "killScore": 9.5,
+    "players": [
+      {
+        "nickname": "GNS_DINA",
+        "characterNum": 45,
+        "weaponCode": 4,
+        "core": 7200301,
+        "kills": 2,
+        "assists": 9
+      },
+      {
+        "nickname": "GNS_Luminal",
+        "characterNum": 18,
+        "weaponCode": 15,
+        "core": 7000401,
+        "kills": 7,
+        "assists": 4
+      },
+      {
+        "nickname": "GNS_MaeGok",
+        "characterNum": 69,
+        "weaponCode": 9,
+        "core": 7200501,
+        "kills": 2,
+        "assists": 8
+      }
+    ]
+  },
+  {
+    "gameId": 8438,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:16:31.031+0900",
+    "teamNumber": 3,
+    "placement": 3,
+    "win": 0,
+    "top3": 1,
+    "characterNums": [
+      21,
+      53,
+      54
+    ],
+    "rankScore": 5,
+    "killScore": 15,
+    "players": [
+      {
+        "nickname": "DTS_OneCircle",
+        "characterNum": 54,
+        "weaponCode": 8,
+        "core": 7000201,
+        "kills": 6,
+        "assists": 7
+      },
+      {
+        "nickname": "DTS_Taegyung",
+        "characterNum": 53,
+        "weaponCode": 14,
+        "core": 7100501,
+        "kills": 1,
+        "assists": 12
+      },
+      {
+        "nickname": "DTS_Fable",
+        "characterNum": 21,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 10,
+        "assists": 3
+      }
+    ]
+  },
+  {
+    "gameId": 8438,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:16:31.031+0900",
+    "teamNumber": 7,
+    "placement": 4,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      32,
+      71,
+      91
+    ],
+    "rankScore": 4,
+    "killScore": 6.5,
+    "players": [
+      {
+        "nickname": "GSL_Yeona",
+        "characterNum": 32,
+        "weaponCode": 5,
+        "core": 7000601,
+        "kills": 5,
+        "assists": 3
+      },
+      {
+        "nickname": "GSL_Nizika",
+        "characterNum": 71,
+        "weaponCode": 14,
+        "core": 7100101,
+        "kills": 3,
+        "assists": 4
+      },
+      {
+        "nickname": "GSL_Xboy",
+        "characterNum": 91,
+        "weaponCode": 16,
+        "core": 7200301,
+        "kills": 1,
+        "assists": 6
+      }
+    ]
+  },
+  {
+    "gameId": 8438,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:16:31.031+0900",
+    "teamNumber": 8,
+    "placement": 5,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      18,
+      45,
+      69
+    ],
+    "rankScore": 3,
+    "killScore": 3,
+    "players": [
+      {
+        "nickname": "MIR_Peng",
+        "characterNum": 45,
+        "weaponCode": 4,
+        "core": 7200301,
+        "kills": 1,
+        "assists": 2
+      },
+      {
+        "nickname": "MIR_March",
+        "characterNum": 69,
+        "weaponCode": 9,
+        "core": 7200501,
+        "kills": 1,
+        "assists": 3
+      },
+      {
+        "nickname": "MIR_CanDoit",
+        "characterNum": 18,
+        "weaponCode": 15,
+        "core": 7000401,
+        "kills": 2,
+        "assists": 1
+      }
+    ]
+  },
+  {
+    "gameId": 8438,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:16:31.031+0900",
+    "teamNumber": 6,
+    "placement": 6,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      53,
+      69,
+      71
+    ],
+    "rankScore": 2,
+    "killScore": 3.5,
+    "players": [
+      {
+        "nickname": "GIN_ZeroJin",
+        "characterNum": 71,
+        "weaponCode": 14,
+        "core": 7100101,
+        "kills": 2,
+        "assists": 2
+      },
+      {
+        "nickname": "GIN_ing9",
+        "characterNum": 53,
+        "weaponCode": 14,
+        "core": 7100501,
+        "kills": 2,
+        "assists": 1
+      },
+      {
+        "nickname": "GIN_E8",
+        "characterNum": 69,
+        "weaponCode": 9,
+        "core": 7200501,
+        "kills": 0,
+        "assists": 3
+      }
+    ]
+  },
+  {
+    "gameId": 8438,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:16:31.031+0900",
+    "teamNumber": 1,
+    "placement": 7,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      30,
+      32,
+      60
+    ],
+    "rankScore": 1,
+    "killScore": 0.5,
+    "players": [
+      {
+        "nickname": "INW_Blaster",
+        "characterNum": 60,
+        "weaponCode": 6,
+        "core": 7000401,
+        "kills": 0,
+        "assists": 0
+      },
+      {
+        "nickname": "INW_Senaphine",
+        "characterNum": 30,
+        "weaponCode": 13,
+        "core": 7200301,
+        "kills": 0,
+        "assists": 0
+      },
+      {
+        "nickname": "INW_GNCR",
+        "characterNum": 32,
+        "weaponCode": 5,
+        "core": 7000601,
+        "kills": 1,
+        "assists": 0
+      }
+    ]
+  },
+  {
+    "gameId": 8438,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:16:31.031+0900",
+    "teamNumber": 5,
+    "placement": 8,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      42,
+      70,
+      86
+    ],
+    "rankScore": 0,
+    "killScore": 3,
+    "players": [
+      {
+        "nickname": "CNJ_KCW",
+        "characterNum": 42,
+        "weaponCode": 24,
+        "core": 7200201,
+        "kills": 2,
+        "assists": 4
+      },
+      {
+        "nickname": "CNJ_100Soo",
+        "characterNum": 86,
+        "weaponCode": 1,
+        "core": 7100201,
+        "kills": 1,
+        "assists": 5
+      },
+      {
+        "nickname": "CNJ_hoyoung",
+        "characterNum": 70,
+        "weaponCode": 6,
+        "core": 7000601,
+        "kills": 3,
+        "assists": 2
+      }
+    ]
+  },
+  {
+    "gameId": 8439,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:48:02.002+0900",
+    "teamNumber": 6,
+    "placement": 1,
+    "win": 1,
+    "top3": 1,
+    "characterNums": [
+      21,
+      55,
+      81
+    ],
+    "rankScore": 10,
+    "killScore": 9.5,
+    "players": [
+      {
+        "nickname": "GIN_ZeroJin",
+        "characterNum": 81,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 5,
+        "assists": 6
+      },
+      {
+        "nickname": "GIN_ing9",
+        "characterNum": 55,
+        "weaponCode": 14,
+        "core": 7100101,
+        "kills": 2,
+        "assists": 6
+      },
+      {
+        "nickname": "GIN_E8",
+        "characterNum": 21,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 4,
+        "assists": 5
+      }
+    ]
+  },
+  {
+    "gameId": 8439,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:48:02.002+0900",
+    "teamNumber": 4,
+    "placement": 2,
+    "win": 0,
+    "top3": 1,
+    "characterNums": [
+      6,
+      43,
+      68
+    ],
+    "rankScore": 7,
+    "killScore": 7.5,
+    "players": [
+      {
+        "nickname": "JNE_JINho",
+        "characterNum": 6,
+        "weaponCode": 8,
+        "core": 7000601,
+        "kills": 5,
+        "assists": 4
+      },
+      {
+        "nickname": "JNE_JUMO",
+        "characterNum": 68,
+        "weaponCode": 1,
+        "core": 7000201,
+        "kills": 2,
+        "assists": 9
+      },
+      {
+        "nickname": "JNE_Siko",
+        "characterNum": 43,
+        "weaponCode": 5,
+        "core": 7000501,
+        "kills": 4,
+        "assists": 4
+      }
+    ]
+  },
+  {
+    "gameId": 8439,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:48:02.002+0900",
+    "teamNumber": 3,
+    "placement": 3,
+    "win": 0,
+    "top3": 1,
+    "characterNums": [
+      21,
+      53,
+      54
+    ],
+    "rankScore": 5,
+    "killScore": 9.5,
+    "players": [
+      {
+        "nickname": "DTS_OneCircle",
+        "characterNum": 54,
+        "weaponCode": 8,
+        "core": 7000201,
+        "kills": 4,
+        "assists": 4
+      },
+      {
+        "nickname": "DTS_Taegyung",
+        "characterNum": 53,
+        "weaponCode": 14,
+        "core": 7100501,
+        "kills": 4,
+        "assists": 3
+      },
+      {
+        "nickname": "DTS_Fable",
+        "characterNum": 21,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 2,
+        "assists": 3
+      }
+    ]
+  },
+  {
+    "gameId": 8439,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:48:02.002+0900",
+    "teamNumber": 1,
+    "placement": 4,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      45,
+      60,
+      89
+    ],
+    "rankScore": 4,
+    "killScore": 16,
+    "players": [
+      {
+        "nickname": "INW_Blaster",
+        "characterNum": 60,
+        "weaponCode": 6,
+        "core": 7000401,
+        "kills": 4,
+        "assists": 10
+      },
+      {
+        "nickname": "INW_Senaphine",
+        "characterNum": 45,
+        "weaponCode": 4,
+        "core": 7200301,
+        "kills": 2,
+        "assists": 13
+      },
+      {
+        "nickname": "INW_GNCR",
+        "characterNum": 89,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 12,
+        "assists": 5
+      }
+    ]
+  },
+  {
+    "gameId": 8439,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:48:02.002+0900",
+    "teamNumber": 5,
+    "placement": 5,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      42,
+      70,
+      86
+    ],
+    "rankScore": 3,
+    "killScore": 4,
+    "players": [
+      {
+        "nickname": "CNJ_KCW",
+        "characterNum": 42,
+        "weaponCode": 24,
+        "core": 7200201,
+        "kills": 2,
+        "assists": 1
+      },
+      {
+        "nickname": "CNJ_100Soo",
+        "characterNum": 86,
+        "weaponCode": 1,
+        "core": 7100201,
+        "kills": 0,
+        "assists": 3
+      },
+      {
+        "nickname": "CNJ_hoyoung",
+        "characterNum": 70,
+        "weaponCode": 6,
+        "core": 7000601,
+        "kills": 2,
+        "assists": 2
+      }
+    ]
+  },
+  {
+    "gameId": 8439,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:48:02.002+0900",
+    "teamNumber": 8,
+    "placement": 6,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      13,
+      31,
+      79
+    ],
+    "rankScore": 2,
+    "killScore": 4,
+    "players": [
+      {
+        "nickname": "MIR_Peng",
+        "characterNum": 13,
+        "weaponCode": 15,
+        "core": 7200201,
+        "kills": 1,
+        "assists": 3
+      },
+      {
+        "nickname": "MIR_March",
+        "characterNum": 79,
+        "weaponCode": 8,
+        "core": 7000501,
+        "kills": 2,
+        "assists": 2
+      },
+      {
+        "nickname": "MIR_CanDoit",
+        "characterNum": 31,
+        "weaponCode": 7,
+        "core": 7000601,
+        "kills": 2,
+        "assists": 2
+      }
+    ]
+  },
+  {
+    "gameId": 8439,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:48:02.002+0900",
+    "teamNumber": 7,
+    "placement": 7,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      55,
+      56,
+      70
+    ],
+    "rankScore": 1,
+    "killScore": 6,
+    "players": [
+      {
+        "nickname": "GSL_Yeona",
+        "characterNum": 70,
+        "weaponCode": 6,
+        "core": 7000601,
+        "kills": 3,
+        "assists": 4
+      },
+      {
+        "nickname": "GSL_Nizika",
+        "characterNum": 56,
+        "weaponCode": 20,
+        "core": 7100101,
+        "kills": 1,
+        "assists": 7
+      },
+      {
+        "nickname": "GSL_Xboy",
+        "characterNum": 55,
+        "weaponCode": 14,
+        "core": 7100101,
+        "kills": 7,
+        "assists": 1
+      }
+    ]
+  },
+  {
+    "gameId": 8439,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T19:48:02.002+0900",
+    "teamNumber": 2,
+    "placement": 8,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      13,
+      51,
+      62
+    ],
+    "rankScore": 0,
+    "killScore": 6.5,
+    "players": [
+      {
+        "nickname": "GNS_DINA",
+        "characterNum": 13,
+        "weaponCode": 15,
+        "core": 7200201,
+        "kills": 0,
+        "assists": 7
+      },
+      {
+        "nickname": "GNS_Luminal",
+        "characterNum": 62,
+        "weaponCode": 11,
+        "core": 7000401,
+        "kills": 6,
+        "assists": 1
+      },
+      {
+        "nickname": "GNS_MaeGok",
+        "characterNum": 51,
+        "weaponCode": 22,
+        "core": 7211301,
+        "kills": 1,
+        "assists": 5
+      }
+    ]
+  },
+  {
+    "gameId": 8440,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T20:29:25.025+0900",
+    "teamNumber": 3,
+    "placement": 1,
+    "win": 1,
+    "top3": 1,
+    "characterNums": [
+      21,
+      53,
+      54
+    ],
+    "rankScore": 10,
+    "killScore": 9.5,
+    "players": [
+      {
+        "nickname": "DTS_OneCircle",
+        "characterNum": 54,
+        "weaponCode": 8,
+        "core": 7000201,
+        "kills": 4,
+        "assists": 4
+      },
+      {
+        "nickname": "DTS_Taegyung",
+        "characterNum": 53,
+        "weaponCode": 14,
+        "core": 7100501,
+        "kills": 3,
+        "assists": 5
+      },
+      {
+        "nickname": "DTS_Fable",
+        "characterNum": 21,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 3,
+        "assists": 6
+      }
+    ]
+  },
+  {
+    "gameId": 8440,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T20:29:25.025+0900",
+    "teamNumber": 2,
+    "placement": 2,
+    "win": 0,
+    "top3": 1,
+    "characterNums": [
+      13,
+      51,
+      62
+    ],
+    "rankScore": 7,
+    "killScore": 14,
+    "players": [
+      {
+        "nickname": "GNS_DINA",
+        "characterNum": 13,
+        "weaponCode": 15,
+        "core": 7200201,
+        "kills": 2,
+        "assists": 13
+      },
+      {
+        "nickname": "GNS_Luminal",
+        "characterNum": 62,
+        "weaponCode": 11,
+        "core": 7000401,
+        "kills": 11,
+        "assists": 4
+      },
+      {
+        "nickname": "GNS_MaeGok",
+        "characterNum": 51,
+        "weaponCode": 22,
+        "core": 7200501,
+        "kills": 2,
+        "assists": 13
+      }
+    ]
+  },
+  {
+    "gameId": 8440,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T20:29:25.025+0900",
+    "teamNumber": 5,
+    "placement": 3,
+    "win": 0,
+    "top3": 1,
+    "characterNums": [
+      33,
+      38,
+      41
+    ],
+    "rankScore": 5,
+    "killScore": 10,
+    "players": [
+      {
+        "nickname": "CNJ_KCW",
+        "characterNum": 33,
+        "weaponCode": 1,
+        "core": 7100201,
+        "kills": 1,
+        "assists": 9
+      },
+      {
+        "nickname": "CNJ_100Soo",
+        "characterNum": 41,
+        "weaponCode": 24,
+        "core": 7200301,
+        "kills": 1,
+        "assists": 9
+      },
+      {
+        "nickname": "CNJ_hoyoung",
+        "characterNum": 38,
+        "weaponCode": 9,
+        "core": 7000601,
+        "kills": 9,
+        "assists": 2
+      }
+    ]
+  },
+  {
+    "gameId": 8440,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T20:29:25.025+0900",
+    "teamNumber": 4,
+    "placement": 4,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      6,
+      43,
+      68
+    ],
+    "rankScore": 4,
+    "killScore": 4.5,
+    "players": [
+      {
+        "nickname": "JNE_JINho",
+        "characterNum": 6,
+        "weaponCode": 8,
+        "core": 7000601,
+        "kills": 5,
+        "assists": 0
+      },
+      {
+        "nickname": "JNE_JUMO",
+        "characterNum": 68,
+        "weaponCode": 1,
+        "core": 7000201,
+        "kills": 0,
+        "assists": 4
+      },
+      {
+        "nickname": "JNE_Siko",
+        "characterNum": 43,
+        "weaponCode": 5,
+        "core": 7000501,
+        "kills": 0,
+        "assists": 5
+      }
+    ]
+  },
+  {
+    "gameId": 8440,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T20:29:25.025+0900",
+    "teamNumber": 6,
+    "placement": 5,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      21,
+      55,
+      81
+    ],
+    "rankScore": 3,
+    "killScore": 5.5,
+    "players": [
+      {
+        "nickname": "GIN_ZeroJin",
+        "characterNum": 81,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 3,
+        "assists": 2
+      },
+      {
+        "nickname": "GIN_ing9",
+        "characterNum": 55,
+        "weaponCode": 14,
+        "core": 7100101,
+        "kills": 3,
+        "assists": 4
+      },
+      {
+        "nickname": "GIN_E8",
+        "characterNum": 21,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 1,
+        "assists": 4
+      }
+    ]
+  },
+  {
+    "gameId": 8440,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T20:29:25.025+0900",
+    "teamNumber": 1,
+    "placement": 6,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      60,
+      89,
+      91
+    ],
+    "rankScore": 2,
+    "killScore": 2.5,
+    "players": [
+      {
+        "nickname": "INW_Blaster",
+        "characterNum": 60,
+        "weaponCode": 6,
+        "core": 7000401,
+        "kills": 2,
+        "assists": 2
+      },
+      {
+        "nickname": "INW_Senaphine",
+        "characterNum": 91,
+        "weaponCode": 16,
+        "core": 7200301,
+        "kills": 1,
+        "assists": 3
+      },
+      {
+        "nickname": "INW_GNCR",
+        "characterNum": 89,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 1,
+        "assists": 3
+      }
+    ]
+  },
+  {
+    "gameId": 8440,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T20:29:25.025+0900",
+    "teamNumber": 8,
+    "placement": 7,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      13,
+      72,
+      79
+    ],
+    "rankScore": 1,
+    "killScore": 3,
+    "players": [
+      {
+        "nickname": "MIR_Peng",
+        "characterNum": 13,
+        "weaponCode": 15,
+        "core": 7200201,
+        "kills": 0,
+        "assists": 3
+      },
+      {
+        "nickname": "MIR_March",
+        "characterNum": 79,
+        "weaponCode": 8,
+        "core": 7000501,
+        "kills": 1,
+        "assists": 3
+      },
+      {
+        "nickname": "MIR_CanDoit",
+        "characterNum": 72,
+        "weaponCode": 11,
+        "core": 7000601,
+        "kills": 3,
+        "assists": 1
+      }
+    ]
+  },
+  {
+    "gameId": 8440,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T20:29:25.025+0900",
+    "teamNumber": 7,
+    "placement": 8,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      32,
+      71,
+      91
+    ],
+    "rankScore": 0,
+    "killScore": 3.5,
+    "players": [
+      {
+        "nickname": "GSL_Yeona",
+        "characterNum": 32,
+        "weaponCode": 5,
+        "core": 7000601,
+        "kills": 1,
+        "assists": 2
+      },
+      {
+        "nickname": "GSL_Nizika",
+        "characterNum": 71,
+        "weaponCode": 14,
+        "core": 7100101,
+        "kills": 3,
+        "assists": 1
+      },
+      {
+        "nickname": "GSL_Xboy",
+        "characterNum": 91,
+        "weaponCode": 16,
+        "core": 7200301,
+        "kills": 0,
+        "assists": 4
+      }
+    ]
+  },
+  {
+    "gameId": 8442,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T21:01:27.027+0900",
+    "teamNumber": 3,
+    "placement": 1,
+    "win": 1,
+    "top3": 1,
+    "characterNums": [
+      21,
+      53,
+      54
+    ],
+    "rankScore": 10,
+    "killScore": 12.5,
+    "players": [
+      {
+        "nickname": "DTS_OneCircle",
+        "characterNum": 54,
+        "weaponCode": 8,
+        "core": 7000201,
+        "kills": 7,
+        "assists": 5
+      },
+      {
+        "nickname": "DTS_Taegyung",
+        "characterNum": 53,
+        "weaponCode": 14,
+        "core": 7100501,
+        "kills": 3,
+        "assists": 7
+      },
+      {
+        "nickname": "DTS_Fable",
+        "characterNum": 21,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 5,
+        "assists": 7
+      }
+    ]
+  },
+  {
+    "gameId": 8442,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T21:01:27.027+0900",
+    "teamNumber": 6,
+    "placement": 2,
+    "win": 0,
+    "top3": 1,
+    "characterNums": [
+      21,
+      55,
+      81
+    ],
+    "rankScore": 7,
+    "killScore": 10,
+    "players": [
+      {
+        "nickname": "GIN_ZeroJin",
+        "characterNum": 81,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 7,
+        "assists": 3
+      },
+      {
+        "nickname": "GIN_ing9",
+        "characterNum": 55,
+        "weaponCode": 14,
+        "core": 7100101,
+        "kills": 2,
+        "assists": 7
+      },
+      {
+        "nickname": "GIN_E8",
+        "characterNum": 21,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 4,
+        "assists": 6
+      }
+    ]
+  },
+  {
+    "gameId": 8442,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T21:01:27.027+0900",
+    "teamNumber": 5,
+    "placement": 3,
+    "win": 0,
+    "top3": 1,
+    "characterNums": [
+      33,
+      38,
+      41
+    ],
+    "rankScore": 5,
+    "killScore": 11,
+    "players": [
+      {
+        "nickname": "CNJ_KCW",
+        "characterNum": 33,
+        "weaponCode": 1,
+        "core": 7100201,
+        "kills": 4,
+        "assists": 7
+      },
+      {
+        "nickname": "CNJ_100Soo",
+        "characterNum": 41,
+        "weaponCode": 24,
+        "core": 7200301,
+        "kills": 0,
+        "assists": 11
+      },
+      {
+        "nickname": "CNJ_hoyoung",
+        "characterNum": 38,
+        "weaponCode": 9,
+        "core": 7000601,
+        "kills": 9,
+        "assists": 4
+      }
+    ]
+  },
+  {
+    "gameId": 8442,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T21:01:27.027+0900",
+    "teamNumber": 8,
+    "placement": 4,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      18,
+      45,
+      69
+    ],
+    "rankScore": 4,
+    "killScore": 9,
+    "players": [
+      {
+        "nickname": "MIR_Peng",
+        "characterNum": 45,
+        "weaponCode": 4,
+        "core": 7200301,
+        "kills": 2,
+        "assists": 7
+      },
+      {
+        "nickname": "MIR_March",
+        "characterNum": 69,
+        "weaponCode": 9,
+        "core": 7200501,
+        "kills": 1,
+        "assists": 8
+      },
+      {
+        "nickname": "MIR_CanDoit",
+        "characterNum": 18,
+        "weaponCode": 15,
+        "core": 7000401,
+        "kills": 6,
+        "assists": 3
+      }
+    ]
+  },
+  {
+    "gameId": 8442,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T21:01:27.027+0900",
+    "teamNumber": 4,
+    "placement": 5,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      21,
+      24,
+      33
+    ],
+    "rankScore": 3,
+    "killScore": 4,
+    "players": [
+      {
+        "nickname": "JNE_JINho",
+        "characterNum": 21,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 3,
+        "assists": 1
+      },
+      {
+        "nickname": "JNE_JUMO",
+        "characterNum": 33,
+        "weaponCode": 1,
+        "core": 7100101,
+        "kills": 0,
+        "assists": 4
+      },
+      {
+        "nickname": "JNE_Siko",
+        "characterNum": 24,
+        "weaponCode": 21,
+        "core": 7000201,
+        "kills": 2,
+        "assists": 1
+      }
+    ]
+  },
+  {
+    "gameId": 8442,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T21:01:27.027+0900",
+    "teamNumber": 1,
+    "placement": 6,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      45,
+      60,
+      89
+    ],
+    "rankScore": 2,
+    "killScore": 5.5,
+    "players": [
+      {
+        "nickname": "INW_Blaster",
+        "characterNum": 60,
+        "weaponCode": 6,
+        "core": 7000401,
+        "kills": 3,
+        "assists": 4
+      },
+      {
+        "nickname": "INW_Senaphine",
+        "characterNum": 45,
+        "weaponCode": 4,
+        "core": 7200301,
+        "kills": 0,
+        "assists": 3
+      },
+      {
+        "nickname": "INW_GNCR",
+        "characterNum": 89,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 6,
+        "assists": 2
+      }
+    ]
+  },
+  {
+    "gameId": 8442,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T21:01:27.027+0900",
+    "teamNumber": 7,
+    "placement": 7,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      21,
+      71,
+      91
+    ],
+    "rankScore": 1,
+    "killScore": 6.5,
+    "players": [
+      {
+        "nickname": "GSL_Yeona",
+        "characterNum": 21,
+        "weaponCode": 9,
+        "core": 7000401,
+        "kills": 5,
+        "assists": 2
+      },
+      {
+        "nickname": "GSL_Nizika",
+        "characterNum": 71,
+        "weaponCode": 14,
+        "core": 7100101,
+        "kills": 3,
+        "assists": 3
+      },
+      {
+        "nickname": "GSL_Xboy",
+        "characterNum": 91,
+        "weaponCode": 16,
+        "core": 7200301,
+        "kills": 0,
+        "assists": 8
+      }
+    ]
+  },
+  {
+    "gameId": 8442,
+    "seasonId": 43,
+    "matchingMode": 4,
+    "startDtm": "2026-12-25T21:01:27.027+0900",
+    "teamNumber": 2,
+    "placement": 8,
+    "win": 0,
+    "top3": 0,
+    "characterNums": [
+      18,
+      45,
+      69
+    ],
+    "rankScore": 0,
+    "killScore": 2.5,
+    "players": [
+      {
+        "nickname": "GNS_DINA",
+        "characterNum": 45,
+        "weaponCode": 4,
+        "core": 7200301,
+        "kills": 0,
+        "assists": 3
+      },
+      {
+        "nickname": "GNS_Luminal",
+        "characterNum": 18,
+        "weaponCode": 15,
+        "core": 7000401,
+        "kills": 4,
+        "assists": 0
+      },
+      {
+        "nickname": "GNS_MaeGok",
+        "characterNum": 69,
+        "weaponCode": 9,
+        "core": 7200501,
+        "kills": 0,
+        "assists": 1
+      }
+    ]
   }
 ]
