@@ -1,2 +1,2 @@
 // Generated public season metadata.
-export const seasonState = {"schemaVersion":1,"generatedAt":"2026-12-27T06:22:16.156Z","seasonId":43,"seasonKey":"SEASON_22","displaySeason":13,"phase":"ranked","patch":13040,"phaseStartedAt":"2026-11-19T13:45:44.372Z"};
+export const seasonState = {"schemaVersion":1,"generatedAt":"2026-12-27T11:22:40.033Z","seasonId":43,"seasonKey":"SEASON_22","displaySeason":13,"phase":"ranked","patch":13040,"phaseStartedAt":"2026-11-19T13:45:44.372Z"};
