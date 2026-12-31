@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:08:49.699Z",
+  "generatedAt": "2026-12-31T12:39:06.469Z",
   "note": "Baseline snapshot for recommendation results when no trait cores are explicitly selected.",
   "cases": [
     {
@@ -8,70 +8,70 @@
       "selected": [],
       "cores": {},
       "count": 41,
-      "digest": "6304d36dd1b72af5",
+      "digest": "7f23257205e349cc",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.207
+          "total": 0.208
         },
         {
           "rank": 2,
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.193
+          "total": 0.191
         },
         {
           "rank": 3,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.147
+          "total": 0.148
         },
         {
           "rank": 4,
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.105
+          "total": 0.114
         },
         {
           "rank": 5,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.102
+          "total": 0.1
         },
         {
           "rank": 6,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.089
+          "total": 0.092
         },
         {
           "rank": 7,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.139
+          "total": 0.141
         },
         {
           "rank": 8,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.072
+          "total": 0.071
         },
         {
           "rank": 9,
           "variantId": "zahir:throw",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.055
+          "total": 0.053
         },
         {
           "rank": 10,
@@ -90,28 +90,28 @@
       ],
       "cores": {},
       "count": 40,
-      "digest": "a471b07c76824d6b",
+      "digest": "73d0b5c2142b7126",
       "results": [
         {
           "rank": 1,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.709
+          "total": 1.71
         },
         {
           "rank": 2,
           "variantId": "theodore:sniper_rifle",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.705
+          "total": 1.704
         },
         {
           "rank": 3,
           "variantId": "arda:arcana",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.69
+          "total": 1.689
         },
         {
           "rank": 4,
@@ -125,14 +125,14 @@
           "variantId": "tia:bat",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.495
+          "total": 1.489
         },
         {
           "rank": 6,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.486
+          "total": 1.487
         },
         {
           "rank": 7,
@@ -146,21 +146,21 @@
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.482
+          "total": 1.48
         },
         {
           "rank": 9,
           "variantId": "hyejin:shuriken",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.427
+          "total": 1.425
         },
         {
           "rank": 10,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.406
+          "total": 1.407
         }
       ]
     },
@@ -172,7 +172,7 @@
       ],
       "cores": {},
       "count": 35,
-      "digest": "13ccd1281250d0fe",
+      "digest": "806e956534456b9f",
       "results": [
         {
           "rank": 1,
@@ -193,21 +193,21 @@
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.202
+          "total": 2.201
         },
         {
           "rank": 4,
-          "variantId": "barbara:pistol",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 2.196
-        },
-        {
-          "rank": 5,
           "variantId": "nathapon:camera",
           "core": "7000201",
           "coreName": "취약",
-          "total": 2.193
+          "total": 2.199
+        },
+        {
+          "rank": 5,
+          "variantId": "barbara:pistol",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 2.199
         },
         {
           "rank": 6,
@@ -221,7 +221,7 @@
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.154
+          "total": 2.155
         },
         {
           "rank": 8,
@@ -235,14 +235,14 @@
           "variantId": "eva:throw",
           "core": "7000201",
           "coreName": "취약",
-          "total": 2.118
+          "total": 2.117
         },
         {
           "rank": 10,
           "variantId": "henry:shuriken",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.118
+          "total": 2.111
         }
       ]
     },
@@ -254,21 +254,21 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "c5415332efc4c0f0",
+      "digest": "8d4f20832ba8505a",
       "results": [
         {
           "rank": 1,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.984
+          "total": 1.983
         },
         {
           "rank": 2,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.972
+          "total": 1.973
         },
         {
           "rank": 3,
@@ -289,14 +289,14 @@
           "variantId": "theodore:sniper_rifle",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.952
+          "total": 1.951
         },
         {
           "rank": 6,
           "variantId": "hyejin:shuriken",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.94
+          "total": 1.939
         },
         {
           "rank": 7,
@@ -310,21 +310,21 @@
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.915
+          "total": 1.916
         },
         {
           "rank": 9,
           "variantId": "tia:bat",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.888
+          "total": 1.882
         },
         {
           "rank": 10,
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.87
+          "total": 1.869
         }
       ]
     },
@@ -336,42 +336,42 @@
       ],
       "cores": {},
       "count": 38,
-      "digest": "b1f1199a407e6224",
+      "digest": "3a82541a9c9f1cb9",
       "results": [
         {
           "rank": 1,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.127
+          "total": 2.128
         },
         {
           "rank": 2,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 2.113
+          "total": 2.111
         },
         {
           "rank": 3,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.037
+          "total": 2.038
         },
         {
           "rank": 4,
           "variantId": "hyejin:shuriken",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.001
+          "total": 2
         },
         {
           "rank": 5,
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.991
+          "total": 1.99
         },
         {
           "rank": 6,
@@ -392,21 +392,21 @@
           "variantId": "tazia:shuriken",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.947
+          "total": 1.948
         },
         {
           "rank": 9,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.912
+          "total": 1.913
         },
         {
           "rank": 10,
           "variantId": "lucia:sniper_rifle",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.902
+          "total": 1.901
         }
       ]
     },
@@ -418,21 +418,21 @@
       ],
       "cores": {},
       "count": 52,
-      "digest": "136dcf74b30a42c2",
+      "digest": "84bc5d7e4d9a3389",
       "results": [
         {
           "rank": 1,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.165
+          "total": 2.166
         },
         {
           "rank": 2,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.071
+          "total": 2.069
         },
         {
           "rank": 3,
@@ -446,34 +446,34 @@
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.993
+          "total": 1.992
         },
         {
           "rank": 5,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 1.951
+          "total": 1.954
         },
         {
           "rank": 6,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.92
+          "total": 1.919
         },
         {
           "rank": 7,
-          "variantId": "alonso:glove",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 1.911
-        },
-        {
-          "rank": 8,
           "variantId": "sua:hammer",
           "core": "7200501",
           "coreName": "헌신",
+          "total": 1.917
+        },
+        {
+          "rank": 8,
+          "variantId": "alonso:glove",
+          "core": "7200301",
+          "coreName": "치유 드론",
           "total": 1.907
         },
         {
@@ -485,10 +485,10 @@
         },
         {
           "rank": 10,
-          "variantId": "hyunwoo:tonfa",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 1.884
+          "variantId": "mirka:hammer",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 1.878
         }
       ]
     },
@@ -500,14 +500,14 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "c3957e16ffd61eaf",
+      "digest": "c477c33e20e875e6",
       "results": [
         {
           "rank": 1,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.379
+          "total": 2.38
         },
         {
           "rank": 2,
@@ -521,56 +521,56 @@
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.271
+          "total": 2.273
         },
         {
           "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.258
+          "total": 2.259
         },
         {
           "rank": 5,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.19
+          "total": 2.189
         },
         {
           "rank": 6,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.148
+          "total": 2.147
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.109
+          "total": 2.108
         },
         {
           "rank": 8,
           "variantId": "alonso:glove",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.02
+          "total": 2.016
         },
         {
           "rank": 9,
           "variantId": "garnet:bat",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.012
+          "total": 2.011
         },
         {
           "rank": 10,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.997
+          "total": 1.996
         }
       ]
     },
@@ -582,14 +582,14 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "1d1616d8a254ea12",
+      "digest": "71b78607a8a784a5",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.665
+          "total": 2.66
         },
         {
           "rank": 2,
@@ -600,45 +600,45 @@
         },
         {
           "rank": 3,
-          "variantId": "mai:whip",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.327
-        },
-        {
-          "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.326
+          "total": 2.329
+        },
+        {
+          "rank": 4,
+          "variantId": "mai:whip",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.328
         },
         {
           "rank": 5,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.303
+          "total": 2.302
         },
         {
           "rank": 6,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.258
+          "total": 2.257
         },
         {
           "rank": 7,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.243
+          "total": 2.241
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.176
+          "total": 2.177
         },
         {
           "rank": 9,
@@ -664,49 +664,49 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "4651f59a723764e4",
+      "digest": "1215bd7bcfb7a0d9",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.553
+          "total": 2.548
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.457
+          "total": 2.458
         },
         {
           "rank": 3,
-          "variantId": "mai:whip",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.292
-        },
-        {
-          "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.291
+          "total": 2.294
+        },
+        {
+          "rank": 4,
+          "variantId": "mai:whip",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.293
         },
         {
           "rank": 5,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.232
+          "total": 2.23
         },
         {
           "rank": 6,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.231
+          "total": 2.23
         },
         {
           "rank": 7,
@@ -720,7 +720,7 @@
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.151
+          "total": 2.152
         },
         {
           "rank": 9,
@@ -734,7 +734,7 @@
           "variantId": "garnet:bat",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.072
+          "total": 2.071
         }
       ]
     },
@@ -746,35 +746,35 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "ef610b245381bae2",
+      "digest": "ecef125dfa29560c",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.676
+          "total": 2.671
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.485
+          "total": 2.486
         },
         {
           "rank": 3,
-          "variantId": "mai:whip",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.324
-        },
-        {
-          "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.323
+          "total": 2.326
+        },
+        {
+          "rank": 4,
+          "variantId": "mai:whip",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.325
         },
         {
           "rank": 5,
@@ -788,35 +788,35 @@
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.254
+          "total": 2.253
         },
         {
           "rank": 7,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.243
+          "total": 2.241
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.172
+          "total": 2.173
         },
         {
           "rank": 9,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.099
+          "total": 2.098
         },
         {
           "rank": 10,
           "variantId": "garnet:bat",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.094
+          "total": 2.093
         }
       ]
     },
@@ -828,14 +828,14 @@
       ],
       "cores": {},
       "count": 45,
-      "digest": "67549fdc7d232abc",
+      "digest": "3ad62a5522c346b4",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.591
+          "total": 2.594
         },
         {
           "rank": 2,
@@ -849,7 +849,7 @@
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.485
+          "total": 2.484
         },
         {
           "rank": 4,
@@ -860,24 +860,24 @@
         },
         {
           "rank": 5,
+          "variantId": "chiara:rapier",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 2.459
+        },
+        {
+          "rank": 6,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
           "total": 2.456
         },
         {
-          "rank": 6,
-          "variantId": "chiara:rapier",
-          "core": "7000401",
-          "coreName": "흡혈마",
-          "total": 2.454
-        },
-        {
           "rank": 7,
           "variantId": "echion:vf_prosthetic",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.449
+          "total": 2.45
         },
         {
           "rank": 8,
@@ -910,14 +910,14 @@
       ],
       "cores": {},
       "count": 47,
-      "digest": "c32ef1cbed0453d1",
+      "digest": "7c2d0bded1e21ca4",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.956
+          "total": 2.958
         },
         {
           "rank": 2,
@@ -931,14 +931,14 @@
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.768
+          "total": 2.767
         },
         {
           "rank": 4,
           "variantId": "bihyung:bat",
           "core": "7100501",
           "coreName": "응징",
-          "total": 2.662
+          "total": 2.661
         },
         {
           "rank": 5,
@@ -973,13 +973,13 @@
           "variantId": "yan:glove",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.521
+          "total": 2.52
         },
         {
           "rank": 10,
-          "variantId": "felix:spear",
-          "core": "7000601",
-          "coreName": "아드레날린",
+          "variantId": "magnus:bat",
+          "core": "7000701",
+          "coreName": "액셀러레이터",
           "total": 2.483
         }
       ]
@@ -993,7 +993,7 @@
       ],
       "cores": {},
       "count": 36,
-      "digest": "9a292831320fbc23",
+      "digest": "d3c4a2ff8a9b8ee2",
       "results": [
         {
           "rank": 1,
@@ -1007,42 +1007,42 @@
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.599
+          "total": 1.598
         },
         {
           "rank": 3,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 1.476
-        },
-        {
-          "rank": 4,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
           "total": 1.474
         },
         {
-          "rank": 5,
+          "rank": 4,
           "variantId": "eva:throw",
           "core": "7000201",
           "coreName": "취약",
           "total": 1.472
         },
         {
+          "rank": 5,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 1.468
+        },
+        {
           "rank": 6,
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.463
+          "total": 1.466
         },
         {
           "rank": 7,
           "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 1.463
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 1.466
         },
         {
           "rank": 8,
@@ -1076,42 +1076,42 @@
       ],
       "cores": {},
       "count": 36,
-      "digest": "3fcf9f4d180ca490",
+      "digest": "8122cc041e2968fe",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.544
+          "total": 0.545
         },
         {
           "rank": 2,
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.52
+          "total": 0.519
         },
         {
           "rank": 3,
           "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 0.472
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 0.476
         },
         {
           "rank": 4,
           "variantId": "eva:throw",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.427
+          "total": 0.426
         },
         {
           "rank": 5,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.414
+          "total": 0.415
         },
         {
           "rank": 6,
@@ -1132,21 +1132,21 @@
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.334
+          "total": 0.337
         },
         {
           "rank": 9,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 0.326
-        },
-        {
-          "rank": 10,
           "variantId": "karla:crossbow",
           "core": "7000201",
           "coreName": "취약",
           "total": 0.32
+        },
+        {
+          "rank": 10,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 0.318
         }
       ]
     },
@@ -1159,7 +1159,7 @@
       ],
       "cores": {},
       "count": 36,
-      "digest": "245542ea16f8aa8b",
+      "digest": "eee197baaf2fb902",
       "results": [
         {
           "rank": 1,
@@ -1178,9 +1178,9 @@
         {
           "rank": 3,
           "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 0.706
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 0.709
         },
         {
           "rank": 4,
@@ -1194,14 +1194,14 @@
           "variantId": "eva:throw",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.632
+          "total": 0.631
         },
         {
           "rank": 6,
           "variantId": "rio:bow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.631
+          "total": 0.63
         },
         {
           "rank": 7,
@@ -1215,7 +1215,7 @@
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.545
+          "total": 0.548
         },
         {
           "rank": 9,
@@ -1229,7 +1229,7 @@
           "variantId": "henry:shuriken",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.526
+          "total": 0.519
         }
       ]
     },
@@ -1242,14 +1242,14 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "5f4ee1cf70f87a46",
+      "digest": "55cc7a7e9285086d",
       "results": [
         {
           "rank": 1,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.31
+          "total": 1.308
         },
         {
           "rank": 2,
@@ -1263,48 +1263,48 @@
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.271
+          "total": 1.27
         },
         {
           "rank": 4,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.264
+          "total": 1.265
         },
         {
           "rank": 5,
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.252
+          "total": 1.255
         },
         {
           "rank": 6,
           "variantId": "adina:arcana",
           "core": "7300201",
           "coreName": "도깨비불",
-          "total": 1.241
+          "total": 1.24
         },
         {
           "rank": 7,
           "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 1.227
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 1.231
         },
         {
           "rank": 8,
-          "variantId": "eva:throw",
-          "core": "7000201",
-          "coreName": "취약",
+          "variantId": "martina:camera",
+          "core": "7000701",
+          "coreName": "액셀러레이터",
           "total": 1.2
         },
         {
           "rank": 9,
-          "variantId": "martina:camera",
-          "core": "7000701",
-          "coreName": "액셀러레이터",
+          "variantId": "eva:throw",
+          "core": "7000201",
+          "coreName": "취약",
           "total": 1.199
         },
         {
@@ -1312,7 +1312,7 @@
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.179
+          "total": 1.182
         }
       ]
     },
@@ -1325,21 +1325,21 @@
       ],
       "cores": {},
       "count": 53,
-      "digest": "d6ea6038b3f92e21",
+      "digest": "4f1dc7bd06511a68",
       "results": [
         {
           "rank": 1,
           "variantId": "lenox:whip",
-          "core": "7200501",
-          "coreName": "헌신",
-          "total": 1.866
+          "core": "7211301",
+          "coreName": "폭발 선인장",
+          "total": 1.867
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.841
+          "total": 1.842
         },
         {
           "rank": 3,
@@ -1353,7 +1353,7 @@
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.824
+          "total": 1.823
         },
         {
           "rank": 5,
@@ -1367,35 +1367,35 @@
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 1.723
+          "total": 1.721
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.57
+          "total": 1.569
         },
         {
           "rank": 8,
           "variantId": "sua:hammer",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.532
+          "total": 1.542
         },
         {
           "rank": 9,
           "variantId": "chiara:rapier",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.487
+          "total": 1.488
         },
         {
           "rank": 10,
           "variantId": "alonso:glove",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.482
+          "total": 1.478
         }
       ]
     },
@@ -1408,77 +1408,77 @@
       ],
       "cores": {},
       "count": 52,
-      "digest": "a935de6b7caa8c26",
+      "digest": "2cb595886ea67cd1",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.267
+          "total": 2.266
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
-          "core": "7200301",
-          "coreName": "치유 드론",
+          "core": "7100101",
+          "coreName": "금강",
           "total": 2.193
         },
         {
           "rank": 3,
+          "variantId": "lenox:whip",
+          "core": "7211301",
+          "coreName": "폭발 선인장",
+          "total": 2.158
+        },
+        {
+          "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
           "total": 2.157
         },
         {
-          "rank": 4,
-          "variantId": "lenox:whip",
-          "core": "7211301",
-          "coreName": "폭발 선인장",
-          "total": 2.155
-        },
-        {
           "rank": 5,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.092
+          "total": 2.091
         },
         {
           "rank": 6,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.019
+          "total": 2.018
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.915
+          "total": 1.914
         },
         {
           "rank": 8,
           "variantId": "sua:hammer",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.845
+          "total": 1.855
         },
         {
           "rank": 9,
           "variantId": "alonso:glove",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.825
+          "total": 1.821
         },
         {
           "rank": 10,
           "variantId": "garnet:bat",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.817
+          "total": 1.816
         }
       ]
     },
@@ -1491,42 +1491,42 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "08afb2757a0014e7",
+      "digest": "e03a2f7010b60fbd",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.472
+          "total": 2.467
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.321
+          "total": 2.322
         },
         {
           "rank": 3,
+          "variantId": "lenox:whip",
+          "core": "7211301",
+          "coreName": "폭발 선인장",
+          "total": 2.161
+        },
+        {
+          "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
           "total": 2.16
         },
         {
-          "rank": 4,
-          "variantId": "lenox:whip",
-          "core": "7211301",
-          "coreName": "폭발 선인장",
-          "total": 2.158
-        },
-        {
           "rank": 5,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.112
+          "total": 2.11
         },
         {
           "rank": 6,
@@ -1540,14 +1540,14 @@
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.09
+          "total": 2.089
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.008
+          "total": 2.009
         },
         {
           "rank": 9,
@@ -1574,70 +1574,70 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "aeabdcf99d3d36eb",
+      "digest": "0c63767fec37e011",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.478
+          "total": 2.473
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.319
+          "total": 2.32
         },
         {
           "rank": 3,
+          "variantId": "lenox:whip",
+          "core": "7211301",
+          "coreName": "폭발 선인장",
+          "total": 2.16
+        },
+        {
+          "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
           "total": 2.158
         },
         {
-          "rank": 4,
-          "variantId": "lenox:whip",
-          "core": "7211301",
-          "coreName": "폭발 선인장",
-          "total": 2.157
-        },
-        {
           "rank": 5,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.115
+          "total": 2.114
         },
         {
           "rank": 6,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.112
+          "total": 2.11
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.088
+          "total": 2.087
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.006
+          "total": 2.007
         },
         {
           "rank": 9,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.933
+          "total": 1.932
         },
         {
           "rank": 10,
@@ -1657,28 +1657,28 @@
       ],
       "cores": {},
       "count": 44,
-      "digest": "aca0ff76ca574cd5",
+      "digest": "46ec35a2fb9bc935",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.033
+          "total": 2.035
         },
         {
           "rank": 2,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.029
+          "total": 2.028
         },
         {
           "rank": 3,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.021
+          "total": 2.02
         },
         {
           "rank": 4,
@@ -1689,31 +1689,31 @@
         },
         {
           "rank": 5,
-          "variantId": "bihyung:bat",
-          "core": "7100501",
-          "coreName": "응징",
-          "total": 1.928
-        },
-        {
-          "rank": 6,
           "variantId": "chiara:rapier",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.928
+          "total": 1.934
+        },
+        {
+          "rank": 6,
+          "variantId": "bihyung:bat",
+          "core": "7100501",
+          "coreName": "응징",
+          "total": 1.927
         },
         {
           "rank": 7,
           "variantId": "ian:dagger",
           "core": "7100501",
           "coreName": "응징",
-          "total": 1.922
+          "total": 1.921
         },
         {
           "rank": 8,
           "variantId": "debi_marlene:two_handed_sword",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.915
+          "total": 1.916
         },
         {
           "rank": 9,
@@ -1740,14 +1740,14 @@
       ],
       "cores": {},
       "count": 47,
-      "digest": "100599f66c716931",
+      "digest": "a084a24e9ecfe68b",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.4
+          "total": 0.403
         },
         {
           "rank": 2,
@@ -1761,7 +1761,7 @@
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 0.365
+          "total": 0.363
         },
         {
           "rank": 4,
@@ -1775,14 +1775,14 @@
           "variantId": "yuki:dual_swords",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.295
+          "total": 0.298
         },
         {
           "rank": 6,
           "variantId": "aiden:two_handed_sword",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.25
+          "total": 0.251
         },
         {
           "rank": 7,
@@ -1803,14 +1803,14 @@
           "variantId": "jackie:dual_swords",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.242
+          "total": 0.241
         },
         {
           "rank": 10,
           "variantId": "chiara:rapier",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.236
+          "total": 0.241
         }
       ]
     },
@@ -1823,7 +1823,7 @@
       ],
       "cores": {},
       "count": 37,
-      "digest": "a71b77d597183e12",
+      "digest": "50465374d158c7dd",
       "results": [
         {
           "rank": 1,
@@ -1837,7 +1837,7 @@
           "variantId": "nathapon:camera",
           "core": "7000201",
           "coreName": "취약",
-          "total": 1.477
+          "total": 1.483
         },
         {
           "rank": 3,
@@ -1851,7 +1851,7 @@
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.394
+          "total": 1.393
         },
         {
           "rank": 5,
@@ -1865,35 +1865,35 @@
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.358
+          "total": 1.357
         },
         {
           "rank": 7,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.334
+          "total": 1.335
         },
         {
           "rank": 8,
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.316
+          "total": 1.319
         },
         {
           "rank": 9,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 1.273
-        },
-        {
-          "rank": 10,
           "variantId": "tazia:shuriken",
           "core": "7000401",
           "coreName": "흡혈마",
           "total": 1.268
+        },
+        {
+          "rank": 10,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 1.266
         }
       ]
     },
@@ -1905,28 +1905,28 @@
       ],
       "cores": {},
       "count": 35,
-      "digest": "04a1cb5ab0d42731",
+      "digest": "ea4249089f1789ea",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.135
+          "total": 2.136
         },
         {
           "rank": 2,
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.095
+          "total": 2.094
         },
         {
           "rank": 3,
           "variantId": "nathapon:camera",
           "core": "7000201",
           "coreName": "취약",
-          "total": 2.064
+          "total": 2.07
         },
         {
           "rank": 4,
@@ -1937,38 +1937,38 @@
         },
         {
           "rank": 5,
-          "variantId": "hyejin:bow",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 2.01
-        },
-        {
-          "rank": 6,
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.008
+          "total": 2.011
+        },
+        {
+          "rank": 6,
+          "variantId": "hyejin:bow",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 2.009
         },
         {
           "rank": 7,
           "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 2.002
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 2.005
         },
         {
           "rank": 8,
           "variantId": "lucia:sniper_rifle",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.001
+          "total": 2
         },
         {
           "rank": 9,
           "variantId": "henry:shuriken",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.978
+          "total": 1.97
         },
         {
           "rank": 10,
@@ -1987,8 +1987,8 @@
         "lucia:sniper_rifle"
       ],
       "cores": {},
-      "count": 40,
-      "digest": "424eae624911c170",
+      "count": 39,
+      "digest": "209cd75bb977b4cb",
       "results": [
         {
           "rank": 1,
@@ -2016,7 +2016,7 @@
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 0.831
+          "total": 0.829
         },
         {
           "rank": 5,
@@ -2030,35 +2030,35 @@
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.806
+          "total": 0.808
         },
         {
           "rank": 7,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.799
+          "total": 0.8
         },
         {
           "rank": 8,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.798
+          "total": 0.799
         },
         {
           "rank": 9,
-          "variantId": "hyejin:bow",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 0.797
-        },
-        {
-          "rank": 10,
           "variantId": "yuki:dual_swords",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.793
+          "total": 0.796
+        },
+        {
+          "rank": 10,
+          "variantId": "hyejin:bow",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 0.795
         }
       ]
     },
@@ -2070,15 +2070,15 @@
         "rio:bow"
       ],
       "cores": {},
-      "count": 38,
-      "digest": "1ce96252210abdff",
+      "count": 40,
+      "digest": "e5166f5bbf493d30",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.889
+          "total": 0.892
         },
         {
           "rank": 2,
@@ -2092,7 +2092,7 @@
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.876
+          "total": 0.877
         },
         {
           "rank": 4,
@@ -2120,7 +2120,7 @@
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.841
+          "total": 0.839
         },
         {
           "rank": 8,
@@ -2134,7 +2134,7 @@
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.821
+          "total": 0.822
         },
         {
           "rank": 10,
@@ -2154,14 +2154,14 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "2efb1e7ff0bc6036",
+      "digest": "0736a559f80a05a9",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.481
+          "total": 2.476
         },
         {
           "rank": 2,
@@ -2172,17 +2172,17 @@
         },
         {
           "rank": 3,
-          "variantId": "mai:whip",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.176
-        },
-        {
-          "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.175
+          "total": 2.178
+        },
+        {
+          "rank": 4,
+          "variantId": "mai:whip",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.177
         },
         {
           "rank": 5,
@@ -2196,21 +2196,21 @@
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.112
+          "total": 2.11
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.107
+          "total": 2.106
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.985
+          "total": 1.986
         },
         {
           "rank": 9,
@@ -4459,71 +4459,71 @@
       "tier": "platinum_diamond",
       "selected": [],
       "cores": {},
-      "count": 42,
-      "digest": "46f466d7dd1ea12c",
+      "count": 41,
+      "digest": "d1dfcc90e32e0f13",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.211
+          "total": 0.212
         },
         {
           "rank": 2,
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.206
+          "total": 0.204
         },
         {
           "rank": 3,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.157
+          "total": 0.159
         },
         {
           "rank": 4,
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.107
+          "total": 0.118
         },
         {
           "rank": 5,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.105
+          "total": 0.102
         },
         {
           "rank": 6,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.095
+          "total": 0.098
         },
         {
           "rank": 7,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.147
+          "total": 0.15
         },
         {
           "rank": 8,
           "variantId": "zahir:throw",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.072
+          "total": 0.07
         },
         {
           "rank": 9,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.068
+          "total": 0.067
         },
         {
           "rank": 10,
@@ -4542,7 +4542,7 @@
       ],
       "cores": {},
       "count": 40,
-      "digest": "68ba1d99f52dab5f",
+      "digest": "1a80fe6319c39502",
       "results": [
         {
           "rank": 1,
@@ -4556,14 +4556,14 @@
           "variantId": "theodore:sniper_rifle",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.704
+          "total": 1.703
         },
         {
           "rank": 3,
           "variantId": "arda:arcana",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.692
+          "total": 1.691
         },
         {
           "rank": 4,
@@ -4577,35 +4577,35 @@
           "variantId": "tia:bat",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.496
+          "total": 1.489
         },
         {
           "rank": 6,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.488
+          "total": 1.489
         },
         {
           "rank": 7,
-          "variantId": "henry:shuriken",
-          "core": "7200501",
-          "coreName": "헌신",
-          "total": 1.484
-        },
-        {
-          "rank": 8,
           "variantId": "bianca:arcana",
           "core": "7200201",
           "coreName": "증폭 드론",
           "total": 1.483
         },
         {
+          "rank": 8,
+          "variantId": "henry:shuriken",
+          "core": "7200501",
+          "coreName": "헌신",
+          "total": 1.482
+        },
+        {
           "rank": 9,
           "variantId": "hyejin:shuriken",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.427
+          "total": 1.426
         },
         {
           "rank": 10,
@@ -4624,7 +4624,7 @@
       ],
       "cores": {},
       "count": 35,
-      "digest": "d1a88c6e205b6ef2",
+      "digest": "b34f66aad1224b89",
       "results": [
         {
           "rank": 1,
@@ -4638,28 +4638,28 @@
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.245
+          "total": 2.244
         },
         {
           "rank": 3,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.203
+          "total": 2.201
         },
         {
           "rank": 4,
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.195
+          "total": 2.198
         },
         {
           "rank": 5,
           "variantId": "nathapon:camera",
           "core": "7000201",
           "coreName": "취약",
-          "total": 2.187
+          "total": 2.194
         },
         {
           "rank": 6,
@@ -4673,7 +4673,7 @@
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.155
+          "total": 2.156
         },
         {
           "rank": 8,
@@ -4691,10 +4691,10 @@
         },
         {
           "rank": 10,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 2.11
+          "variantId": "katja:sniper_rifle",
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 2.103
         }
       ]
     },
@@ -4706,55 +4706,55 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "a573de8c971f5b88",
+      "digest": "f9da87eac201c49d",
       "results": [
         {
           "rank": 1,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.986
+          "total": 1.984
         },
         {
           "rank": 2,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.974
+          "total": 1.975
         },
         {
           "rank": 3,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.964
+          "total": 1.965
         },
         {
           "rank": 4,
-          "variantId": "theodore:sniper_rifle",
-          "core": "7000401",
-          "coreName": "흡혈마",
-          "total": 1.952
-        },
-        {
-          "rank": 5,
           "variantId": "bianca:arcana",
           "core": "7200201",
           "coreName": "증폭 드론",
           "total": 1.951
         },
         {
-          "rank": 6,
-          "variantId": "hyejin:shuriken",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 1.94
+          "rank": 5,
+          "variantId": "theodore:sniper_rifle",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 1.951
         },
         {
-          "rank": 7,
+          "rank": 6,
           "variantId": "nathapon:camera",
           "core": "7100401",
           "coreName": "빛의 수호",
+          "total": 1.939
+        },
+        {
+          "rank": 7,
+          "variantId": "hyejin:shuriken",
+          "core": "7200201",
+          "coreName": "증폭 드론",
           "total": 1.939
         },
         {
@@ -4769,14 +4769,14 @@
           "variantId": "tia:bat",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.889
+          "total": 1.881
         },
         {
           "rank": 10,
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.874
+          "total": 1.873
         }
       ]
     },
@@ -4788,35 +4788,35 @@
       ],
       "cores": {},
       "count": 38,
-      "digest": "9faad22ecb0c4618",
+      "digest": "a2f03102ebadeae5",
       "results": [
         {
           "rank": 1,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.129
+          "total": 2.13
         },
         {
           "rank": 2,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 2.115
+          "total": 2.113
         },
         {
           "rank": 3,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.038
+          "total": 2.039
         },
         {
           "rank": 4,
           "variantId": "hyejin:shuriken",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.002
+          "total": 2
         },
         {
           "rank": 5,
@@ -4858,7 +4858,7 @@
           "variantId": "lucia:sniper_rifle",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.901
+          "total": 1.9
         }
       ]
     },
@@ -4869,8 +4869,8 @@
         "daniel:dagger"
       ],
       "cores": {},
-      "count": 52,
-      "digest": "0777e7ce0a3ccb13",
+      "count": 50,
+      "digest": "faf1377d5d7c6f75",
       "results": [
         {
           "rank": 1,
@@ -4884,7 +4884,7 @@
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.071
+          "total": 2.069
         },
         {
           "rank": 3,
@@ -4898,49 +4898,49 @@
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.997
+          "total": 1.995
         },
         {
           "rank": 5,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 1.952
+          "total": 1.956
         },
         {
           "rank": 6,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.919
+          "total": 1.918
         },
         {
           "rank": 7,
-          "variantId": "alonso:glove",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 1.911
-        },
-        {
-          "rank": 8,
           "variantId": "sua:hammer",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.901
+          "total": 1.913
+        },
+        {
+          "rank": 8,
+          "variantId": "alonso:glove",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 1.906
         },
         {
           "rank": 9,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.897
+          "total": 1.896
         },
         {
           "rank": 10,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.876
+          "total": 1.877
         }
       ]
     },
@@ -4952,14 +4952,14 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "ca13e1d4cb9a8902",
+      "digest": "a60a7c18d333f81d",
       "results": [
         {
           "rank": 1,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.381
+          "total": 2.382
         },
         {
           "rank": 2,
@@ -4973,7 +4973,7 @@
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.272
+          "total": 2.276
         },
         {
           "rank": 4,
@@ -4987,42 +4987,42 @@
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.19
+          "total": 2.188
         },
         {
           "rank": 6,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.15
+          "total": 2.149
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.112
+          "total": 2.111
         },
         {
           "rank": 8,
           "variantId": "alonso:glove",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.02
+          "total": 2.015
         },
         {
           "rank": 9,
           "variantId": "garnet:bat",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.013
+          "total": 2.012
         },
         {
           "rank": 10,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.996
+          "total": 1.995
         }
       ]
     },
@@ -5034,77 +5034,77 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "89a3972d4ebe16ba",
+      "digest": "0604ede02e0dee79",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.662
+          "total": 2.656
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.49
+          "total": 2.491
         },
         {
           "rank": 3,
+          "variantId": "lenox:whip",
+          "core": "7211301",
+          "coreName": "폭발 선인장",
+          "total": 2.331
+        },
+        {
+          "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
           "total": 2.329
         },
         {
-          "rank": 4,
-          "variantId": "lenox:whip",
-          "core": "7211301",
-          "coreName": "폭발 선인장",
-          "total": 2.328
-        },
-        {
           "rank": 5,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.305
+          "total": 2.304
         },
         {
           "rank": 6,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.261
+          "total": 2.26
         },
         {
           "rank": 7,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.243
+          "total": 2.241
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.175
+          "total": 2.176
         },
         {
           "rank": 9,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.101
+          "total": 2.1
         },
         {
           "rank": 10,
           "variantId": "garnet:bat",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.098
+          "total": 2.097
         }
       ]
     },
@@ -5116,63 +5116,63 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "e6152916fe308151",
+      "digest": "d4248c9633684ba8",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.55
+          "total": 2.544
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.459
+          "total": 2.46
         },
         {
           "rank": 3,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.293
+          "total": 2.296
         },
         {
           "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.293
+          "total": 2.294
         },
         {
           "rank": 5,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.234
+          "total": 2.233
         },
         {
           "rank": 6,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.232
+          "total": 2.23
         },
         {
           "rank": 7,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.192
+          "total": 2.191
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.15
+          "total": 2.152
         },
         {
           "rank": 9,
@@ -5186,7 +5186,7 @@
           "variantId": "garnet:bat",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.073
+          "total": 2.072
         }
       ]
     },
@@ -5198,35 +5198,35 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "1ad51c5a7e578efb",
+      "digest": "17ccdc934fe5fb9c",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.673
+          "total": 2.667
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.487
+          "total": 2.488
         },
         {
           "rank": 3,
-          "variantId": "mai:whip",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.325
-        },
-        {
-          "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.324
+          "total": 2.328
+        },
+        {
+          "rank": 4,
+          "variantId": "mai:whip",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.326
         },
         {
           "rank": 5,
@@ -5240,28 +5240,28 @@
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.258
+          "total": 2.256
         },
         {
           "rank": 7,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.243
+          "total": 2.241
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.172
+          "total": 2.173
         },
         {
           "rank": 9,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.098
+          "total": 2.097
         },
         {
           "rank": 10,
@@ -5280,14 +5280,14 @@
       ],
       "cores": {},
       "count": 45,
-      "digest": "aa5896109ab6965b",
+      "digest": "0468269e74dc2a3f",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.589
+          "total": 2.592
         },
         {
           "rank": 2,
@@ -5301,35 +5301,35 @@
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.488
+          "total": 2.487
         },
         {
           "rank": 4,
           "variantId": "felix:spear",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.485
+          "total": 2.484
         },
         {
           "rank": 5,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.457
+          "total": 2.456
         },
         {
           "rank": 6,
-          "variantId": "echion:vf_prosthetic",
-          "core": "7000401",
-          "coreName": "흡혈마",
-          "total": 2.449
-        },
-        {
-          "rank": 7,
           "variantId": "chiara:rapier",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.445
+          "total": 2.451
+        },
+        {
+          "rank": 7,
+          "variantId": "echion:vf_prosthetic",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 2.45
         },
         {
           "rank": 8,
@@ -5343,7 +5343,7 @@
           "variantId": "debi_marlene:two_handed_sword",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.435
+          "total": 2.436
         },
         {
           "rank": 10,
@@ -5362,14 +5362,14 @@
       ],
       "cores": {},
       "count": 47,
-      "digest": "72229b725656ea26",
+      "digest": "dcaa164c31a13e9c",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.954
+          "total": 2.956
         },
         {
           "rank": 2,
@@ -5383,21 +5383,21 @@
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.771
+          "total": 2.769
         },
         {
           "rank": 4,
           "variantId": "bihyung:bat",
           "core": "7100501",
           "coreName": "응징",
-          "total": 2.662
+          "total": 2.661
         },
         {
           "rank": 5,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.635
+          "total": 2.634
         },
         {
           "rank": 6,
@@ -5411,7 +5411,7 @@
           "variantId": "ian:dagger",
           "core": "7100501",
           "coreName": "응징",
-          "total": 2.563
+          "total": 2.562
         },
         {
           "rank": 8,
@@ -5425,14 +5425,14 @@
           "variantId": "yan:glove",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.521
+          "total": 2.52
         },
         {
           "rank": 10,
           "variantId": "felix:spear",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.485
+          "total": 2.484
         }
       ]
     },
@@ -5445,7 +5445,7 @@
       ],
       "cores": {},
       "count": 36,
-      "digest": "81de1b07b7e25b11",
+      "digest": "c5225fab6ed3eeab",
       "results": [
         {
           "rank": 1,
@@ -5466,35 +5466,35 @@
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.475
+          "total": 1.476
         },
         {
           "rank": 4,
           "variantId": "eva:throw",
           "core": "7000201",
           "coreName": "취약",
-          "total": 1.475
+          "total": 1.474
         },
         {
           "rank": 5,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 1.468
-        },
-        {
-          "rank": 6,
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.462
+          "total": 1.466
+        },
+        {
+          "rank": 6,
+          "variantId": "katja:sniper_rifle",
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 1.464
         },
         {
           "rank": 7,
-          "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 1.46
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 1.459
         },
         {
           "rank": 8,
@@ -5528,42 +5528,42 @@
       ],
       "cores": {},
       "count": 36,
-      "digest": "904cd468aaf8cb60",
+      "digest": "f34a61e06975c061",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.545
+          "total": 0.546
         },
         {
           "rank": 2,
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.524
+          "total": 0.523
         },
         {
           "rank": 3,
           "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 0.47
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 0.474
         },
         {
           "rank": 4,
           "variantId": "eva:throw",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.429
+          "total": 0.428
         },
         {
           "rank": 5,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.417
+          "total": 0.418
         },
         {
           "rank": 6,
@@ -5584,7 +5584,7 @@
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.331
+          "total": 0.334
         },
         {
           "rank": 9,
@@ -5598,7 +5598,7 @@
           "variantId": "henry:shuriken",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.318
+          "total": 0.309
         }
       ]
     },
@@ -5611,7 +5611,7 @@
       ],
       "cores": {},
       "count": 36,
-      "digest": "0c92777e112467be",
+      "digest": "e670534fd6ab55bf",
       "results": [
         {
           "rank": 1,
@@ -5625,14 +5625,14 @@
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.725
+          "total": 0.724
         },
         {
           "rank": 3,
           "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 0.703
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 0.707
         },
         {
           "rank": 4,
@@ -5646,7 +5646,7 @@
           "variantId": "eva:throw",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.634
+          "total": 0.633
         },
         {
           "rank": 6,
@@ -5667,7 +5667,7 @@
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.542
+          "total": 0.545
         },
         {
           "rank": 9,
@@ -5678,10 +5678,10 @@
         },
         {
           "rank": 10,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 0.518
+          "variantId": "karla:crossbow",
+          "core": "7000201",
+          "coreName": "취약",
+          "total": 0.517
         }
       ]
     },
@@ -5694,14 +5694,14 @@
       ],
       "cores": {},
       "count": 37,
-      "digest": "5cc16357d3b0cd73",
+      "digest": "2cbeff43f27711dc",
       "results": [
         {
           "rank": 1,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.312
+          "total": 1.31
         },
         {
           "rank": 2,
@@ -5722,49 +5722,49 @@
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.266
+          "total": 1.267
         },
         {
           "rank": 5,
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.249
+          "total": 1.253
         },
         {
           "rank": 6,
           "variantId": "adina:arcana",
           "core": "7300201",
           "coreName": "도깨비불",
-          "total": 1.244
+          "total": 1.243
         },
         {
           "rank": 7,
           "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 1.224
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 1.229
         },
         {
           "rank": 8,
+          "variantId": "martina:camera",
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 1.202
+        },
+        {
+          "rank": 9,
           "variantId": "eva:throw",
           "core": "7000201",
           "coreName": "취약",
           "total": 1.202
         },
         {
-          "rank": 9,
-          "variantId": "martina:camera",
-          "core": "7000701",
-          "coreName": "액셀러레이터",
-          "total": 1.201
-        },
-        {
           "rank": 10,
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.18
+          "total": 1.183
         }
       ]
     },
@@ -5777,14 +5777,14 @@
       ],
       "cores": {},
       "count": 53,
-      "digest": "246ccd13dd769db3",
+      "digest": "e54b06bfa9c40a04",
       "results": [
         {
           "rank": 1,
           "variantId": "lenox:whip",
-          "core": "7200501",
-          "coreName": "헌신",
-          "total": 1.868
+          "core": "7211301",
+          "coreName": "폭발 선인장",
+          "total": 1.869
         },
         {
           "rank": 2,
@@ -5805,49 +5805,49 @@
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.826
+          "total": 1.825
         },
         {
           "rank": 5,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.822
+          "total": 1.821
         },
         {
           "rank": 6,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 1.723
+          "total": 1.721
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.574
+          "total": 1.572
         },
         {
           "rank": 8,
           "variantId": "sua:hammer",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.526
+          "total": 1.538
         },
         {
           "rank": 9,
           "variantId": "chiara:rapier",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.485
+          "total": 1.486
         },
         {
           "rank": 10,
           "variantId": "alonso:glove",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.482
+          "total": 1.477
         }
       ]
     },
@@ -5860,70 +5860,70 @@
       ],
       "cores": {},
       "count": 52,
-      "digest": "cbe1f23a1382999c",
+      "digest": "679e23487ab19688",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.266
+          "total": 2.265
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.194
+          "total": 2.195
         },
         {
           "rank": 3,
+          "variantId": "lenox:whip",
+          "core": "7211301",
+          "coreName": "폭발 선인장",
+          "total": 2.16
+        },
+        {
+          "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
           "total": 2.158
         },
         {
-          "rank": 4,
-          "variantId": "lenox:whip",
-          "core": "7211301",
-          "coreName": "폭발 선인장",
-          "total": 2.157
-        },
-        {
           "rank": 5,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.094
+          "total": 2.093
         },
         {
           "rank": 6,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.019
+          "total": 2.017
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.919
+          "total": 1.917
         },
         {
           "rank": 8,
           "variantId": "sua:hammer",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.838
+          "total": 1.851
         },
         {
           "rank": 9,
           "variantId": "alonso:glove",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.825
+          "total": 1.82
         },
         {
           "rank": 10,
@@ -5943,14 +5943,14 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "8ff76e399eb640e7",
+      "digest": "b56933cc1b8bab07",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.469
+          "total": 2.463
         },
         {
           "rank": 2,
@@ -5961,45 +5961,45 @@
         },
         {
           "rank": 3,
-          "variantId": "mai:whip",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.161
-        },
-        {
-          "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.16
+          "total": 2.163
+        },
+        {
+          "rank": 4,
+          "variantId": "mai:whip",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.162
         },
         {
           "rank": 5,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.112
+          "total": 2.11
         },
         {
           "rank": 6,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.111
+          "total": 2.11
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.093
+          "total": 2.092
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.007
+          "total": 2.009
         },
         {
           "rank": 9,
@@ -6026,14 +6026,14 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "caf3c0521dac076f",
+      "digest": "709c5f764a23e931",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.475
+          "total": 2.469
         },
         {
           "rank": 2,
@@ -6044,45 +6044,45 @@
         },
         {
           "rank": 3,
-          "variantId": "mai:whip",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.159
-        },
-        {
-          "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.158
+          "total": 2.162
+        },
+        {
+          "rank": 4,
+          "variantId": "mai:whip",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.16
         },
         {
           "rank": 5,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.117
+          "total": 2.116
         },
         {
           "rank": 6,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.112
+          "total": 2.11
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.091
+          "total": 2.09
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.005
+          "total": 2.007
         },
         {
           "rank": 9,
@@ -6109,14 +6109,14 @@
       ],
       "cores": {},
       "count": 44,
-      "digest": "e00c719eb1824242",
+      "digest": "fcf1270e8d20fdc3",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.031
+          "total": 2.034
         },
         {
           "rank": 2,
@@ -6144,21 +6144,21 @@
           "variantId": "bihyung:bat",
           "core": "7100501",
           "coreName": "응징",
-          "total": 1.929
+          "total": 1.928
         },
         {
           "rank": 6,
+          "variantId": "chiara:rapier",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 1.926
+        },
+        {
+          "rank": 7,
           "variantId": "ian:dagger",
           "core": "7100501",
           "coreName": "응징",
           "total": 1.925
-        },
-        {
-          "rank": 7,
-          "variantId": "chiara:rapier",
-          "core": "7000401",
-          "coreName": "흡혈마",
-          "total": 1.92
         },
         {
           "rank": 8,
@@ -6192,14 +6192,14 @@
       ],
       "cores": {},
       "count": 47,
-      "digest": "390f63815dc2ccf1",
+      "digest": "9dbc2add78e1e3a1",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.398
+          "total": 0.401
         },
         {
           "rank": 2,
@@ -6213,7 +6213,7 @@
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 0.367
+          "total": 0.366
         },
         {
           "rank": 4,
@@ -6227,14 +6227,14 @@
           "variantId": "yuki:dual_swords",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.294
+          "total": 0.298
         },
         {
           "rank": 6,
           "variantId": "aiden:two_handed_sword",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.248
+          "total": 0.249
         },
         {
           "rank": 7,
@@ -6248,21 +6248,21 @@
           "variantId": "istvan:spear",
           "core": "7300301",
           "coreName": "와류",
-          "total": 0.242
+          "total": 0.243
         },
         {
           "rank": 9,
           "variantId": "jackie:dual_swords",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.239
+          "total": 0.238
         },
         {
           "rank": 10,
           "variantId": "chiara:rapier",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.227
+          "total": 0.233
         }
       ]
     },
@@ -6275,7 +6275,7 @@
       ],
       "cores": {},
       "count": 37,
-      "digest": "4e75bdbd9a3a0295",
+      "digest": "2c83972d55ca0ba6",
       "results": [
         {
           "rank": 1,
@@ -6289,7 +6289,7 @@
           "variantId": "nathapon:camera",
           "core": "7000201",
           "coreName": "취약",
-          "total": 1.471
+          "total": 1.478
         },
         {
           "rank": 3,
@@ -6303,7 +6303,7 @@
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.396
+          "total": 1.394
         },
         {
           "rank": 5,
@@ -6317,21 +6317,21 @@
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.362
+          "total": 1.361
         },
         {
           "rank": 7,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.336
+          "total": 1.337
         },
         {
           "rank": 8,
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.315
+          "total": 1.318
         },
         {
           "rank": 9,
@@ -6345,7 +6345,7 @@
           "variantId": "henry:shuriken",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.265
+          "total": 1.256
         }
       ]
     },
@@ -6357,7 +6357,7 @@
       ],
       "cores": {},
       "count": 35,
-      "digest": "77865d5d1b079d1d",
+      "digest": "f9ed222b6383453a",
       "results": [
         {
           "rank": 1,
@@ -6378,7 +6378,7 @@
           "variantId": "nathapon:camera",
           "core": "7000201",
           "coreName": "취약",
-          "total": 2.058
+          "total": 2.065
         },
         {
           "rank": 4,
@@ -6389,45 +6389,45 @@
         },
         {
           "rank": 5,
-          "variantId": "hyejin:bow",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 2.011
-        },
-        {
-          "rank": 6,
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.005
+          "total": 2.009
+        },
+        {
+          "rank": 6,
+          "variantId": "hyejin:bow",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 2.009
         },
         {
           "rank": 7,
-          "variantId": "lucia:sniper_rifle",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 2
+          "variantId": "katja:sniper_rifle",
+          "core": "7000701",
+          "coreName": "액셀러레이터",
+          "total": 2.004
         },
         {
           "rank": 8,
-          "variantId": "katja:sniper_rifle",
-          "core": "7000601",
-          "coreName": "아드레날린",
+          "variantId": "lucia:sniper_rifle",
+          "core": "7000501",
+          "coreName": "벽력",
           "total": 1.999
         },
         {
           "rank": 9,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 1.97
-        },
-        {
-          "rank": 10,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.968
+          "total": 1.969
+        },
+        {
+          "rank": 10,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 1.961
         }
       ]
     },
@@ -6440,7 +6440,7 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "eae9932a64203578",
+      "digest": "bcb0ad133a99cfc7",
       "results": [
         {
           "rank": 1,
@@ -6454,7 +6454,7 @@
           "variantId": "isol:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.889
+          "total": 0.888
         },
         {
           "rank": 3,
@@ -6468,7 +6468,7 @@
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 0.833
+          "total": 0.831
         },
         {
           "rank": 5,
@@ -6482,35 +6482,35 @@
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.806
+          "total": 0.809
         },
         {
           "rank": 7,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.801
+          "total": 0.802
         },
         {
           "rank": 8,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.799
+          "total": 0.8
         },
         {
           "rank": 9,
-          "variantId": "hyejin:bow",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 0.798
-        },
-        {
-          "rank": 10,
           "variantId": "yuki:dual_swords",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.792
+          "total": 0.796
+        },
+        {
+          "rank": 10,
+          "variantId": "hyejin:bow",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 0.796
         }
       ]
     },
@@ -6522,29 +6522,29 @@
         "rio:bow"
       ],
       "cores": {},
-      "count": 38,
-      "digest": "5ca3b5d0bd814182",
+      "count": 37,
+      "digest": "aca039e295b76387",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.887
+          "total": 0.89
         },
         {
           "rank": 2,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.883
+          "total": 0.882
         },
         {
           "rank": 3,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.877
+          "total": 0.878
         },
         {
           "rank": 4,
@@ -6572,7 +6572,7 @@
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.842
+          "total": 0.84
         },
         {
           "rank": 8,
@@ -6606,70 +6606,70 @@
       ],
       "cores": {},
       "count": 49,
-      "digest": "d8f576c7320488c6",
+      "digest": "165f1d778596a70d",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.478
+          "total": 2.472
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.339
+          "total": 2.34
         },
         {
           "rank": 3,
+          "variantId": "lenox:whip",
+          "core": "7211301",
+          "coreName": "폭발 선인장",
+          "total": 2.18
+        },
+        {
+          "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
           "total": 2.178
         },
         {
-          "rank": 4,
-          "variantId": "lenox:whip",
-          "core": "7211301",
-          "coreName": "폭발 선인장",
-          "total": 2.177
-        },
-        {
           "rank": 5,
           "variantId": "sho:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.138
+          "total": 2.137
         },
         {
           "rank": 6,
           "variantId": "leon:tonfa",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.112
+          "total": 2.11
         },
         {
           "rank": 7,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.11
+          "total": 2.109
         },
         {
           "rank": 8,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.984
+          "total": 1.986
         },
         {
           "rank": 9,
           "variantId": "garnet:bat",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.947
+          "total": 1.946
         },
         {
           "rank": 10,
@@ -6685,78 +6685,78 @@
       "tier": "meteor_mithril",
       "selected": [],
       "cores": {},
-      "count": 35,
-      "digest": "3becf80500d95dc8",
+      "count": 33,
+      "digest": "ad07ac82b0808787",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.198
+          "total": 0.203
         },
         {
           "rank": 2,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.135
+          "total": 0.139
         },
         {
           "rank": 3,
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.123
+          "total": 0.138
         },
         {
           "rank": 4,
-          "variantId": "magnus:hammer",
-          "core": "7100101",
-          "coreName": "금강",
-          "total": 0.105
-        },
-        {
-          "rank": 5,
           "variantId": "isol:assault_rifle",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.102
+          "total": 0.101
+        },
+        {
+          "rank": 5,
+          "variantId": "magnus:hammer",
+          "core": "7100101",
+          "coreName": "금강",
+          "total": 0.1
         },
         {
           "rank": 6,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.07
+          "total": 0.074
         },
         {
           "rank": 7,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.117
+          "total": 0.128
         },
         {
           "rank": 8,
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.079
+          "total": 0.071
         },
         {
           "rank": 9,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.058
+          "total": 0.057
         },
         {
           "rank": 10,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.046
+          "total": 0.049
         }
       ]
     },
@@ -6768,77 +6768,77 @@
       ],
       "cores": {},
       "count": 33,
-      "digest": "9a3fabca68c10fd5",
+      "digest": "6499eb99accbf0c1",
       "results": [
         {
           "rank": 1,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.708
+          "total": 1.709
         },
         {
           "rank": 2,
           "variantId": "theodore:sniper_rifle",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.701
+          "total": 1.703
         },
         {
           "rank": 3,
           "variantId": "arda:arcana",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.687
+          "total": 1.685
         },
         {
           "rank": 4,
-          "variantId": "tia:bat",
+          "variantId": "nathapon:camera",
           "core": "7100401",
           "coreName": "빛의 수호",
           "total": 1.499
         },
         {
           "rank": 5,
-          "variantId": "nathapon:camera",
+          "variantId": "tia:bat",
           "core": "7100401",
           "coreName": "빛의 수호",
-          "total": 1.498
+          "total": 1.496
         },
         {
           "rank": 6,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.492
+          "total": 1.493
         },
         {
           "rank": 7,
           "variantId": "bianca:arcana",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.486
+          "total": 1.485
         },
         {
           "rank": 8,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.477
+          "total": 1.475
         },
         {
           "rank": 9,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.416
+          "total": 1.414
         },
         {
           "rank": 10,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.404
+          "total": 1.405
         }
       ]
     },
@@ -6850,14 +6850,14 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "374babd2406b752f",
+      "digest": "568b92980edcd613",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.284
+          "total": 2.286
         },
         {
           "rank": 2,
@@ -6871,25 +6871,25 @@
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.209
+          "total": 2.207
         },
         {
           "rank": 4,
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.169
+          "total": 2.17
         },
         {
           "rank": 5,
-          "variantId": "barbara:pistol",
+          "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.161
+          "total": 2.16
         },
         {
           "rank": 6,
-          "variantId": "sissela:throw",
+          "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
           "total": 2.158
@@ -6906,14 +6906,14 @@
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.129
+          "total": 2.126
         },
         {
           "rank": 9,
           "variantId": "henry:shuriken",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.124
+          "total": 2.11
         },
         {
           "rank": 10,
@@ -6932,28 +6932,28 @@
       ],
       "cores": {},
       "count": 33,
-      "digest": "08f5c68ede183806",
+      "digest": "5ad7610c86e5c90c",
       "results": [
         {
           "rank": 1,
-          "variantId": "henry:shuriken",
-          "core": "7200501",
-          "coreName": "헌신",
+          "variantId": "barbara:pistol",
+          "core": "7200201",
+          "coreName": "증폭 드론",
           "total": 1.979
         },
         {
           "rank": 2,
-          "variantId": "barbara:pistol",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 1.978
+          "variantId": "henry:shuriken",
+          "core": "7200501",
+          "coreName": "헌신",
+          "total": 1.977
         },
         {
           "rank": 3,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.96
+          "total": 1.962
         },
         {
           "rank": 4,
@@ -6967,28 +6967,28 @@
           "variantId": "theodore:sniper_rifle",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.948
+          "total": 1.951
         },
         {
           "rank": 6,
           "variantId": "nathapon:camera",
           "core": "7100401",
           "coreName": "빛의 수호",
-          "total": 1.935
+          "total": 1.936
         },
         {
           "rank": 7,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.929
+          "total": 1.927
         },
         {
           "rank": 8,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.913
+          "total": 1.914
         },
         {
           "rank": 9,
@@ -7002,7 +7002,7 @@
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.833
+          "total": 1.834
         }
       ]
     },
@@ -7014,49 +7014,49 @@
       ],
       "cores": {},
       "count": 32,
-      "digest": "732955dc4c42fd00",
+      "digest": "0170bd3b6eb09291",
       "results": [
         {
           "rank": 1,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.132
+          "total": 2.134
         },
         {
           "rank": 2,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 2.108
+          "total": 2.106
         },
         {
           "rank": 3,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.035
+          "total": 2.036
         },
         {
           "rank": 4,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.991
+          "total": 1.988
         },
         {
           "rank": 5,
           "variantId": "isol:assault_rifle",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.966
+          "total": 1.965
         },
         {
           "rank": 6,
           "variantId": "nathapon:camera",
           "core": "7100401",
           "coreName": "빛의 수호",
-          "total": 1.963
+          "total": 1.964
         },
         {
           "rank": 7,
@@ -7077,14 +7077,14 @@
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.916
+          "total": 1.918
         },
         {
           "rank": 10,
-          "variantId": "meissa:bow",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 1.898
+          "variantId": "theodore:sniper_rifle",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 1.9
         }
       ]
     },
@@ -7096,21 +7096,21 @@
       ],
       "cores": {},
       "count": 42,
-      "digest": "b84bc4ebd6a5f136",
+      "digest": "73a0339bddc37fbf",
       "results": [
         {
           "rank": 1,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.16
+          "total": 2.161
         },
         {
           "rank": 2,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.035
+          "total": 2.034
         },
         {
           "rank": 3,
@@ -7131,39 +7131,39 @@
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 1.95
+          "total": 1.951
         },
         {
           "rank": 6,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.929
+          "total": 1.927
         },
         {
           "rank": 7,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.893
+          "total": 1.894
         },
         {
           "rank": 8,
-          "variantId": "darko:bat",
-          "core": "7100101",
-          "coreName": "금강",
-          "total": 1.881
-        },
-        {
-          "rank": 9,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.881
+          "total": 1.882
+        },
+        {
+          "rank": 9,
+          "variantId": "darko:bat",
+          "core": "7100101",
+          "coreName": "금강",
+          "total": 1.878
         },
         {
           "rank": 10,
-          "variantId": "kenneth:axe",
+          "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
           "total": 1.871
@@ -7178,63 +7178,63 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "7349a7a581dcb4cb",
+      "digest": "e5e9af7383f832c7",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.379
+          "total": 2.378
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.374
+          "total": 2.375
         },
         {
           "rank": 3,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.27
+          "total": 2.271
         },
         {
           "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.259
+          "total": 2.26
         },
         {
           "rank": 5,
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.136
+          "total": 2.135
         },
         {
           "rank": 6,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.101
+          "total": 2.1
         },
         {
           "rank": 7,
-          "variantId": "magnus:hammer",
-          "core": "7100101",
-          "coreName": "금강",
-          "total": 2.006
-        },
-        {
-          "rank": 8,
           "variantId": "garnet:bat",
           "core": "7200301",
           "coreName": "치유 드론",
           "total": 2.005
+        },
+        {
+          "rank": 8,
+          "variantId": "magnus:hammer",
+          "core": "7100101",
+          "coreName": "금강",
+          "total": 2.004
         },
         {
           "rank": 9,
@@ -7260,28 +7260,28 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "29aa6dacc0c1cebc",
+      "digest": "ccacb5a99c99b28c",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.604
+          "total": 2.603
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.484
+          "total": 2.485
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.328
+          "total": 2.329
         },
         {
           "rank": 4,
@@ -7295,21 +7295,21 @@
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.291
+          "total": 2.29
         },
         {
           "rank": 6,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.25
+          "total": 2.249
         },
         {
           "rank": 7,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.192
+          "total": 2.193
         },
         {
           "rank": 8,
@@ -7330,7 +7330,7 @@
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.045
+          "total": 2.048
         }
       ]
     },
@@ -7342,28 +7342,28 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "dfcc7da9991f649d",
+      "digest": "27fd26932c633380",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.491
+          "total": 2.49
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.452
+          "total": 2.453
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.293
+          "total": 2.294
         },
         {
           "rank": 4,
@@ -7384,7 +7384,7 @@
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.178
+          "total": 2.177
         },
         {
           "rank": 7,
@@ -7412,7 +7412,7 @@
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.043
+          "total": 2.046
         }
       ]
     },
@@ -7424,35 +7424,35 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "ec15efe0e45515c4",
+      "digest": "9b244942f1d602c8",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.614
+          "total": 2.613
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.48
+          "total": 2.481
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.325
+          "total": 2.326
         },
         {
           "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.322
+          "total": 2.323
         },
         {
           "rank": 5,
@@ -7494,7 +7494,7 @@
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.045
+          "total": 2.048
         }
       ]
     },
@@ -7506,14 +7506,14 @@
       ],
       "cores": {},
       "count": 43,
-      "digest": "f1783d1fbdb086e8",
+      "digest": "232aa9d1f5be1929",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.594
+          "total": 2.597
         },
         {
           "rank": 2,
@@ -7527,35 +7527,35 @@
           "variantId": "chiara:rapier",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.489
+          "total": 2.491
         },
         {
           "rank": 4,
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.483
+          "total": 2.485
         },
         {
           "rank": 5,
           "variantId": "felix:spear",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.481
+          "total": 2.482
         },
         {
           "rank": 6,
           "variantId": "hisui:two_handed_sword",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.463
+          "total": 2.461
         },
         {
           "rank": 7,
           "variantId": "yuki:dual_swords",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.446
+          "total": 2.445
         },
         {
           "rank": 8,
@@ -7566,17 +7566,17 @@
         },
         {
           "rank": 9,
-          "variantId": "echion:vf_prosthetic",
-          "core": "7100501",
-          "coreName": "응징",
-          "total": 2.425
-        },
-        {
-          "rank": 10,
           "variantId": "bihyung:bat",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.422
+          "total": 2.418
+        },
+        {
+          "rank": 10,
+          "variantId": "echion:vf_prosthetic",
+          "core": "7100501",
+          "coreName": "응징",
+          "total": 2.417
         }
       ]
     },
@@ -7588,35 +7588,35 @@
       ],
       "cores": {},
       "count": 44,
-      "digest": "ed4abbb1e892d891",
+      "digest": "5a940b78fe5edcfc",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.958
+          "total": 2.961
         },
         {
           "rank": 2,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.851
+          "total": 2.85
         },
         {
           "rank": 3,
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.766
+          "total": 2.767
         },
         {
           "rank": 4,
           "variantId": "bihyung:bat",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.658
+          "total": 2.655
         },
         {
           "rank": 5,
@@ -7630,35 +7630,35 @@
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.619
+          "total": 2.62
         },
         {
           "rank": 7,
           "variantId": "hyunwoo:glove",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 2.548
+          "core": "7100501",
+          "coreName": "응징",
+          "total": 2.553
         },
         {
           "rank": 8,
           "variantId": "ian:dagger",
           "core": "7100501",
           "coreName": "응징",
-          "total": 2.545
+          "total": 2.544
         },
         {
           "rank": 9,
           "variantId": "yan:tonfa",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.517
+          "total": 2.518
         },
         {
           "rank": 10,
           "variantId": "chiara:rapier",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.494
+          "total": 2.496
         }
       ]
     },
@@ -7671,14 +7671,14 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "58affa1c9995fcc5",
+      "digest": "1b57bcbecc549646",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.641
+          "total": 1.643
         },
         {
           "rank": 2,
@@ -7692,21 +7692,21 @@
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.483
+          "total": 1.481
         },
         {
           "rank": 4,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 1.482
-        },
-        {
-          "rank": 5,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.478
+          "total": 1.48
+        },
+        {
+          "rank": 5,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 1.467
         },
         {
           "rank": 6,
@@ -7720,28 +7720,28 @@
           "variantId": "tazia:shuriken",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.437
+          "total": 1.436
         },
         {
           "rank": 8,
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.428
+          "total": 1.425
         },
         {
           "rank": 9,
           "variantId": "karla:crossbow",
           "core": "7000201",
           "coreName": "취약",
-          "total": 1.416
+          "total": 1.418
         },
         {
           "rank": 10,
           "variantId": "haze:assault_rifle",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.415
+          "total": 1.416
         }
       ]
     },
@@ -7754,14 +7754,14 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "7af10cba7faaad05",
+      "digest": "5257b60672f24ab0",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.542
+          "total": 0.543
         },
         {
           "rank": 2,
@@ -7782,14 +7782,14 @@
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.437
+          "total": 0.435
         },
         {
           "rank": 5,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.406
+          "total": 0.409
         },
         {
           "rank": 6,
@@ -7803,7 +7803,7 @@
           "variantId": "haze:assault_rifle",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.366
+          "total": 0.367
         },
         {
           "rank": 8,
@@ -7814,17 +7814,17 @@
         },
         {
           "rank": 9,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 0.331
-        },
-        {
-          "rank": 10,
           "variantId": "karla:crossbow",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.325
+          "total": 0.327
+        },
+        {
+          "rank": 10,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 0.317
         }
       ]
     },
@@ -7837,14 +7837,14 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "f153b302faeba129",
+      "digest": "300d7ed320d04fb2",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.743
+          "total": 0.745
         },
         {
           "rank": 2,
@@ -7865,14 +7865,14 @@
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.642
+          "total": 0.64
         },
         {
           "rank": 5,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.628
+          "total": 0.631
         },
         {
           "rank": 6,
@@ -7886,7 +7886,7 @@
           "variantId": "haze:assault_rifle",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.564
+          "total": 0.565
         },
         {
           "rank": 8,
@@ -7904,10 +7904,10 @@
         },
         {
           "rank": 10,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 0.532
+          "variantId": "karla:crossbow",
+          "core": "7000201",
+          "coreName": "취약",
+          "total": 0.525
         }
       ]
     },
@@ -7920,28 +7920,28 @@
       ],
       "cores": {},
       "count": 33,
-      "digest": "fc45f088c939356e",
+      "digest": "d5d9c754eb6906d5",
       "results": [
         {
           "rank": 1,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.305
+          "total": 1.303
         },
         {
           "rank": 2,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.295
+          "total": 1.297
         },
         {
           "rank": 3,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.27
+          "total": 1.271
         },
         {
           "rank": 4,
@@ -7962,7 +7962,7 @@
           "variantId": "adina:arcana",
           "core": "7300201",
           "coreName": "도깨비불",
-          "total": 1.236
+          "total": 1.232
         },
         {
           "rank": 7,
@@ -7976,21 +7976,21 @@
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.211
+          "total": 1.208
         },
         {
           "rank": 9,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.198
+          "total": 1.199
         },
         {
           "rank": 10,
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.184
+          "total": 1.189
         }
       ]
     },
@@ -8003,42 +8003,42 @@
       ],
       "cores": {},
       "count": 42,
-      "digest": "cdf18caca00eb08b",
+      "digest": "28c506626c090740",
       "results": [
         {
           "rank": 1,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 1.863
+          "total": 1.864
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.836
+          "total": 1.837
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.833
+          "total": 1.834
         },
         {
           "rank": 4,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.824
+          "total": 1.823
         },
         {
           "rank": 5,
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.812
+          "total": 1.811
         },
         {
           "rank": 6,
@@ -8059,14 +8059,14 @@
           "variantId": "istvan:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.477
+          "total": 1.476
         },
         {
           "rank": 9,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.475
+          "total": 1.473
         },
         {
           "rank": 10,
@@ -8085,29 +8085,29 @@
         "nadine:bow"
       ],
       "cores": {},
-      "count": 42,
-      "digest": "7251d979612eac9a",
+      "count": 41,
+      "digest": "09da10e03021ac5a",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.269
+          "total": 2.268
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.187
+          "total": 2.188
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.157
+          "total": 2.158
         },
         {
           "rank": 4,
@@ -8121,7 +8121,7 @@
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.08
+          "total": 2.079
         },
         {
           "rank": 6,
@@ -8142,7 +8142,7 @@
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.813
+          "total": 1.811
         },
         {
           "rank": 9,
@@ -8169,49 +8169,49 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "afe23d88f08073db",
+      "digest": "566f7588ab3b772f",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.41
+          "total": 2.409
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.316
+          "total": 2.317
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.16
+          "total": 2.162
         },
         {
           "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.158
+          "total": 2.159
         },
         {
           "rank": 5,
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.097
+          "total": 2.096
         },
         {
           "rank": 6,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.082
+          "total": 2.081
         },
         {
           "rank": 7,
@@ -8239,7 +8239,7 @@
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.914
+          "total": 1.917
         }
       ]
     },
@@ -8252,42 +8252,42 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "2c06a0aac2be3e95",
+      "digest": "3af75381892270e3",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.416
+          "total": 2.415
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.314
+          "total": 2.315
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.158
+          "total": 2.16
         },
         {
           "rank": 4,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.156
+          "total": 2.157
         },
         {
           "rank": 5,
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.103
+          "total": 2.102
         },
         {
           "rank": 6,
@@ -8308,7 +8308,7 @@
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.938
+          "total": 1.937
         },
         {
           "rank": 9,
@@ -8322,7 +8322,7 @@
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.914
+          "total": 1.917
         }
       ]
     },
@@ -8335,42 +8335,42 @@
       ],
       "cores": {},
       "count": 41,
-      "digest": "55e57aa003e012a9",
+      "digest": "2c2517e7b47da713",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.035
+          "total": 2.038
         },
         {
           "rank": 2,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.026
+          "total": 2.025
         },
         {
           "rank": 3,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.013
+          "total": 2.014
         },
         {
           "rank": 4,
           "variantId": "chiara:rapier",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.963
+          "total": 1.965
         },
         {
           "rank": 5,
           "variantId": "echion:vf_prosthetic",
           "core": "7100501",
           "coreName": "응징",
-          "total": 1.934
+          "total": 1.927
         },
         {
           "rank": 6,
@@ -8398,14 +8398,14 @@
           "variantId": "isaac:tonfa",
           "core": "7100501",
           "coreName": "응징",
-          "total": 1.904
+          "total": 1.906
         },
         {
           "rank": 10,
-          "variantId": "bihyung:bat",
-          "core": "7100501",
-          "coreName": "응징",
-          "total": 1.896
+          "variantId": "hyunwoo:glove",
+          "core": "7000601",
+          "coreName": "아드레날린",
+          "total": 1.893
         }
       ]
     },
@@ -8418,77 +8418,77 @@
       ],
       "cores": {},
       "count": 43,
-      "digest": "868b8aa20dbcc743",
+      "digest": "19b98ab2b982d56d",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.403
+          "total": 0.405
         },
         {
           "rank": 2,
           "variantId": "hisui:two_handed_sword",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.393
+          "total": 0.392
         },
         {
           "rank": 3,
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 0.363
+          "total": 0.364
         },
         {
           "rank": 4,
           "variantId": "felix:spear",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.33
+          "total": 0.331
         },
         {
           "rank": 5,
-          "variantId": "chiara:rapier",
-          "core": "7000401",
-          "coreName": "흡혈마",
-          "total": 0.28
-        },
-        {
-          "rank": 6,
           "variantId": "yuki:dual_swords",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.276
+          "total": 0.283
+        },
+        {
+          "rank": 6,
+          "variantId": "chiara:rapier",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 0.282
         },
         {
           "rank": 7,
-          "variantId": "aiden:two_handed_sword",
-          "core": "7000201",
-          "coreName": "취약",
-          "total": 0.25
-        },
-        {
-          "rank": 8,
           "variantId": "bihyung:bat",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.246
+          "total": 0.243
+        },
+        {
+          "rank": 8,
+          "variantId": "aiden:two_handed_sword",
+          "core": "7000201",
+          "coreName": "취약",
+          "total": 0.242
         },
         {
           "rank": 9,
           "variantId": "luke:bat",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.233
+          "total": 0.234
         },
         {
           "rank": 10,
-          "variantId": "istvan:spear",
-          "core": "7300301",
-          "coreName": "와류",
-          "total": 0.233
+          "variantId": "debi_marlene:two_handed_sword",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 0.229
         }
       ]
     },
@@ -8501,28 +8501,28 @@
       ],
       "cores": {},
       "count": 32,
-      "digest": "88c669607c894436",
+      "digest": "ba9a632ac640694b",
       "results": [
         {
           "rank": 1,
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.507
+          "total": 1.508
         },
         {
           "rank": 2,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.423
+          "total": 1.424
         },
         {
           "rank": 3,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.402
+          "total": 1.399
         },
         {
           "rank": 4,
@@ -8536,7 +8536,7 @@
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.339
+          "total": 1.341
         },
         {
           "rank": 6,
@@ -8550,21 +8550,21 @@
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.28
+          "total": 1.278
         },
         {
           "rank": 8,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 1.279
-        },
-        {
-          "rank": 9,
           "variantId": "tazia:shuriken",
           "core": "7000401",
           "coreName": "흡혈마",
           "total": 1.272
+        },
+        {
+          "rank": 9,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 1.265
         },
         {
           "rank": 10,
@@ -8583,42 +8583,42 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "cc3de8c0b17d6064",
+      "digest": "a79ecd9aad445ab0",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.133
+          "total": 2.134
         },
         {
           "rank": 2,
           "variantId": "isol:assault_rifle",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 2.07
+          "total": 2.069
         },
         {
           "rank": 3,
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.029
+          "total": 2.03
         },
         {
           "rank": 4,
-          "variantId": "hyejin:bow",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 2.017
-        },
-        {
-          "rank": 5,
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
           "total": 2.016
+        },
+        {
+          "rank": 5,
+          "variantId": "hyejin:bow",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 2.015
         },
         {
           "rank": 6,
@@ -8636,24 +8636,24 @@
         },
         {
           "rank": 8,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 1.984
-        },
-        {
-          "rank": 9,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.971
+          "total": 1.973
+        },
+        {
+          "rank": 9,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 1.97
         },
         {
           "rank": 10,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.953
+          "total": 1.955
         }
       ]
     },
@@ -8666,14 +8666,14 @@
       ],
       "cores": {},
       "count": 34,
-      "digest": "aeba8e5ecae21995",
+      "digest": "2626f70100121939",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.948
+          "total": 0.95
         },
         {
           "rank": 2,
@@ -8687,49 +8687,49 @@
           "variantId": "felix:spear",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.842
+          "total": 0.843
         },
         {
           "rank": 4,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 0.825
+          "total": 0.823
         },
         {
           "rank": 5,
-          "variantId": "nia:pistol",
-          "core": "7000401",
-          "coreName": "흡혈마",
-          "total": 0.811
-        },
-        {
-          "rank": 6,
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.811
+          "total": 0.815
+        },
+        {
+          "rank": 6,
+          "variantId": "nia:pistol",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 0.812
         },
         {
           "rank": 7,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.805
+          "total": 0.806
         },
         {
           "rank": 8,
-          "variantId": "hyejin:bow",
-          "core": "7200201",
-          "coreName": "증폭 드론",
+          "variantId": "sissela:throw",
+          "core": "7000501",
+          "coreName": "벽력",
           "total": 0.804
         },
         {
           "rank": 9,
-          "variantId": "sissela:throw",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 0.802
+          "variantId": "hyejin:bow",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 0.801
         },
         {
           "rank": 10,
@@ -8748,56 +8748,56 @@
         "rio:bow"
       ],
       "cores": {},
-      "count": 35,
-      "digest": "235f31d5c0e9cf8d",
+      "count": 33,
+      "digest": "92f77a71abbd2ec2",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.892
+          "total": 0.895
         },
         {
           "rank": 2,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.874
+          "total": 0.875
         },
         {
           "rank": 3,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.867
+          "total": 0.868
         },
         {
           "rank": 4,
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.855
+          "total": 0.856
         },
         {
           "rank": 5,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.848
+          "total": 0.845
         },
         {
           "rank": 6,
-          "variantId": "nathapon:camera",
-          "core": "7100401",
-          "coreName": "빛의 수호",
-          "total": 0.842
-        },
-        {
-          "rank": 7,
           "variantId": "felix:spear",
           "core": "7000601",
           "coreName": "아드레날린",
+          "total": 0.843
+        },
+        {
+          "rank": 7,
+          "variantId": "nathapon:camera",
+          "core": "7100401",
+          "coreName": "빛의 수호",
           "total": 0.842
         },
         {
@@ -8805,7 +8805,7 @@
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.826
+          "total": 0.828
         },
         {
           "rank": 9,
@@ -8832,28 +8832,28 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "38511b7322a0c614",
+      "digest": "17a23dd305045398",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.437
+          "total": 2.436
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.333
+          "total": 2.334
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.177
+          "total": 2.178
         },
         {
           "rank": 4,
@@ -8874,7 +8874,7 @@
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.099
+          "total": 2.098
         },
         {
           "rank": 7,
@@ -8902,7 +8902,7 @@
           "variantId": "nicky:glove",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.881
+          "total": 1.88
         }
       ]
     },
@@ -8911,78 +8911,78 @@
       "tier": "demigod_eternity",
       "selected": [],
       "cores": {},
-      "count": 35,
-      "digest": "8b8f1b5a07d9d946",
+      "count": 34,
+      "digest": "8c3892c49a07cda8",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.197
+          "total": 0.201
         },
         {
           "rank": 2,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.13
+          "total": 0.134
         },
         {
           "rank": 3,
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.12
+          "total": 0.133
         },
         {
           "rank": 4,
           "variantId": "isol:assault_rifle",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.105
+          "total": 0.104
         },
         {
           "rank": 5,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.103
+          "total": 0.099
         },
         {
           "rank": 6,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.069
+          "total": 0.072
         },
         {
           "rank": 7,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.115
+          "total": 0.124
         },
         {
           "rank": 8,
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.069
+          "total": 0.062
         },
         {
           "rank": 9,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.058
+          "total": 0.057
         },
         {
           "rank": 10,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.051
+          "total": 0.054
         }
       ]
     },
@@ -8994,77 +8994,77 @@
       ],
       "cores": {},
       "count": 33,
-      "digest": "0d0277e6f6f08e38",
+      "digest": "f9c74647d1e88b51",
       "results": [
         {
           "rank": 1,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.707
+          "total": 1.708
         },
         {
           "rank": 2,
           "variantId": "theodore:sniper_rifle",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.701
+          "total": 1.704
         },
         {
           "rank": 3,
           "variantId": "arda:arcana",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.686
+          "total": 1.685
         },
         {
           "rank": 4,
           "variantId": "nathapon:camera",
           "core": "7100401",
           "coreName": "빛의 수호",
-          "total": 1.497
+          "total": 1.498
         },
         {
           "rank": 5,
           "variantId": "tia:bat",
           "core": "7100401",
           "coreName": "빛의 수호",
-          "total": 1.496
+          "total": 1.494
         },
         {
           "rank": 6,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.49
+          "total": 1.491
         },
         {
           "rank": 7,
           "variantId": "bianca:arcana",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.487
+          "total": 1.486
         },
         {
           "rank": 8,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.476
+          "total": 1.474
         },
         {
           "rank": 9,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.415
+          "total": 1.412
         },
         {
           "rank": 10,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.404
+          "total": 1.405
         }
       ]
     },
@@ -9076,14 +9076,14 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "08a2a78026da1ca7",
+      "digest": "4d4a0ea7ea9f35b7",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.284
+          "total": 2.285
         },
         {
           "rank": 2,
@@ -9097,49 +9097,49 @@
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.208
+          "total": 2.205
         },
         {
           "rank": 4,
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.17
+          "total": 2.171
         },
         {
           "rank": 5,
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.166
+          "total": 2.164
         },
         {
           "rank": 6,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.157
+          "total": 2.159
         },
         {
           "rank": 7,
           "variantId": "tazia:shuriken",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.137
+          "total": 2.136
         },
         {
           "rank": 8,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 2.128
-        },
-        {
-          "rank": 9,
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 2.126
+          "total": 2.124
+        },
+        {
+          "rank": 9,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 2.116
         },
         {
           "rank": 10,
@@ -9158,28 +9158,28 @@
       ],
       "cores": {},
       "count": 33,
-      "digest": "15f7a09ab7bc3556",
+      "digest": "b37fcc7e06e89e29",
       "results": [
         {
           "rank": 1,
-          "variantId": "henry:shuriken",
-          "core": "7200501",
-          "coreName": "헌신",
+          "variantId": "barbara:pistol",
+          "core": "7200201",
+          "coreName": "증폭 드론",
           "total": 1.978
         },
         {
           "rank": 2,
-          "variantId": "barbara:pistol",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 1.976
+          "variantId": "henry:shuriken",
+          "core": "7200501",
+          "coreName": "헌신",
+          "total": 1.977
         },
         {
           "rank": 3,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.959
+          "total": 1.96
         },
         {
           "rank": 4,
@@ -9193,28 +9193,28 @@
           "variantId": "theodore:sniper_rifle",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.949
+          "total": 1.951
         },
         {
           "rank": 6,
           "variantId": "nathapon:camera",
           "core": "7100401",
           "coreName": "빛의 수호",
-          "total": 1.934
+          "total": 1.935
         },
         {
           "rank": 7,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.928
+          "total": 1.925
         },
         {
           "rank": 8,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.913
+          "total": 1.914
         },
         {
           "rank": 9,
@@ -9228,7 +9228,7 @@
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.834
+          "total": 1.835
         }
       ]
     },
@@ -9240,35 +9240,35 @@
       ],
       "cores": {},
       "count": 32,
-      "digest": "893cb53a5c5eb4ec",
+      "digest": "e2017be424c2d1a2",
       "results": [
         {
           "rank": 1,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.131
+          "total": 2.132
         },
         {
           "rank": 2,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 2.107
+          "total": 2.105
         },
         {
           "rank": 3,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.035
+          "total": 2.036
         },
         {
           "rank": 4,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.989
+          "total": 1.987
         },
         {
           "rank": 5,
@@ -9303,14 +9303,14 @@
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.915
+          "total": 1.917
         },
         {
           "rank": 10,
-          "variantId": "meissa:bow",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 1.899
+          "variantId": "theodore:sniper_rifle",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 1.9
         }
       ]
     },
@@ -9321,8 +9321,8 @@
         "daniel:dagger"
       ],
       "cores": {},
-      "count": 43,
-      "digest": "af328c482528fdc5",
+      "count": 42,
+      "digest": "98910370b479294e",
       "results": [
         {
           "rank": 1,
@@ -9336,7 +9336,7 @@
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.035
+          "total": 2.034
         },
         {
           "rank": 3,
@@ -9350,21 +9350,21 @@
           "variantId": "leon:glove",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.959
+          "total": 1.96
         },
         {
           "rank": 5,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 1.949
+          "total": 1.95
         },
         {
           "rank": 6,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.928
+          "total": 1.927
         },
         {
           "rank": 7,
@@ -9375,21 +9375,21 @@
         },
         {
           "rank": 8,
-          "variantId": "darko:bat",
-          "core": "7100101",
-          "coreName": "금강",
-          "total": 1.882
-        },
-        {
-          "rank": 9,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.882
+          "total": 1.883
+        },
+        {
+          "rank": 9,
+          "variantId": "darko:bat",
+          "core": "7100101",
+          "coreName": "금강",
+          "total": 1.88
         },
         {
           "rank": 10,
-          "variantId": "kenneth:axe",
+          "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
           "total": 1.871
@@ -9404,49 +9404,49 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "27a64c8cf0d856e3",
+      "digest": "6d55ef4dd7607365",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.379
+          "total": 2.378
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.374
+          "total": 2.375
         },
         {
           "rank": 3,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.269
+          "total": 2.27
         },
         {
           "rank": 4,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.258
+          "total": 2.259
         },
         {
           "rank": 5,
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.136
+          "total": 2.135
         },
         {
           "rank": 6,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.1
+          "total": 2.099
         },
         {
           "rank": 7,
@@ -9460,14 +9460,14 @@
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.005
+          "total": 2.004
         },
         {
           "rank": 9,
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.994
+          "total": 1.995
         },
         {
           "rank": 10,
@@ -9486,28 +9486,28 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "c74d2602709dc08f",
+      "digest": "7ed99a7130a32a7d",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.604
+          "total": 2.603
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.483
+          "total": 2.484
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.327
+          "total": 2.328
         },
         {
           "rank": 4,
@@ -9521,14 +9521,14 @@
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.291
+          "total": 2.29
         },
         {
           "rank": 6,
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.249
+          "total": 2.248
         },
         {
           "rank": 7,
@@ -9556,7 +9556,7 @@
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.046
+          "total": 2.048
         }
       ]
     },
@@ -9568,7 +9568,7 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "c22411cdfd6e886a",
+      "digest": "705e7f411900dbc2",
       "results": [
         {
           "rank": 1,
@@ -9582,14 +9582,14 @@
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.452
+          "total": 2.453
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.292
+          "total": 2.293
         },
         {
           "rank": 4,
@@ -9624,7 +9624,7 @@
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.087
+          "total": 2.086
         },
         {
           "rank": 9,
@@ -9638,7 +9638,7 @@
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.044
+          "total": 2.047
         }
       ]
     },
@@ -9650,28 +9650,28 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "29e1a38255ee1c10",
+      "digest": "7b7101f938fd7909",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.615
+          "total": 2.614
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.48
+          "total": 2.481
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.324
+          "total": 2.325
         },
         {
           "rank": 4,
@@ -9720,7 +9720,7 @@
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.046
+          "total": 2.048
         }
       ]
     },
@@ -9732,35 +9732,35 @@
       ],
       "cores": {},
       "count": 43,
-      "digest": "3e38573a38fb3830",
+      "digest": "8410f684dca40cec",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.595
+          "total": 2.597
         },
         {
           "rank": 2,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.517
+          "total": 2.516
         },
         {
           "rank": 3,
           "variantId": "chiara:rapier",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.49
+          "total": 2.491
         },
         {
           "rank": 4,
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.482
+          "total": 2.483
         },
         {
           "rank": 5,
@@ -9774,14 +9774,14 @@
           "variantId": "hisui:two_handed_sword",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.463
+          "total": 2.461
         },
         {
           "rank": 7,
           "variantId": "yuki:dual_swords",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 2.447
+          "total": 2.446
         },
         {
           "rank": 8,
@@ -9795,14 +9795,14 @@
           "variantId": "echion:vf_prosthetic",
           "core": "7100501",
           "coreName": "응징",
-          "total": 2.428
+          "total": 2.421
         },
         {
           "rank": 10,
           "variantId": "bihyung:bat",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.421
+          "total": 2.418
         }
       ]
     },
@@ -9814,35 +9814,35 @@
       ],
       "cores": {},
       "count": 44,
-      "digest": "c676ea7968e48826",
+      "digest": "c0175d4153cae338",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.959
+          "total": 2.962
         },
         {
           "rank": 2,
           "variantId": "kenneth:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.851
+          "total": 2.85
         },
         {
           "rank": 3,
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 2.765
+          "total": 2.766
         },
         {
           "rank": 4,
           "variantId": "bihyung:bat",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.658
+          "total": 2.654
         },
         {
           "rank": 5,
@@ -9856,14 +9856,14 @@
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.62
+          "total": 2.621
         },
         {
           "rank": 7,
           "variantId": "hyunwoo:glove",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 2.547
+          "core": "7100501",
+          "coreName": "응징",
+          "total": 2.553
         },
         {
           "rank": 8,
@@ -9884,7 +9884,7 @@
           "variantId": "magnus:bat",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.498
+          "total": 2.501
         }
       ]
     },
@@ -9897,42 +9897,42 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "0e8934501593c35d",
+      "digest": "237a2932d7dfa90b",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.641
+          "total": 1.642
         },
         {
           "rank": 2,
           "variantId": "isol:assault_rifle",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.575
+          "total": 1.574
         },
         {
           "rank": 3,
-          "variantId": "henry:shuriken",
+          "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.486
+          "total": 1.478
         },
         {
           "rank": 4,
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.48
+          "total": 1.478
         },
         {
           "rank": 5,
-          "variantId": "sissela:throw",
+          "variantId": "henry:shuriken",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.476
+          "total": 1.474
         },
         {
           "rank": 6,
@@ -9953,21 +9953,21 @@
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.433
+          "total": 1.431
         },
         {
           "rank": 9,
           "variantId": "karla:crossbow",
           "core": "7000201",
           "coreName": "취약",
-          "total": 1.416
+          "total": 1.417
         },
         {
           "rank": 10,
           "variantId": "haze:assault_rifle",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.413
+          "total": 1.414
         }
       ]
     },
@@ -9980,14 +9980,14 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "946d6b5e8984027b",
+      "digest": "fca81461d9567e0e",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.541
+          "total": 0.543
         },
         {
           "rank": 2,
@@ -10008,28 +10008,28 @@
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.434
+          "total": 0.432
         },
         {
           "rank": 5,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.406
+          "total": 0.408
         },
         {
           "rank": 6,
           "variantId": "rio:bow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.396
+          "total": 0.395
         },
         {
           "rank": 7,
           "variantId": "haze:assault_rifle",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.364
+          "total": 0.365
         },
         {
           "rank": 8,
@@ -10040,17 +10040,17 @@
         },
         {
           "rank": 9,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 0.336
-        },
-        {
-          "rank": 10,
           "variantId": "karla:crossbow",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.325
+          "total": 0.326
+        },
+        {
+          "rank": 10,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 0.323
         }
       ]
     },
@@ -10063,14 +10063,14 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "cce5f397b35d558d",
+      "digest": "50cdf09d8438e11c",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.743
+          "total": 0.744
         },
         {
           "rank": 2,
@@ -10091,14 +10091,14 @@
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.639
+          "total": 0.637
         },
         {
           "rank": 5,
           "variantId": "nadine:crossbow",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.627
+          "total": 0.63
         },
         {
           "rank": 6,
@@ -10112,7 +10112,7 @@
           "variantId": "haze:assault_rifle",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 0.562
+          "total": 0.563
         },
         {
           "rank": 8,
@@ -10123,17 +10123,17 @@
         },
         {
           "rank": 9,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 0.536
-        },
-        {
-          "rank": 10,
           "variantId": "tazia:shuriken",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.533
+          "total": 0.532
+        },
+        {
+          "rank": 10,
+          "variantId": "karla:crossbow",
+          "core": "7000201",
+          "coreName": "취약",
+          "total": 0.524
         }
       ]
     },
@@ -10146,55 +10146,55 @@
       ],
       "cores": {},
       "count": 33,
-      "digest": "f5dda80bf6308c41",
+      "digest": "dcc8dea7d8acc82d",
       "results": [
         {
           "rank": 1,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 1.304
+          "total": 1.303
         },
         {
           "rank": 2,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.295
+          "total": 1.296
         },
         {
           "rank": 3,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.268
+          "total": 1.269
         },
         {
           "rank": 4,
           "variantId": "meissa:bow",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.262
+          "total": 1.261
         },
         {
           "rank": 5,
           "variantId": "isol:assault_rifle",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.247
+          "total": 1.246
         },
         {
           "rank": 6,
-          "variantId": "adina:arcana",
-          "core": "7300201",
-          "coreName": "도깨비불",
-          "total": 1.235
-        },
-        {
-          "rank": 7,
           "variantId": "katja:sniper_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
+          "total": 1.232
+        },
+        {
+          "rank": 7,
+          "variantId": "adina:arcana",
+          "core": "7300201",
+          "coreName": "도깨비불",
           "total": 1.231
         },
         {
@@ -10202,21 +10202,21 @@
           "variantId": "eva:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.208
+          "total": 1.206
         },
         {
           "rank": 9,
           "variantId": "martina:camera",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 1.197
+          "total": 1.198
         },
         {
           "rank": 10,
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.183
+          "total": 1.187
         }
       ]
     },
@@ -10228,43 +10228,43 @@
         "nia:pistol"
       ],
       "cores": {},
-      "count": 42,
-      "digest": "d671583be89abaf2",
+      "count": 43,
+      "digest": "49c3c74ac6a7c24f",
       "results": [
         {
           "rank": 1,
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 1.862
+          "total": 1.863
         },
         {
           "rank": 2,
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.836
+          "total": 1.837
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.832
+          "total": 1.833
         },
         {
           "rank": 4,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.825
+          "total": 1.824
         },
         {
           "rank": 5,
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.812
+          "total": 1.811
         },
         {
           "rank": 6,
@@ -10285,14 +10285,14 @@
           "variantId": "istvan:spear",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.48
+          "total": 1.479
         },
         {
           "rank": 9,
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.474
+          "total": 1.473
         },
         {
           "rank": 10,
@@ -10312,14 +10312,14 @@
       ],
       "cores": {},
       "count": 42,
-      "digest": "98eca45112477178",
+      "digest": "3d99a279bbe258af",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.269
+          "total": 2.268
         },
         {
           "rank": 2,
@@ -10333,7 +10333,7 @@
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.156
+          "total": 2.157
         },
         {
           "rank": 4,
@@ -10347,7 +10347,7 @@
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.08
+          "total": 2.079
         },
         {
           "rank": 6,
@@ -10368,7 +10368,7 @@
           "variantId": "magnus:hammer",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.812
+          "total": 1.811
         },
         {
           "rank": 9,
@@ -10382,7 +10382,7 @@
           "variantId": "mirka:hammer",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 1.798
+          "total": 1.799
         }
       ]
     },
@@ -10395,14 +10395,97 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "97660765095df9ab",
+      "digest": "b807ecc17d7bd4aa",
       "results": [
         {
           "rank": 1,
           "variantId": "seres:two_handed_sword",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.41
+          "total": 2.409
+        },
+        {
+          "rank": 2,
+          "variantId": "estelle:axe",
+          "core": "7100101",
+          "coreName": "금강",
+          "total": 2.316
+        },
+        {
+          "rank": 3,
+          "variantId": "mai:whip",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.161
+        },
+        {
+          "rank": 4,
+          "variantId": "lenox:whip",
+          "core": "7211301",
+          "coreName": "폭발 선인장",
+          "total": 2.158
+        },
+        {
+          "rank": 5,
+          "variantId": "sho:dagger",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 2.096
+        },
+        {
+          "rank": 6,
+          "variantId": "eleven:hammer",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 2.08
+        },
+        {
+          "rank": 7,
+          "variantId": "mirka:hammer",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.023
+        },
+        {
+          "rank": 8,
+          "variantId": "kenneth:axe",
+          "core": "7100101",
+          "coreName": "금강",
+          "total": 1.939
+        },
+        {
+          "rank": 9,
+          "variantId": "garnet:bat",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 1.923
+        },
+        {
+          "rank": 10,
+          "variantId": "laura:whip",
+          "core": "7100101",
+          "coreName": "금강",
+          "total": 1.917
+        }
+      ]
+    },
+    {
+      "name": "two-pick/demigod_eternity/rozzi:pistol+rio:bow",
+      "tier": "demigod_eternity",
+      "selected": [
+        "rozzi:pistol",
+        "rio:bow"
+      ],
+      "cores": {},
+      "count": 39,
+      "digest": "8f83b660dc630834",
+      "results": [
+        {
+          "rank": 1,
+          "variantId": "seres:two_handed_sword",
+          "core": "7200301",
+          "coreName": "치유 드론",
+          "total": 2.415
         },
         {
           "rank": 2,
@@ -10423,97 +10506,14 @@
           "variantId": "lenox:whip",
           "core": "7211301",
           "coreName": "폭발 선인장",
-          "total": 2.157
+          "total": 2.156
         },
         {
           "rank": 5,
           "variantId": "sho:dagger",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.097
-        },
-        {
-          "rank": 6,
-          "variantId": "eleven:hammer",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 2.081
-        },
-        {
-          "rank": 7,
-          "variantId": "mirka:hammer",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.023
-        },
-        {
-          "rank": 8,
-          "variantId": "kenneth:axe",
-          "core": "7100101",
-          "coreName": "금강",
-          "total": 1.94
-        },
-        {
-          "rank": 9,
-          "variantId": "garnet:bat",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 1.923
-        },
-        {
-          "rank": 10,
-          "variantId": "laura:whip",
-          "core": "7100101",
-          "coreName": "금강",
-          "total": 1.915
-        }
-      ]
-    },
-    {
-      "name": "two-pick/demigod_eternity/rozzi:pistol+rio:bow",
-      "tier": "demigod_eternity",
-      "selected": [
-        "rozzi:pistol",
-        "rio:bow"
-      ],
-      "cores": {},
-      "count": 39,
-      "digest": "b325a51add936693",
-      "results": [
-        {
-          "rank": 1,
-          "variantId": "seres:two_handed_sword",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.416
-        },
-        {
-          "rank": 2,
-          "variantId": "estelle:axe",
-          "core": "7100101",
-          "coreName": "금강",
-          "total": 2.314
-        },
-        {
-          "rank": 3,
-          "variantId": "mai:whip",
-          "core": "7200301",
-          "coreName": "치유 드론",
-          "total": 2.158
-        },
-        {
-          "rank": 4,
-          "variantId": "lenox:whip",
-          "core": "7211301",
-          "coreName": "폭발 선인장",
-          "total": 2.155
-        },
-        {
-          "rank": 5,
-          "variantId": "sho:dagger",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 2.103
+          "total": 2.102
         },
         {
           "rank": 6,
@@ -10548,7 +10548,7 @@
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 1.915
+          "total": 1.917
         }
       ]
     },
@@ -10561,14 +10561,14 @@
       ],
       "cores": {},
       "count": 41,
-      "digest": "a8e637971da50884",
+      "digest": "0376be4c63979393",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.036
+          "total": 2.039
         },
         {
           "rank": 2,
@@ -10589,14 +10589,14 @@
           "variantId": "chiara:rapier",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.964
+          "total": 1.966
         },
         {
           "rank": 5,
           "variantId": "echion:vf_prosthetic",
           "core": "7100501",
           "coreName": "응징",
-          "total": 1.937
+          "total": 1.931
         },
         {
           "rank": 6,
@@ -10614,24 +10614,24 @@
         },
         {
           "rank": 8,
-          "variantId": "ian:dagger",
+          "variantId": "isaac:tonfa",
           "core": "7100501",
           "coreName": "응징",
           "total": 1.907
         },
         {
           "rank": 9,
-          "variantId": "isaac:tonfa",
+          "variantId": "ian:dagger",
           "core": "7100501",
           "coreName": "응징",
-          "total": 1.905
+          "total": 1.907
         },
         {
           "rank": 10,
           "variantId": "bihyung:bat",
           "core": "7100501",
           "coreName": "응징",
-          "total": 1.899
+          "total": 1.894
         }
       ]
     },
@@ -10644,77 +10644,77 @@
       ],
       "cores": {},
       "count": 43,
-      "digest": "e2de3c1ad7055b8f",
+      "digest": "456a722c0ca5b19b",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.404
+          "total": 0.406
         },
         {
           "rank": 2,
           "variantId": "hisui:two_handed_sword",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.394
+          "total": 0.392
         },
         {
           "rank": 3,
           "variantId": "alex:flex",
           "core": "7300101",
           "coreName": "스텔라 차지",
-          "total": 0.361
+          "total": 0.362
         },
         {
           "rank": 4,
           "variantId": "felix:spear",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.329
+          "total": 0.33
         },
         {
           "rank": 5,
-          "variantId": "chiara:rapier",
-          "core": "7000401",
-          "coreName": "흡혈마",
-          "total": 0.281
-        },
-        {
-          "rank": 6,
           "variantId": "yuki:dual_swords",
           "core": "7000701",
           "coreName": "액셀러레이터",
-          "total": 0.279
+          "total": 0.285
+        },
+        {
+          "rank": 6,
+          "variantId": "chiara:rapier",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 0.283
         },
         {
           "rank": 7,
           "variantId": "aiden:two_handed_sword",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.252
+          "total": 0.245
         },
         {
           "rank": 8,
-          "variantId": "bihyung:bat",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 0.246
-        },
-        {
-          "rank": 9,
           "variantId": "luke:bat",
           "core": "7000201",
           "coreName": "취약",
-          "total": 0.241
+          "total": 0.242
+        },
+        {
+          "rank": 9,
+          "variantId": "bihyung:bat",
+          "core": "7000601",
+          "coreName": "아드레날린",
+          "total": 0.242
         },
         {
           "rank": 10,
-          "variantId": "istvan:spear",
-          "core": "7300301",
-          "coreName": "와류",
-          "total": 0.237
+          "variantId": "debi_marlene:two_handed_sword",
+          "core": "7000401",
+          "coreName": "흡혈마",
+          "total": 0.229
         }
       ]
     },
@@ -10727,42 +10727,42 @@
       ],
       "cores": {},
       "count": 32,
-      "digest": "b8130610013df142",
+      "digest": "6a47fc601c0d84f8",
       "results": [
         {
           "rank": 1,
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.508
+          "total": 1.509
         },
         {
           "rank": 2,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 1.422
+          "total": 1.423
         },
         {
           "rank": 3,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.4
+          "total": 1.398
         },
         {
           "rank": 4,
           "variantId": "adela:bat",
           "core": "7000201",
           "coreName": "취약",
-          "total": 1.378
+          "total": 1.377
         },
         {
           "rank": 5,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.337
+          "total": 1.339
         },
         {
           "rank": 6,
@@ -10776,21 +10776,21 @@
           "variantId": "barbara:pistol",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.285
-        },
-        {
-          "rank": 8,
-          "variantId": "henry:shuriken",
-          "core": "7000501",
-          "coreName": "벽력",
           "total": 1.283
         },
         {
-          "rank": 9,
+          "rank": 8,
           "variantId": "tazia:shuriken",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 1.272
+          "total": 1.271
+        },
+        {
+          "rank": 9,
+          "variantId": "henry:shuriken",
+          "core": "7000501",
+          "coreName": "벽력",
+          "total": 1.271
         },
         {
           "rank": 10,
@@ -10809,14 +10809,14 @@
       ],
       "cores": {},
       "count": 31,
-      "digest": "338addbaa3e0bbb0",
+      "digest": "add507cb7b1c2f06",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 2.133
+          "total": 2.134
         },
         {
           "rank": 2,
@@ -10844,7 +10844,7 @@
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.016
+          "total": 2.013
         },
         {
           "rank": 6,
@@ -10865,21 +10865,21 @@
           "variantId": "henry:shuriken",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.988
+          "total": 1.976
         },
         {
           "rank": 9,
           "variantId": "sissela:throw",
           "core": "7000501",
           "coreName": "벽력",
-          "total": 1.969
+          "total": 1.971
         },
         {
           "rank": 10,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 1.952
+          "total": 1.953
         }
       ]
     },
@@ -10892,14 +10892,14 @@
       ],
       "cores": {},
       "count": 34,
-      "digest": "dc3e0aa37ca2c14e",
+      "digest": "d56ba457928ca8e8",
       "results": [
         {
           "rank": 1,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.948
+          "total": 0.949
         },
         {
           "rank": 2,
@@ -10913,49 +10913,49 @@
           "variantId": "felix:spear",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.841
+          "total": 0.842
         },
         {
           "rank": 4,
           "variantId": "henry:shuriken",
           "core": "7200501",
           "coreName": "헌신",
-          "total": 0.825
+          "total": 0.823
         },
         {
           "rank": 5,
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.812
+          "total": 0.813
         },
         {
           "rank": 6,
           "variantId": "william:throw",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.81
+          "total": 0.813
         },
         {
           "rank": 7,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.803
+          "total": 0.804
         },
         {
           "rank": 8,
-          "variantId": "hyejin:bow",
-          "core": "7200201",
-          "coreName": "증폭 드론",
+          "variantId": "sissela:throw",
+          "core": "7000501",
+          "coreName": "벽력",
           "total": 0.803
         },
         {
           "rank": 9,
-          "variantId": "sissela:throw",
-          "core": "7000501",
-          "coreName": "벽력",
-          "total": 0.801
+          "variantId": "hyejin:bow",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 0.8
         },
         {
           "rank": 10,
@@ -10974,78 +10974,78 @@
         "rio:bow"
       ],
       "cores": {},
-      "count": 36,
-      "digest": "642e5c8bf4d2a223",
+      "count": 33,
+      "digest": "80d95b290733ab08",
       "results": [
         {
           "rank": 1,
           "variantId": "laura:whip",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.893
+          "total": 0.895
         },
         {
           "rank": 2,
           "variantId": "aya:assault_rifle",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.873
+          "total": 0.875
         },
         {
           "rank": 3,
           "variantId": "yuki:two_handed_sword",
           "core": "7100101",
           "coreName": "금강",
-          "total": 0.868
+          "total": 0.869
         },
         {
           "rank": 4,
           "variantId": "nia:pistol",
           "core": "7000401",
           "coreName": "흡혈마",
-          "total": 0.856
+          "total": 0.857
         },
         {
           "rank": 5,
           "variantId": "hyejin:bow",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.846
+          "total": 0.844
         },
         {
           "rank": 6,
+          "variantId": "felix:spear",
+          "core": "7000601",
+          "coreName": "아드레날린",
+          "total": 0.842
+        },
+        {
+          "rank": 7,
           "variantId": "nathapon:camera",
           "core": "7100401",
           "coreName": "빛의 수호",
           "total": 0.841
         },
         {
-          "rank": 7,
-          "variantId": "felix:spear",
-          "core": "7000601",
-          "coreName": "아드레날린",
-          "total": 0.841
-        },
-        {
           "rank": 8,
-          "variantId": "bianca:arcana",
-          "core": "7200201",
-          "coreName": "증폭 드론",
-          "total": 0.827
-        },
-        {
-          "rank": 9,
           "variantId": "barbara:pistol",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 0.825
+          "total": 0.826
+        },
+        {
+          "rank": 9,
+          "variantId": "bianca:arcana",
+          "core": "7200201",
+          "coreName": "증폭 드론",
+          "total": 0.826
         },
         {
           "rank": 10,
           "variantId": "hyunwoo:glove",
           "core": "7000601",
           "coreName": "아드레날린",
-          "total": 0.814
+          "total": 0.813
         }
       ]
     },
@@ -11058,7 +11058,7 @@
       ],
       "cores": {},
       "count": 39,
-      "digest": "acc9d2cf5090a2fa",
+      "digest": "d44ed276a7a8dd4f",
       "results": [
         {
           "rank": 1,
@@ -11072,14 +11072,14 @@
           "variantId": "estelle:axe",
           "core": "7100101",
           "coreName": "금강",
-          "total": 2.332
+          "total": 2.333
         },
         {
           "rank": 3,
           "variantId": "mai:whip",
           "core": "7200301",
           "coreName": "치유 드론",
-          "total": 2.176
+          "total": 2.177
         },
         {
           "rank": 4,
@@ -11100,7 +11100,7 @@
           "variantId": "eleven:hammer",
           "core": "7200201",
           "coreName": "증폭 드론",
-          "total": 2.098
+          "total": 2.097
         },
         {
           "rank": 7,
